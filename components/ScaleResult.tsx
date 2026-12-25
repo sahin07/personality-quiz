@@ -3,6 +3,7 @@ import { siteUrl } from "@/lib/content";
 import { BALANCED_GAP, characterScores, cognitiveStack, cognitiveTest, getPersonalityType, getScaleTest, scaleBars, scaleOutcome, typesTest } from "@/lib/scale";
 import { guides } from "@/lib/content";
 import { resultGuideLink } from "@/lib/result-links";
+import { typeGuideSlug } from "@/lib/type-guides";
 import type { Look } from "@/lib/look";
 import Character from "./Character";
 import PlayNext from "./PlayNext";
@@ -19,7 +20,7 @@ export default function ScaleResult({ id, quiz, scores, look, full }: { id: stri
   const bars = scaleBars(quiz, scores);
   const more = resultGuideLink(quiz, type.key);
   const stack = quiz === cognitiveTest.slug ? cognitiveStack(scores) : undefined;
-  const stackGuide = stack && guides.find((g) => g.slug === `what-does-${stack.code.toLowerCase()}-mean`);
+  const stackGuide = stack && guides.find((g) => g.slug === typeGuideSlug(stack.code));
 
   return (
     <>
@@ -41,7 +42,7 @@ export default function ScaleResult({ id, quiz, scores, look, full }: { id: stri
                 <dt>Your function stack</dt>
                 <dd>
                   <strong>{stack.leadName}</strong> first, then <strong>{stack.partnerName}</strong>. In type theory, that order belongs to <strong>{stack.code}</strong>, {getPersonalityType(stack.code).name}.{" "}
-                  {stackGuide ? <Link href={`/guides/${stackGuide.slug}`}>Read what {stack.code} means</Link> : <Link href={`/${typesTest.slug}`}>Compare with the 16 personality types test</Link>}.
+                  {stackGuide ? <Link href={`/guides/${stackGuide.slug}/`}>Read what {stack.code} means</Link> : <Link href={`/${typesTest.slug}/`}>Compare with the 16 personality types test</Link>}.
                 </dd>
               </div>
             )}

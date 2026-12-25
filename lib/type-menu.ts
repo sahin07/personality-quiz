@@ -1,5 +1,6 @@
 import typesTest from "@/data/types-test.json";
 import guides from "@/data/guides.json";
+import { typeGuidePath, typeGuideSlug } from "@/lib/type-guides";
 
 /** The 16 types in four groups, for the header menu. Names and taglines are our own (data/types-test.json). */
 export type MenuType = { code: string; name: string; tagline: string; href: string };
@@ -16,8 +17,8 @@ const guideSlugs = new Set((guides as { slug: string }[]).map((g) => g.slug));
 
 /** The type's guide if there is one, otherwise its place on the 16 types test page. */
 export function typeHref(code: string) {
-  const slug = `what-does-${code.toLowerCase()}-mean`;
-  return guideSlugs.has(slug) ? `/guides/${slug}/` : `/${typesTest.slug}/#type-${code.toLowerCase()}`;
+  const slug = typeGuideSlug(code);
+  return guideSlugs.has(slug) ? typeGuidePath(code) : `/${typesTest.slug}/#type-${code.toLowerCase()}`;
 }
 
 export const typeMenu: MenuGroup[] = GROUPS.map(({ codes, ...g }) => ({

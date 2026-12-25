@@ -5,6 +5,7 @@ import { useEffect, useRef, useState } from "react";
 import ProgressRunner from "./ProgressRunner";
 import ShareButtons from "./ShareButtons";
 import { typesTest } from "@/lib/scale";
+import { typeGuidePath, typeGuideSlug } from "@/lib/type-guides";
 
 export type CheckItem = { text: string; letter: string; toward: boolean };
 
@@ -71,7 +72,7 @@ export default function TypeCheck({ code, name, art, items, guides, url }: Props
   });
   const weakest = [...byLetter].sort((a, b) => a.fit - b.fit)[0];
   const closest = code.replace(weakest.letter, OPPOSITE[weakest.letter]);
-  const closestGuide = guides.includes(`what-does-${closest.toLowerCase()}-mean`) ? `/guides/what-does-${closest.toLowerCase()}-mean/` : null;
+  const closestGuide = guides.includes(typeGuideSlug(closest)) ? typeGuidePath(closest) : null;
 
   return (
     <section ref={box} className="frame type-check" id="quick-check" aria-labelledby="quick-check-h">

@@ -10,6 +10,7 @@ import { guideArticles } from "@/lib/guide-articles";
 import TypeCheck, { type CheckItem } from "@/components/TypeCheck";
 import typeChecks from "@/data/type-checks.json";
 import { typesTest } from "@/lib/scale";
+import { typeCodeFromGuideSlug } from "@/lib/type-guides";
 import { Part, Text } from "@/components/Article";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -35,8 +36,8 @@ export default async function GuidePage({ params }: Props) {
 
   const path = `/guides/${guide.slug}/`;
   const long = guideArticles[guide.slug];
-  // Type guides with a quick check: /guides/what-does-intj-mean/ -> INTJ
-  const checkCode = guide.slug.match(/^what-does-([a-z]{4})-mean$/)?.[1].toUpperCase();
+  // Type guides with a quick check: /guides/intj-personality-test/ -> INTJ
+  const checkCode = typeCodeFromGuideSlug(guide.slug);
   const checkItems = checkCode ? (typeChecks.types as Record<string, CheckItem[]>)[checkCode] : undefined;
   const date = (d: string) => new Date(d + "T00:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
 

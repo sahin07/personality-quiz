@@ -1,20 +1,20 @@
 import type { ArticleData } from "./articles";
-import enfp from "@/data/guide-articles/what-does-enfp-mean.json";
-import infp from "@/data/guide-articles/what-does-infp-mean.json";
-import intj from "@/data/guide-articles/what-does-intj-mean.json";
-import esfj from "@/data/guide-articles/what-does-esfj-mean.json";
-import istj from "@/data/guide-articles/what-does-istj-mean.json";
-import esfp from "@/data/guide-articles/what-does-esfp-mean.json";
-import estp from "@/data/guide-articles/what-does-estp-mean.json";
-import isfp from "@/data/guide-articles/what-does-isfp-mean.json";
-import istp from "@/data/guide-articles/what-does-istp-mean.json";
-import estj from "@/data/guide-articles/what-does-estj-mean.json";
-import isfj from "@/data/guide-articles/what-does-isfj-mean.json";
-import entp from "@/data/guide-articles/what-does-entp-mean.json";
-import entj from "@/data/guide-articles/what-does-entj-mean.json";
-import intp from "@/data/guide-articles/what-does-intp-mean.json";
-import enfj from "@/data/guide-articles/what-does-enfj-mean.json";
-import infj from "@/data/guide-articles/what-does-infj-mean.json";
+import enfp from "@/data/guide-articles/enfp-personality-test.json";
+import infp from "@/data/guide-articles/infp-personality-test.json";
+import intj from "@/data/guide-articles/intj-personality-test.json";
+import esfj from "@/data/guide-articles/esfj-personality-test.json";
+import istj from "@/data/guide-articles/istj-personality-test.json";
+import esfp from "@/data/guide-articles/esfp-personality-test.json";
+import estp from "@/data/guide-articles/estp-personality-test.json";
+import isfp from "@/data/guide-articles/isfp-personality-test.json";
+import istp from "@/data/guide-articles/istp-personality-test.json";
+import estj from "@/data/guide-articles/estj-personality-test.json";
+import isfj from "@/data/guide-articles/isfj-personality-test.json";
+import entp from "@/data/guide-articles/entp-personality-test.json";
+import entj from "@/data/guide-articles/entj-personality-test.json";
+import intp from "@/data/guide-articles/intp-personality-test.json";
+import enfj from "@/data/guide-articles/enfj-personality-test.json";
+import infj from "@/data/guide-articles/infj-personality-test.json";
 import personalityTypes from "@/data/guide-articles/personality-types.json";
 import bigFiveTraits from "@/data/guide-articles/big-five-traits.json";
 import dereTypes from "@/data/guide-articles/dere-types.json";
@@ -26,22 +26,22 @@ export type GuideArticle = ArticleData & { lead: string };
 
 /** Long guides, one file per guide in data/guide-articles. A guide listed here shows this text instead of its short sections. */
 export const guideArticles: Record<string, GuideArticle> = {
-  "what-does-enfp-mean": enfp,
-  "what-does-infp-mean": infp,
-  "what-does-intj-mean": intj,
-  "what-does-esfj-mean": esfj,
-  "what-does-istj-mean": istj,
-  "what-does-enfj-mean": enfj,
-  "what-does-infj-mean": infj,
-  "what-does-esfp-mean": esfp,
-  "what-does-estp-mean": estp,
-  "what-does-isfp-mean": isfp,
-  "what-does-istp-mean": istp,
-  "what-does-estj-mean": estj,
-  "what-does-isfj-mean": isfj,
-  "what-does-entp-mean": entp,
-  "what-does-entj-mean": entj,
-  "what-does-intp-mean": intp,
+  "enfp-personality-test": enfp,
+  "infp-personality-test": infp,
+  "intj-personality-test": intj,
+  "esfj-personality-test": esfj,
+  "istj-personality-test": istj,
+  "enfj-personality-test": enfj,
+  "infj-personality-test": infj,
+  "esfp-personality-test": esfp,
+  "estp-personality-test": estp,
+  "isfp-personality-test": isfp,
+  "istp-personality-test": istp,
+  "estj-personality-test": estj,
+  "isfj-personality-test": isfj,
+  "entp-personality-test": entp,
+  "entj-personality-test": entj,
+  "intp-personality-test": intp,
   "personality-types": personalityTypes,
   "big-five-traits": bigFiveTraits,
   "dere-types": dereTypes,
