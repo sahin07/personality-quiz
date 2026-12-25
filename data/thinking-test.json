@@ -1,0 +1,200 @@
+{
+  "slug": "thinking-style-test",
+  "title": "Thinking style test",
+  "intro": "Twenty quick statements about how you solve problems and make choices. Are you an analyst, a planner, a dreamer or a connector? Meet your manga character at the end.",
+  "note": "Free, about three minutes, full result at the end. You can stop and continue later on the same device.",
+  "description": "Take the free thinking style test. 20 statements show how you think: analytical, practical, creative or relational, with a full result and your own character.",
+  "scale": [
+    "Strongly disagree",
+    "Disagree",
+    "In between",
+    "Agree",
+    "Strongly agree"
+  ],
+  "chapter": 4,
+  "outcome": "strongest",
+  "traits": [
+    {
+      "id": "logic",
+      "name": "Analytical",
+      "low": "Goes with the gut",
+      "high": "Logic first",
+      "about": "Using facts, numbers and careful reasoning to understand things and decide."
+    },
+    {
+      "id": "order",
+      "name": "Practical",
+      "low": "Goes with the flow",
+      "high": "Step by step",
+      "about": "Planning, organising and working through things in order."
+    },
+    {
+      "id": "ideas",
+      "name": "Creative",
+      "low": "Sticks to what works",
+      "high": "Full of new ideas",
+      "about": "Imagining new possibilities and seeing the big picture."
+    },
+    {
+      "id": "people",
+      "name": "Relational",
+      "low": "Thinks alone",
+      "high": "Thinks with people",
+      "about": "Thinking through talking, stories and how choices affect people."
+    }
+  ],
+  "items": [
+    {
+      "text": "I like to check the facts before I decide.",
+      "trait": "logic",
+      "reverse": false
+    },
+    {
+      "text": "I make a plan before I start a task.",
+      "trait": "order",
+      "reverse": false
+    },
+    {
+      "text": "I often imagine new ways to do everyday things.",
+      "trait": "ideas",
+      "reverse": false
+    },
+    {
+      "text": "I think best when I talk ideas through with someone.",
+      "trait": "people",
+      "reverse": false
+    },
+    {
+      "text": "I enjoy puzzles that need careful logic.",
+      "trait": "logic",
+      "reverse": false
+    },
+    {
+      "text": "I like clear steps and instructions.",
+      "trait": "order",
+      "reverse": false
+    },
+    {
+      "text": "I get ideas at random moments, like in the shower.",
+      "trait": "ideas",
+      "reverse": false
+    },
+    {
+      "text": "I think about how a decision will make people feel.",
+      "trait": "people",
+      "reverse": false
+    },
+    {
+      "text": "Numbers and data bore me.",
+      "trait": "logic",
+      "reverse": true
+    },
+    {
+      "text": "I often start things without a plan.",
+      "trait": "order",
+      "reverse": true
+    },
+    {
+      "text": "I prefer the usual way of doing things.",
+      "trait": "ideas",
+      "reverse": true
+    },
+    {
+      "text": "I’d rather work out problems on my own.",
+      "trait": "people",
+      "reverse": true
+    },
+    {
+      "text": "I make choices on a feeling, not on reasons.",
+      "trait": "logic",
+      "reverse": true
+    },
+    {
+      "text": "Lists and schedules make me feel calm.",
+      "trait": "order",
+      "reverse": false
+    },
+    {
+      "text": "I like to brainstorm wild ideas, even silly ones.",
+      "trait": "ideas",
+      "reverse": false
+    },
+    {
+      "text": "Stories and examples help me more than charts.",
+      "trait": "people",
+      "reverse": false
+    },
+    {
+      "text": "I keep asking “why?” until I really understand something.",
+      "trait": "logic",
+      "reverse": false
+    },
+    {
+      "text": "Details are boring. I just want the big idea.",
+      "trait": "order",
+      "reverse": true
+    },
+    {
+      "text": "Daydreaming is a waste of time.",
+      "trait": "ideas",
+      "reverse": true
+    },
+    {
+      "text": "Feelings should stay out of decisions.",
+      "trait": "people",
+      "reverse": true
+    }
+  ],
+  "types": [
+    {
+      "key": "logic",
+      "name": "The Analyst",
+      "tagline": "Logic is your superpower",
+      "text": "You think in facts and reasons. Before you decide, you want to know how things work and what the evidence says. You spot the weak point in an argument quickly, and people trust your judgement.",
+      "daily": "A friend shares a shocking news story. You check where it came from before you react.",
+      "power": "Clear, careful reasoning.",
+      "watch": "Not everything fits in a spreadsheet. Sometimes a feeling is useful information too.",
+      "wants": "To understand how things really work."
+    },
+    {
+      "key": "order",
+      "name": "The Planner",
+      "tagline": "Step by step to the finish",
+      "text": "You think in steps. You like a clear plan, the right order and every detail in place. Where others see a messy problem, you see a list you can work through.",
+      "daily": "Your trip has a shared calendar, a packing list and a back-up plan for rain.",
+      "power": "Organisation and reliability.",
+      "watch": "Plans change. Leave a little room for surprises.",
+      "wants": "Order, clarity and things done properly."
+    },
+    {
+      "key": "ideas",
+      "name": "The Dreamer",
+      "tagline": "Ideas come from everywhere",
+      "text": "You think in pictures and possibilities. You connect ideas that nobody else would put together, and you get bored of “the way it’s always been done”. Your best thoughts arrive at strange moments.",
+      "daily": "You go to buy milk and come back with an idea for a new business, a story and a better way to fold towels.",
+      "power": "Imagination and big-picture thinking.",
+      "watch": "Ideas need finishing. Pick one and follow it through.",
+      "wants": "Freedom to explore and create."
+    },
+    {
+      "key": "people",
+      "name": "The Connector",
+      "tagline": "You think with your heart and with others",
+      "text": "You think best with people. You talk ideas through, learn from stories and always ask how a choice will affect everyone. Your decisions are warm and wise because you see the human side.",
+      "daily": "You solve a problem halfway through explaining it to a friend.",
+      "power": "Understanding people and building agreement.",
+      "watch": "Not every decision needs everyone’s approval. Trust your own view too.",
+      "wants": "Harmony and shared understanding."
+    },
+    {
+      "key": "balanced",
+      "name": "The Whole-Brain Thinker",
+      "tagline": "You switch styles easily",
+      "text": "Your four thinking styles are close together. You can analyse, plan, imagine and connect, and you pick the right tool for each problem. That makes you a great all-round problem solver.",
+      "daily": "In one meeting you check the numbers, sketch a wild idea and make sure everyone is on board.",
+      "power": "Flexible thinking.",
+      "watch": "Sometimes the team needs you to pick one style and commit.",
+      "wants": "The right approach for each problem."
+    }
+  ]
+}

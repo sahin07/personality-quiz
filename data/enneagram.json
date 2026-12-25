@@ -1,0 +1,300 @@
+{
+ "slug": "enneagram-test",
+ "title": "Enneagram test",
+ "intro": "Twenty-seven quick statements, or forty-five in the full test. Nine types. Find your Enneagram type and wing, drawn as your own manga character. Free, with full results for all nine types.",
+ "note": "Free, about four minutes, or six for the full test, full result at the end. You can stop and continue later on the same device.",
+ "description": "Take the free Enneagram test. 27 or 45 quick statements show which of the 9 Enneagram types you are, plus your wing, with a full result and your own character.",
+ "scale": [
+  "Strongly disagree",
+  "Disagree",
+  "In between",
+  "Agree",
+  "Strongly agree"
+ ],
+ "chapter": 9,
+ "traits": [
+  {
+   "id": "type1",
+   "name": "Type 1: Perfectionist",
+   "number": 1,
+   "about": "Wants to make things right"
+  },
+  {
+   "id": "type2",
+   "name": "Type 2: Giver",
+   "number": 2,
+   "about": "Wants to be loved and needed"
+  },
+  {
+   "id": "type3",
+   "name": "Type 3: Performer",
+   "number": 3,
+   "about": "Wants to succeed and shine"
+  },
+  {
+   "id": "type4",
+   "name": "Type 4: Romantic",
+   "number": 4,
+   "about": "Wants to be truly themselves"
+  },
+  {
+   "id": "type5",
+   "name": "Type 5: Observer",
+   "number": 5,
+   "about": "Wants to understand everything"
+  },
+  {
+   "id": "type6",
+   "name": "Type 6: Questioner",
+   "number": 6,
+   "about": "Wants to feel safe and supported"
+  },
+  {
+   "id": "type7",
+   "name": "Type 7: Adventurer",
+   "number": 7,
+   "about": "Wants every good thing life offers"
+  },
+  {
+   "id": "type8",
+   "name": "Type 8: Protector",
+   "number": 8,
+   "about": "Wants to be strong and in control"
+  },
+  {
+   "id": "type9",
+   "name": "Type 9: Harmoniser",
+   "number": 9,
+   "about": "Wants peace inside and around them"
+  }
+ ],
+ "items": [
+  {
+   "text": "I notice mistakes everywhere, and I want to fix them.",
+   "trait": "type1",
+   "reverse": false
+  },
+  {
+   "text": "I often know what people need before they ask.",
+   "trait": "type2",
+   "reverse": false
+  },
+  {
+   "text": "I set goals and work hard to reach them.",
+   "trait": "type3",
+   "reverse": false
+  },
+  {
+   "text": "I often feel different from other people.",
+   "trait": "type4",
+   "reverse": false
+  },
+  {
+   "text": "I like to understand something fully before I act.",
+   "trait": "type5",
+   "reverse": false
+  },
+  {
+   "text": "I think about what could go wrong.",
+   "trait": "type6",
+   "reverse": false
+  },
+  {
+   "text": "I always have plans for the next fun thing.",
+   "trait": "type7",
+   "reverse": false
+  },
+  {
+   "text": "I take charge when nobody else does.",
+   "trait": "type8",
+   "reverse": false
+  },
+  {
+   "text": "I go along with others to keep the peace.",
+   "trait": "type9",
+   "reverse": false
+  },
+  {
+   "text": "I have a strong inner voice that tells me what is right.",
+   "trait": "type1",
+   "reverse": false
+  },
+  {
+   "text": "I feel good when others depend on me.",
+   "trait": "type2",
+   "reverse": false
+  },
+  {
+   "text": "I care about how successful I look to others.",
+   "trait": "type3",
+   "reverse": false
+  },
+  {
+   "text": "My emotions are deep and intense.",
+   "trait": "type4",
+   "reverse": false
+  },
+  {
+   "text": "I need plenty of time alone to think.",
+   "trait": "type5",
+   "reverse": false
+  },
+  {
+   "text": "Loyalty is very important to me.",
+   "trait": "type6",
+   "reverse": false
+  },
+  {
+   "text": "I get bored easily.",
+   "trait": "type7",
+   "reverse": false
+  },
+  {
+   "text": "I say what I think, directly.",
+   "trait": "type8",
+   "reverse": false
+  },
+  {
+   "text": "I can see every side of an argument.",
+   "trait": "type9",
+   "reverse": false
+  },
+  {
+   "text": "I find it hard to relax until a job is done properly.",
+   "trait": "type1",
+   "reverse": false
+  },
+  {
+   "text": "I find it hard to say no when someone asks for help.",
+   "trait": "type2",
+   "reverse": false
+  },
+  {
+   "text": "I can change my style to fit what a situation needs.",
+   "trait": "type3",
+   "reverse": false
+  },
+  {
+   "text": "I am drawn to things that are beautiful, sad or unusual.",
+   "trait": "type4",
+   "reverse": false
+  },
+  {
+   "text": "I protect my time and energy carefully.",
+   "trait": "type5",
+   "reverse": false
+  },
+  {
+   "text": "I trust people slowly, but then I stay.",
+   "trait": "type6",
+   "reverse": false
+  },
+  {
+   "text": "I look on the bright side, even when things are hard.",
+   "trait": "type7",
+   "reverse": false
+  },
+  {
+   "text": "I protect people who are weaker.",
+   "trait": "type8",
+   "reverse": false
+  },
+  {
+   "text": "I avoid conflict whenever I can.",
+   "trait": "type9",
+   "reverse": false
+  }
+ ],
+ "types": [
+  {
+   "number": 1,
+   "name": "The Perfectionist",
+   "tagline": "Wants to make things right",
+   "text": "You have a strong sense of right and wrong, and you want to make the world a little better. You notice what could be improved, starting with yourself.",
+   "daily": "You re-do a task because it was only “fine”.",
+   "power": "Fairness, high standards and self-control.",
+   "watch": "Your inner critic can be very loud.",
+   "wants": "To be good and do the right thing."
+  },
+  {
+   "number": 2,
+   "name": "The Giver",
+   "tagline": "Wants to be loved and needed",
+   "text": "You are warm and generous, and you notice what people need. Helping others is how you show love.",
+   "daily": "You check on a friend who seemed quiet yesterday.",
+   "power": "Kindness, generosity and empathy.",
+   "watch": "You may forget your own needs while caring for others.",
+   "wants": "To be loved and appreciated."
+  },
+  {
+   "number": 3,
+   "name": "The Performer",
+   "tagline": "Wants to succeed and shine",
+   "text": "You are driven, adaptable and good at getting results. You know how to present yourself and how to win.",
+   "daily": "You set a goal on Monday and reach it by Friday.",
+   "power": "Energy, ambition and confidence.",
+   "watch": "You may confuse what you achieve with who you are.",
+   "wants": "To be successful and admired."
+  },
+  {
+   "number": 4,
+   "name": "The Romantic",
+   "tagline": "Wants to be truly themselves",
+   "text": "You feel deeply and want to express who you really are. Beauty, meaning and honest emotion matter to you.",
+   "daily": "A song or a sky can change your whole mood.",
+   "power": "Creativity, depth and emotional honesty.",
+   "watch": "You may focus on what’s missing instead of what’s here.",
+   "wants": "To be authentic and understood."
+  },
+  {
+   "number": 5,
+   "name": "The Observer",
+   "tagline": "Wants to understand everything",
+   "text": "You are curious and thoughtful, and you like to understand before you act. You need space and time to think.",
+   "daily": "You research something so deeply that you become the expert.",
+   "power": "Insight, independence and calm thinking.",
+   "watch": "You may pull back from people when you need them most.",
+   "wants": "To understand the world and be capable."
+  },
+  {
+   "number": 6,
+   "name": "The Questioner",
+   "tagline": "Wants to feel safe and supported",
+   "text": "You are loyal and responsible, and you see problems before they happen. Once someone earns your trust, you stand by them.",
+   "daily": "You pack the umbrella, the charger and a plan B.",
+   "power": "Loyalty, preparation and teamwork.",
+   "watch": "Worry can run ahead of the facts.",
+   "wants": "To feel safe and supported."
+  },
+  {
+   "number": 7,
+   "name": "The Adventurer",
+   "tagline": "Wants every good thing life offers",
+   "text": "You are cheerful, curious and always ready for the next experience. You bring fun and optimism to the people around you.",
+   "daily": "Your calendar has three plans for the same evening.",
+   "power": "Optimism, energy and imagination.",
+   "watch": "You may run from difficult feelings instead of facing them.",
+   "wants": "To be happy and free."
+  },
+  {
+   "number": 8,
+   "name": "The Protector",
+   "tagline": "Wants to be strong and in control",
+   "text": "You are direct, confident and protective. You take charge when needed and stand up for people who can’t.",
+   "daily": "You speak up when someone in the room is treated unfairly.",
+   "power": "Courage, strength and honesty.",
+   "watch": "You may come across stronger than you mean to.",
+   "wants": "To be strong and protect yourself and others."
+  },
+  {
+   "number": 9,
+   "name": "The Harmoniser",
+   "tagline": "Wants peace inside and around them",
+   "text": "You are easygoing and accepting, and you help people get along. You can see every side of a story.",
+   "daily": "You calm a heated discussion without anyone noticing how.",
+   "power": "Patience, acceptance and calm.",
+   "watch": "You may put your own wishes last to avoid conflict.",
+   "wants": "To have peace and harmony."
+  }
+ ]
+}

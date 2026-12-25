@@ -1,0 +1,220 @@
+[
+ {
+  "slug": "personality-types",
+  "title": "Personality types explained",
+  "description": "What personality types are, where the popular systems come from, and how much you should trust them.",
+  "quiz": "type-a-b-c-d-personality-test",
+  "sections": [
+   {
+    "heading": "What is a personality type?",
+    "text": "A personality type is a short label for a pattern: how someone tends to think, feel and act. Types are easy to remember and fun to share, which is why people love them. The catch is that real people rarely fit neatly into one box."
+   },
+   {
+    "heading": "Where do the popular systems come from?",
+    "text": "Some systems grew out of ideas rather than experiments. Carl Jung wrote about introverts and extraverts in 1921. Katharine Briggs and her daughter Isabel Briggs Myers later turned his ideas into a questionnaire with 16 types. Type A and Type B came from two heart doctors in the 1950s."
+   },
+   {
+    "heading": "Types or traits?",
+    "text": "Most personality researchers prefer traits. A type says you are either an introvert or an extravert. A trait says you score, for example, 62 out of 100 on extraversion. Most people score somewhere near the middle, so a score usually describes them better than a label."
+   },
+   {
+    "heading": "How should you use your result?",
+    "text": "Treat it as a starting point for a good conversation with yourself or a friend. Keep what fits and ignore what doesn’t. Never use a quiz to decide who to hire, who to date or what you are allowed to be."
+   }
+  ]
+ },
+ {
+  "slug": "big-five-traits",
+  "title": "The Big Five personality traits",
+  "description": "A simple guide to openness, conscientiousness, extraversion, agreeableness and neuroticism, with examples.",
+  "quiz": "big-five-personality-test",
+  "sections": [
+   {
+    "heading": "What are the Big Five?",
+    "text": "The Big Five are five broad traits that researchers use to describe personality: openness, conscientiousness, extraversion, agreeableness and neuroticism. Together they are often called OCEAN. Everyone has some of each, and your own mix is what makes the picture."
+   },
+   {
+    "heading": "How were they found?",
+    "text": "Researchers started with thousands of words that people use to describe each other, then looked for words that go together. Someone who is called “tidy” is often called “reliable” too, for example. Again and again, the words fell into about five groups."
+   },
+   {
+    "heading": "What does each trait mean?",
+    "text": "Openness is about curiosity and imagination. Conscientiousness is about planning and keeping promises. Extraversion is about energy from other people. Agreeableness is about kindness and trust. Neuroticism is about how strongly you feel stress. Our test shows the opposite side of that one, as calm under stress."
+   },
+   {
+    "heading": "Is a high score better?",
+    "text": "No. Each end has its own strengths. Quiet people often listen well, and easygoing people often adapt quickly. What helps depends on the situation."
+   },
+   {
+    "heading": "Can your traits change?",
+    "text": "Yes, slowly. Traits are fairly stable from year to year, but studies that follow people for decades find gradual change. Many people become more conscientious and calmer as they get older."
+   }
+  ]
+ },
+ {
+  "slug": "what-does-infj-mean",
+  "title": "What does INFJ mean? INFJ personality type explained",
+  "description": "INFJ explained in plain words: what the four letters stand for, strengths, weak spots, INFJ-T vs INFJ-A, whether INFJ is rare, and how reliable the label is.",
+  "quiz": "16-personality-types-test",
+  "sections": [
+   {
+    "heading": "What do the letters stand for?",
+    "text": "INFJ is one of the 16 types in the Myers-Briggs system. The letters stand for Introverted, Intuitive, Feeling and Judging. In plain words: you recharge alone, you look for patterns and meaning, you care about people when you decide, and you like things settled."
+   },
+   {
+    "heading": "What are INFJs said to be like?",
+    "text": "Descriptions of INFJs usually mention quiet warmth, strong values and a habit of reading between the lines. They are often described as private people who think a lot about others. Many readers see themselves in this, partly because it is a kind description."
+   },
+   {
+    "heading": "Is INFJ rare?",
+    "text": "It is often called one of the rarest types. The exact numbers depend on who was asked and which questionnaire was used, so take any percentage you see online with care."
+   },
+   {
+    "heading": "How reliable is the label?",
+    "text": "The system is popular, but many psychologists are critical of it. One reason is that people who take the questionnaire twice can get a different type, especially if they are near the middle on one of the letters. A trait score avoids that problem."
+   },
+   {
+    "heading": "A note about names",
+    "text": "Myers-Briggs and MBTI are trademarks of their owners. This website is not connected with them and does not offer their test."
+   }
+  ]
+ },
+ {
+  "slug": "what-does-enfp-mean",
+  "title": "What does ENFP mean? ENFP personality type explained",
+  "description": "ENFP personality type explained: what the letters mean, strengths, weak spots, ENFP-T vs ENFP-A, ENFPs in love and at work, and how reliable the label is.",
+  "quiz": "16-personality-types-test",
+  "sections": []
+ },
+ {
+  "slug": "what-does-infp-mean",
+  "title": "What does INFP mean? INFP personality type explained",
+  "description": "INFP personality type explained: what the letters mean, strengths, weak spots, INFP-T vs INFP-A, INFPs in love and at work, and how reliable the label is.",
+  "quiz": "16-personality-types-test",
+  "sections": []
+ },
+ {
+  "slug": "what-does-intj-mean",
+  "title": "What does INTJ mean? INTJ personality type explained",
+  "description": "INTJ personality type explained: what the letters mean, strengths, weak spots, INTJ-A vs INTJ-T, INTJs in love and at work, and how reliable the label is.",
+  "quiz": "16-personality-types-test",
+  "sections": []
+ },
+ {
+  "slug": "what-does-esfj-mean",
+  "title": "What does ESFJ mean? ESFJ personality type explained",
+  "description": "ESFJ personality type explained: what the letters mean, strengths, weak spots, ESFJ-T vs ESFJ-A, ESFJs in love and at work, and how reliable the label is.",
+  "quiz": "16-personality-types-test",
+  "sections": []
+ },
+ {
+  "slug": "what-does-istj-mean",
+  "title": "What does ISTJ mean? ISTJ personality type explained",
+  "description": "ISTJ personality explained: what the letters mean, strengths, weak spots, ISTJ-T vs ISTJ-A, ISTJs in love and at work, and how reliable the label is.",
+  "quiz": "16-personality-types-test",
+  "sections": []
+ },
+ {
+  "slug": "what-does-enfj-mean",
+  "title": "What does ENFJ mean? ENFJ personality type explained",
+  "description": "ENFJ personality type explained: what the letters mean, strengths, weak spots, ENFJ-T vs ENFJ-A, ENFJs in love and at work, and how reliable the label is.",
+  "quiz": "16-personality-types-test",
+  "sections": []
+ },
+ {
+  "slug": "type-a-b-c-d",
+  "title": "Type A, B, C and D personalities",
+  "description": "What Type A, B, C and D mean, where the letters come from, and what each one is good at.",
+  "quiz": "type-a-b-c-d-personality-test",
+  "sections": [
+   {
+    "heading": "Where do the letters come from?",
+    "text": "In the 1950s, the heart doctors Meyer Friedman and Ray Rosenman noticed that many of their patients were tense and always in a hurry. They called this pattern Type A, and the relaxed opposite Type B. Types C and D were added later by other people."
+   },
+   {
+    "heading": "What is Type A?",
+    "text": "Type A people are driven, competitive and quick. They set goals and hate wasting time. They get a lot done, and they can find it hard to switch off."
+   },
+   {
+    "heading": "What is Type B?",
+    "text": "Type B people are relaxed and patient. They enjoy the moment and rarely panic. They are easy to work with, though they may leave things until the last minute."
+   },
+   {
+    "heading": "What are Type C and Type D?",
+    "text": "In the popular version, Type C people are careful and love details, while Type D people are steady and supportive. Be aware that researchers use the same letters differently. In health research, for example, Type D describes people who often feel worried or sad and keep it to themselves."
+   },
+   {
+    "heading": "Do the types predict health?",
+    "text": "The early studies linked Type A with heart disease, but many later studies did not find the same strong link. This is a fun way to talk about habits, not a health check."
+   }
+  ]
+ },
+ {
+  "slug": "dere-types",
+  "title": "Every dere type, explained",
+  "description": "Tsundere, yandere, kuudere, dandere, deredere and himedere: what each anime dere type means, in plain words.",
+  "quiz": "dere-personality-test",
+  "sections": [
+   {
+    "heading": "What does “dere” mean?",
+    "text": "“Dere” comes from deredere, a Japanese word for being lovestruck. Anime and manga fans add a word in front to show how a character behaves around someone they like."
+   },
+   {
+    "heading": "What is a tsundere?",
+    "text": "A tsundere is cold or grumpy at first, and warm underneath. “Tsun” comes from tsuntsun, which suggests turning away in a huff. The classic line is “It’s not like I did this for you!”"
+   },
+   {
+    "heading": "What is a yandere?",
+    "text": "A yandere loves so intensely that it becomes an obsession. “Yan” comes from yanderu, to be ill. In stories this can turn dark, so it works as drama, not as an example for real life. Our quiz keeps the loyalty and leaves out the danger."
+   },
+   {
+    "heading": "What are kuudere and dandere?",
+    "text": "A kuudere is calm and cool on the outside. “Kuu” comes from the English word “cool”. A dandere is quiet and shy, and opens up with the right person. “Dan” comes from danmari, which means silence. Kuuderes choose to be quiet, while danderes would like to speak but feel shy."
+   },
+   {
+    "heading": "What are deredere and himedere?",
+    "text": "A deredere is openly sweet and cheerful with nearly everyone. A himedere wants to be treated like a princess, because “hime” means princess in Japanese."
+   }
+  ]
+ },
+ {
+  "slug": "animal-personalities",
+  "title": "Animal personalities explained",
+  "description": "What it means to be a wolf, cat, owl, fox or bear, which dog breed, cat breed or bird you are, and why we compare ourselves with animals.",
+  "quiz": "what-animal-am-i",
+  "sections": [
+   {
+    "heading": "Why do we compare people with animals?",
+    "text": "People have done it for thousands of years, in fables, family symbols and everyday speech. We say someone is “sly as a fox” or “brave as a lion”, and everyone knows what we mean. The animals are a shortcut for a whole character."
+   },
+   {
+    "heading": "What are the wolf, lion and bear like?",
+    "text": "In our quiz, the wolf is loyal to a small pack, the lion goes first when others wait, and the bear is calm, warm and steady. All three protect the people around them in different ways."
+   },
+   {
+    "heading": "What are the cat, owl and fox like?",
+    "text": "The cat is independent, the owl thinks before it speaks, and the fox always has a plan B. They notice a lot, and they like to do things their own way."
+   },
+   {
+    "heading": "What are the dolphin and rabbit like?",
+    "text": "The dolphin brings energy and makes friends quickly. The rabbit is gentle and notices feelings that others miss."
+   },
+   {
+    "heading": "What dog breed matches my personality?",
+    "text": "Dog breeds have famous characters: the friendly golden retriever, the clever border collie, the free-spirited husky, the cosy pug, the loyal German shepherd and the fearless chihuahua. Our dog personality quiz matches you with one of them."
+   },
+   {
+    "heading": "What do cat breeds say about personality?",
+    "text": "The Siamese is chatty, the Persian is calm and royal, the Maine Coon is a gentle giant, the Bengal is wild and active, the Ragdoll loves to cuddle and the Sphynx is proudly different. Take the cat personality quiz to find yours."
+   },
+   {
+    "heading": "Which bird am I?",
+    "text": "Birds stand for clear traits too: the clever crow, the chatty parrot, the leading eagle, the shining peacock, the loyal penguin and the energetic hummingbird. The bird personality quiz tells you which one you are."
+   },
+   {
+    "heading": "Is this the same as a spirit animal?",
+    "text": "No. Animals have a deep spiritual meaning in some Indigenous cultures, and a quiz can’t give you that. Ours is simply a playful way to describe a personality."
+   }
+  ]
+ }
+]

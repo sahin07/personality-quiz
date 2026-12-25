@@ -1,0 +1,144 @@
+{
+  "slug": "introvert-or-extrovert-test",
+  "title": "Introvert or extrovert test",
+  "intro": "Fifteen quick statements. Are you an introvert, an extrovert or an ambivert in the middle? Find out, with your own manga character.",
+  "note": "Free, about two minutes, full result at the end.",
+  "description": "Take the free introvert or extrovert test. 15 quick statements show if you are an introvert, an extrovert or an ambivert, with a full result.",
+  "scale": [
+    "Strongly disagree",
+    "Disagree",
+    "In between",
+    "Agree",
+    "Strongly agree"
+  ],
+  "chapter": 5,
+  "traits": [
+    {
+      "id": "social",
+      "name": "Social energy",
+      "low": "Recharge alone",
+      "high": "Recharge with people",
+      "about": "Whether time with people fills your battery or uses it up."
+    },
+    {
+      "id": "talk",
+      "name": "Talking",
+      "low": "Think, then speak",
+      "high": "Speak to think",
+      "about": "Whether you think things through quietly or out loud."
+    },
+    {
+      "id": "buzz",
+      "name": "Busy places",
+      "low": "Calm and small",
+      "high": "Loud and lively",
+      "about": "How much noise, action and new faces you enjoy."
+    }
+  ],
+  "items": [
+    {
+      "text": "After a party, I feel full of energy.",
+      "trait": "social",
+      "reverse": false
+    },
+    {
+      "text": "I think out loud.",
+      "trait": "talk",
+      "reverse": false
+    },
+    {
+      "text": "I like busy, noisy places.",
+      "trait": "buzz",
+      "reverse": false
+    },
+    {
+      "text": "I need quiet time to recover after seeing people.",
+      "trait": "social",
+      "reverse": true
+    },
+    {
+      "text": "I prefer writing to talking.",
+      "trait": "talk",
+      "reverse": true
+    },
+    {
+      "text": "Loud places tire me out quickly.",
+      "trait": "buzz",
+      "reverse": true
+    },
+    {
+      "text": "I like to spend my free time with other people.",
+      "trait": "social",
+      "reverse": false
+    },
+    {
+      "text": "I enjoy starting conversations.",
+      "trait": "talk",
+      "reverse": false
+    },
+    {
+      "text": "I enjoy being the centre of attention.",
+      "trait": "buzz",
+      "reverse": false
+    },
+    {
+      "text": "A weekend alone sounds wonderful to me.",
+      "trait": "social",
+      "reverse": true
+    },
+    {
+      "text": "I listen more than I talk.",
+      "trait": "talk",
+      "reverse": true
+    },
+    {
+      "text": "I prefer a small group of close friends to a big crowd.",
+      "trait": "buzz",
+      "reverse": true
+    },
+    {
+      "text": "I get bored when I’m alone for a whole day.",
+      "trait": "social",
+      "reverse": false
+    },
+    {
+      "text": "I speak up quickly in a group.",
+      "trait": "talk",
+      "reverse": false
+    },
+    {
+      "text": "I like to meet new people often.",
+      "trait": "buzz",
+      "reverse": false
+    }
+  ],
+  "types": [
+    {
+      "key": "introvert",
+      "name": "Introvert",
+      "tagline": "Your battery charges in quiet",
+      "text": "You enjoy people, but time with them uses energy, and quiet time gives it back. You prefer deep talks to small talk, and you think before you speak.",
+      "daily": "You leave the party a little early and feel great about it.",
+      "power": "Focus, listening and close friendships.",
+      "watch": "People may think you are shy or unfriendly when you are only recharging."
+    },
+    {
+      "key": "ambivert",
+      "name": "Ambivert",
+      "tagline": "The best of both worlds",
+      "text": "You sit in the middle. Some days you want a crowd, other days you want a blanket and silence. You can adapt to almost any situation.",
+      "daily": "You enjoy the party, then enjoy the quiet Sunday after it just as much.",
+      "power": "Flexibility and balance.",
+      "watch": "You may need to check how you feel before saying yes to plans."
+    },
+    {
+      "key": "extrovert",
+      "name": "Extrovert",
+      "tagline": "People are your power source",
+      "text": "Time with others gives you energy, and you think best when you talk. You like action, new faces and busy places.",
+      "daily": "You call a friend to talk through a decision instead of thinking alone.",
+      "power": "Energy, confidence and easy connection.",
+      "watch": "Long stretches alone can make you restless or low."
+    }
+  ]
+}

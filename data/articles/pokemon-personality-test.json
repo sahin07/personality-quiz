@@ -1,0 +1,186 @@
+{
+ "headline": "Pokémon personality test: what your Pokémon type says about you",
+ "keywords": [
+  "pokemon personality test",
+  "pokémon personality test",
+  "pokemon personality quiz",
+  "what pokemon type am i",
+  "which pokemon type are you",
+  "pokemon type quiz",
+  "what pokemon am i",
+  "pokemon type personality",
+  "fire type",
+  "water type",
+  "grass type",
+  "electric type",
+  "psychic type",
+  "dark type"
+ ],
+ "published": "2026-12-24",
+ "updated": "2026-12-24",
+ "sections": [
+  {
+   "id": "why-types",
+   "heading": "Why your favourite type says so much",
+   "blocks": [
+    "Ask a room full of Pokémon fans for their favourite type and you will start a long, happy argument. Some people have loved Fire since the day they picked their first starter. Others swear by Water, or Dark, or Psychic, and they can explain exactly why.",
+    "Those reasons are where personality shows up. A Fire fan talks about power and passion. A Grass fan talks about calm and kindness. A Dark fan likes being the one nobody saw coming. The type is a game mechanic, but the reason you love it is all you.",
+    "Our [Pokémon personality test](/pokemon-personality-test/) flips the question. Instead of asking which type you like, it asks how you act, then finds the type that matches your personality."
+   ]
+  },
+  {
+   "id": "short-history",
+   "heading": "A short history of Pokémon types",
+   "blocks": [
+    "The first Pokémon games, Pocket Monsters Red and Green, came out in Japan in 1996. They were made by the studio Game Freak and based on an idea by Satoshi Tajiri, who loved collecting insects as a child. Every creature had one or two types, and every type was strong or weak against others.",
+    "The first games had 15 types. Pokémon Gold and Silver added Dark and Steel in 1999, partly to balance Psychic types, which were famously hard to beat. Pokémon X and Y added Fairy in 2013, bringing the total to the 18 types used today.",
+    "Types work like a giant game of rock, paper, scissors. Fire burns Grass, Grass drinks up Water and Water puts out Fire. That triangle is why almost every main game lets you choose a Fire, Water or Grass partner at the very start."
+   ]
+  },
+  {
+   "id": "six-types",
+   "heading": "The six Pokémon types in our test",
+   "blocks": [
+    "We chose six types with clear, different personalities: the three classic starter types, plus Electric, Psychic and Dark.",
+    {
+     "table": {
+      "head": [
+       "Type",
+       "Personality",
+       "Well-known Pokémon",
+       "Strong against",
+       "Weak against"
+      ],
+      "rows": [
+       [
+        "Fire",
+        "Bold, passionate, competitive",
+        "Charmander, Arcanine",
+        "Grass, Ice, Bug, Steel",
+        "Water, Ground, Rock"
+       ],
+       [
+        "Water",
+        "Calm, flexible, steady",
+        "Squirtle, Vaporeon",
+        "Fire, Ground, Rock",
+        "Grass, Electric"
+       ],
+       [
+        "Grass",
+        "Gentle, patient, caring",
+        "Bulbasaur, Leafeon",
+        "Water, Ground, Rock",
+        "Fire, Ice, Poison, Flying, Bug"
+       ],
+       [
+        "Electric",
+        "Energetic, quick, fun",
+        "Pikachu, Jolteon",
+        "Water, Flying",
+        "Ground"
+       ],
+       [
+        "Psychic",
+        "Thoughtful, curious, intuitive",
+        "Abra, Espeon",
+        "Fighting, Poison",
+        "Bug, Ghost, Dark"
+       ],
+       [
+        "Dark",
+        "Independent, witty, unpredictable",
+        "Umbreon, Absol",
+        "Psychic, Ghost",
+        "Fighting, Bug, Fairy"
+       ]
+      ]
+     }
+    },
+    {
+     "h3": "Fire type"
+    },
+    "Fire types are the competitors. They chase goals with real passion, love a challenge and bring energy to everything. Their big lesson is patience: a fire that burns too fast burns out.",
+    {
+     "h3": "Water type"
+    },
+    "Water types are calm and adaptable. They go with the flow, keep friends steady and rarely panic. Underneath, they are stronger than people think, because water always finds a way.",
+    {
+     "h3": "Grass type"
+    },
+    "Grass types are the carers. They are patient, gentle and good at helping things grow, from plants to friendships. They need to remember that they deserve care too.",
+    {
+     "h3": "Electric type"
+    },
+    "Electric types are fast and fun. They think quickly, get excited easily and light up any room. Their challenge is finishing what they start before the next spark arrives.",
+    {
+     "h3": "Psychic type"
+    },
+    "Psychic types live in their heads, in the best way. They notice patterns, trust their instincts and love big ideas. Sometimes they need to say their thoughts out loud, because the rest of us cannot read minds.",
+    {
+     "h3": "Dark type"
+    },
+    "Dark types make their own rules. They are clever, independent and often funnier than they look. Being called “Dark” doesn’t mean evil: in the Japanese games the type is called Evil, but most fans see it as cunning and independent rather than bad."
+   ]
+  },
+  {
+   "id": "games-quizzes",
+   "heading": "Pokémon already loves personality quizzes",
+   "blocks": [
+    "Personality tests are not new to Pokémon. Most games in the spin-off series Pokémon Mystery Dungeon start with a short personality quiz. Your answers decide your Nature, and that decides which Pokémon you play as for the whole adventure.",
+    "The main games have their own version too. Since Pokémon Ruby and Sapphire in 2002, every Pokémon has had one of 25 Natures, such as Brave, Timid or Jolly. A Nature gently raises one stat and lowers another, so a Brave Pokémon hits harder but moves more slowly.",
+    "Our test is simpler and only for fun. It doesn’t change your games, but it uses the same idea: your choices in small situations say something real about how you face the world."
+   ]
+  },
+  {
+   "id": "how-it-works",
+   "heading": "How the test picks your type",
+   "blocks": [
+    "The quick test has nine questions. Each one has four answers, and each answer belongs to one of the six types. Every type appears exactly six times, so no type gets an unfair head start.",
+    "At the end, the test counts your answers. The type you chose most often is your result. If two types tie, your most recent choice decides, because people often answer more honestly once they have warmed up.",
+    "The full version has 36 questions, with every type appearing 24 times. If your quick result felt close, the full test gives a clearer winner and a more detailed mix.",
+    "Remember that a type is a snapshot, not a life sentence. Many people get a different result on a stressful week than on a holiday, and that is fine. Look at your top two types together: a Fire and Grass mix, for example, often means someone who is driven but still puts friends first."
+   ]
+  },
+  {
+   "id": "team",
+   "heading": "Build your team of friends",
+   "blocks": [
+    "In the games, a good team covers each other’s weaknesses. Real friend groups work the same way. Ask your friends to take the test, then compare results:",
+    {
+     "ul": [
+      "Fire and Water friends balance each other: one pushes, the other calms things down.",
+      "Grass friends keep everyone looked after, especially fast-moving Electric friends.",
+      "Psychic friends make the plans, and Dark friends find the clever shortcuts.",
+      "A group with all six types can handle almost anything."
+     ]
+    },
+    "Your result page has a compare link, so you can see how your types match."
+   ]
+  },
+  {
+   "id": "next",
+   "heading": "Where to go next",
+   "blocks": [
+    "Loved this? Try the [anime character personality quiz](/anime-character-personality-quiz/) or find your fantasy class with the [RPG class quiz](/rpg-class-quiz/). If you want to know which superpower fits you, take the [superpower personality test](/superpower-personality-test/).",
+    "For a more serious look at the same traits, take the free [personality test](/personality-test/) or the [Big Five personality test](/big-five-personality-test/). Passion, calm, curiosity and independence all appear there with scientific names.",
+    "Looking for more? Take the [anime archetype quiz](/anime-archetype-quiz/), then compare with the [JoJo personality test](/jojo-personality-test/) and the [dere personality test](/dere-personality-test/).",
+    "Browse the full list of [anime personality quizzes](/anime-quizzes/)."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "text": "Bulbapedia. Type; Nature; Personality Quiz (Mystery Dungeon). bulbapedia.bulbagarden.net."
+  },
+  {
+   "text": "Game Freak (1996). Pocket Monsters Red and Green. Nintendo."
+  },
+  {
+   "text": "Game Freak (1999). Pokémon Gold and Silver. Nintendo."
+  },
+  {
+   "text": "Game Freak (2013). Pokémon X and Y. Nintendo."
+  }
+ ]
+}

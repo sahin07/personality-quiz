@@ -1,0 +1,212 @@
+{
+  "slug": "friendship-personality-test",
+  "title": "Friendship personality test",
+  "resultIntro": "You are",
+  "intro": "Twenty quick statements about you as a friend. Are you the rock, the sunshine, the listener, the adventurer or the truth-teller?",
+  "note": "Free, about three minutes, full result at the end. Compare your result with your friends afterwards.",
+  "description": "Take the free friendship personality test. 20 statements show what kind of friend you are: the rock, the sunshine, the listener, the adventurer or the truth-teller.",
+  "scale": [
+    "Strongly disagree",
+    "Disagree",
+    "In between",
+    "Agree",
+    "Strongly agree"
+  ],
+  "chapter": 5,
+  "outcome": "strongest",
+  "traits": [
+    {
+      "id": "loyal",
+      "name": "Loyalty",
+      "low": "Lets friendships drift",
+      "high": "Friends for life",
+      "about": "Staying close for years, keeping secrets and defending your friends."
+    },
+    {
+      "id": "fun",
+      "name": "Fun",
+      "low": "Quiet and calm",
+      "high": "Brings the fun",
+      "about": "Making plans, telling jokes and keeping the group laughing."
+    },
+    {
+      "id": "support",
+      "name": "Support",
+      "low": "Not sure what to say",
+      "high": "Great listener",
+      "about": "Noticing when a friend is down and being there to listen."
+    },
+    {
+      "id": "adventure",
+      "name": "Adventure",
+      "low": "Likes the usual plans",
+      "high": "Always up for new things",
+      "about": "Pushing the group to try new places, trips and ideas."
+    },
+    {
+      "id": "honest",
+      "name": "Honesty",
+      "low": "Keeps things smooth",
+      "high": "Tells the truth",
+      "about": "Giving honest advice, even when it is hard to hear."
+    }
+  ],
+  "items": [
+    {
+      "text": "I stay friends with people for many years.",
+      "trait": "loyal",
+      "reverse": false
+    },
+    {
+      "text": "I’m the one who plans fun things to do together.",
+      "trait": "fun",
+      "reverse": false
+    },
+    {
+      "text": "Friends come to me when they have a problem.",
+      "trait": "support",
+      "reverse": false
+    },
+    {
+      "text": "I’m always the one saying “Let’s try something new!”",
+      "trait": "adventure",
+      "reverse": false
+    },
+    {
+      "text": "I tell my friends the truth, even when it’s hard.",
+      "trait": "honest",
+      "reverse": false
+    },
+    {
+      "text": "I defend my friends when they are not there.",
+      "trait": "loyal",
+      "reverse": false
+    },
+    {
+      "text": "My friends say I make them laugh.",
+      "trait": "fun",
+      "reverse": false
+    },
+    {
+      "text": "I’m a good listener.",
+      "trait": "support",
+      "reverse": false
+    },
+    {
+      "text": "I love road trips and last-minute plans.",
+      "trait": "adventure",
+      "reverse": false
+    },
+    {
+      "text": "My friends ask me for honest advice.",
+      "trait": "honest",
+      "reverse": false
+    },
+    {
+      "text": "I keep my friends’ secrets, always.",
+      "trait": "loyal",
+      "reverse": false
+    },
+    {
+      "text": "I love silly inside jokes with my friends.",
+      "trait": "fun",
+      "reverse": false
+    },
+    {
+      "text": "I notice when a friend is having a hard time.",
+      "trait": "support",
+      "reverse": false
+    },
+    {
+      "text": "I get my friends to try new things with me.",
+      "trait": "adventure",
+      "reverse": false
+    },
+    {
+      "text": "I’d rather say something awkward than lie to a friend.",
+      "trait": "honest",
+      "reverse": false
+    },
+    {
+      "text": "I lose touch with friends easily.",
+      "trait": "loyal",
+      "reverse": true
+    },
+    {
+      "text": "I prefer quiet chats to wild fun.",
+      "trait": "fun",
+      "reverse": true
+    },
+    {
+      "text": "I find it hard to know what to say when a friend is sad.",
+      "trait": "support",
+      "reverse": true
+    },
+    {
+      "text": "I like doing the same fun things every time.",
+      "trait": "adventure",
+      "reverse": true
+    },
+    {
+      "text": "I tell people what they want to hear.",
+      "trait": "honest",
+      "reverse": true
+    }
+  ],
+  "types": [
+    {
+      "key": "loyal",
+      "name": "The Rock",
+      "tagline": "Always there, no matter what",
+      "text": "You are the friend people can count on. You keep secrets, remember the important days and stay close for years. Your friendships are deep, and they last.",
+      "daily": "You still talk every week to your best friend from primary school.",
+      "power": "Loyalty that never runs out.",
+      "watch": "Make room for new friends too. Old and new can mix."
+    },
+    {
+      "key": "fun",
+      "name": "The Sunshine",
+      "tagline": "Life is better with you around",
+      "text": "You are the friend who brings the fun. You plan the outings, start the jokes and turn a boring evening into a story. People feel lighter after time with you.",
+      "daily": "You turned a rainy day into a living-room film festival with snacks and tickets.",
+      "power": "Joy, energy and laughter.",
+      "watch": "Your friends love your serious side too. Let them see it."
+    },
+    {
+      "key": "support",
+      "name": "The Listener",
+      "tagline": "A safe place to land",
+      "text": "You are the friend people call when things go wrong. You listen without judging, notice small changes and know when someone needs a hug or a quiet walk.",
+      "daily": "A friend says “I’m fine”, and you know straight away that they’re not.",
+      "power": "Empathy and patience.",
+      "watch": "Who listens to you? Share your worries too."
+    },
+    {
+      "key": "adventure",
+      "name": "The Adventurer",
+      "tagline": "Let’s go!",
+      "text": "You are the friend who makes things happen. You suggest the trip, find the new restaurant and talk everyone into the karaoke night they will never forget.",
+      "daily": "Your group chat is full of plans that started with “What if we…”.",
+      "power": "Courage and fresh ideas.",
+      "watch": "Some friends need a slower pace. Bring them along gently."
+    },
+    {
+      "key": "honest",
+      "name": "The Truth-Teller",
+      "tagline": "Honest, because you care",
+      "text": "You are the friend who tells the truth. When someone needs real advice, they come to you, because you won’t just say what they want to hear. Your honesty comes from love.",
+      "daily": "You told your friend the haircut wasn’t working, and they thanked you later.",
+      "power": "Honesty people can trust.",
+      "watch": "Kindness and timing matter. Ask if they want advice or just a hug."
+    },
+    {
+      "key": "balanced",
+      "name": "The All-in-One Friend",
+      "tagline": "A bit of everything",
+      "text": "Your five friendship sides are close together. You can be loyal, fun, supportive, adventurous and honest, depending on what your friend needs most that day.",
+      "daily": "In one week you plan a trip, give honest advice and stay up late listening.",
+      "power": "Being the friend each person needs.",
+      "watch": "Don’t forget to rest. Being everything for everyone is tiring."
+    }
+  ]
+}

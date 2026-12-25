@@ -1,0 +1,196 @@
+{
+  "slug": "communication-style-test",
+  "title": "Communication style test",
+  "resultIntro": "You are",
+  "intro": "Twenty quick statements about how you talk, listen and share ideas. Find your communication style and how to get on with the other styles.",
+  "note": "Free, about three minutes, full result at the end.",
+  "description": "Take the free communication style test. 20 statements show how you talk and listen: direct, analytical, expressive or supportive, with tips for each style.",
+  "scale": [
+    "Strongly disagree",
+    "Disagree",
+    "In between",
+    "Agree",
+    "Strongly agree"
+  ],
+  "chapter": 5,
+  "outcome": "strongest",
+  "traits": [
+    {
+      "id": "direct",
+      "name": "Direct",
+      "low": "Takes it slow",
+      "high": "Straight to the point",
+      "about": "Saying what you think clearly and making quick decisions."
+    },
+    {
+      "id": "analytical",
+      "name": "Analytical",
+      "low": "Speaks first",
+      "high": "Facts first",
+      "about": "Wanting facts and details, and thinking before you speak."
+    },
+    {
+      "id": "expressive",
+      "name": "Expressive",
+      "low": "Keeps it inside",
+      "high": "Big and lively",
+      "about": "Using stories, feelings and energy when you talk."
+    },
+    {
+      "id": "supportive",
+      "name": "Supportive",
+      "low": "Says it as it is",
+      "high": "Puts others first",
+      "about": "Listening, keeping the peace and thinking about others’ feelings."
+    }
+  ],
+  "items": [
+    {
+      "text": "I say what I think, clearly and quickly.",
+      "trait": "direct",
+      "reverse": false
+    },
+    {
+      "text": "I like to have the facts before I give an opinion.",
+      "trait": "analytical",
+      "reverse": false
+    },
+    {
+      "text": "I use stories, jokes and big gestures when I talk.",
+      "trait": "expressive",
+      "reverse": false
+    },
+    {
+      "text": "I listen more than I talk.",
+      "trait": "supportive",
+      "reverse": false
+    },
+    {
+      "text": "I get to the point in conversations.",
+      "trait": "direct",
+      "reverse": false
+    },
+    {
+      "text": "I ask a lot of questions to understand things.",
+      "trait": "analytical",
+      "reverse": false
+    },
+    {
+      "text": "People can see my feelings on my face.",
+      "trait": "expressive",
+      "reverse": false
+    },
+    {
+      "text": "I try to keep the peace in conversations.",
+      "trait": "supportive",
+      "reverse": false
+    },
+    {
+      "text": "I like to make decisions fast.",
+      "trait": "direct",
+      "reverse": false
+    },
+    {
+      "text": "I prefer written messages, so I can think first.",
+      "trait": "analytical",
+      "reverse": false
+    },
+    {
+      "text": "I get excited and talk fast about ideas I love.",
+      "trait": "expressive",
+      "reverse": false
+    },
+    {
+      "text": "I think about how my words will make others feel.",
+      "trait": "supportive",
+      "reverse": false
+    },
+    {
+      "text": "I avoid saying what I really want.",
+      "trait": "direct",
+      "reverse": true
+    },
+    {
+      "text": "I speak first and think later.",
+      "trait": "analytical",
+      "reverse": true
+    },
+    {
+      "text": "I keep my feelings to myself when I talk.",
+      "trait": "expressive",
+      "reverse": true
+    },
+    {
+      "text": "I don’t mind if my words upset people.",
+      "trait": "supportive",
+      "reverse": true
+    },
+    {
+      "text": "Long explanations make me impatient.",
+      "trait": "direct",
+      "reverse": false
+    },
+    {
+      "text": "I like clear details and examples.",
+      "trait": "analytical",
+      "reverse": false
+    },
+    {
+      "text": "I enjoy speaking in front of a group.",
+      "trait": "expressive",
+      "reverse": false
+    },
+    {
+      "text": "I ask others what they think before I share my view.",
+      "trait": "supportive",
+      "reverse": false
+    }
+  ],
+  "types": [
+    {
+      "key": "direct",
+      "name": "The Director",
+      "tagline": "Straight to the point",
+      "text": "You communicate clearly and quickly. You say what you mean, you like short answers and you want to know “so what do we do?”. People always know where they stand with you.",
+      "daily": "Your messages are one line long, and they always get things done.",
+      "power": "Clear, confident decisions.",
+      "watch": "Some people need more warmth and time. A friendly sentence first goes a long way."
+    },
+    {
+      "key": "analytical",
+      "name": "The Thinker",
+      "tagline": "Facts first, then talk",
+      "text": "You communicate with care and logic. You ask good questions, check the details and prefer to think before you answer. Your words are accurate and worth waiting for.",
+      "daily": "You reply to the group chat an hour later with the most useful message of the day.",
+      "power": "Accuracy and good questions.",
+      "watch": "Not every chat needs proof. Sometimes a quick, rough answer is enough."
+    },
+    {
+      "key": "expressive",
+      "name": "The Storyteller",
+      "tagline": "Every chat is a show",
+      "text": "You communicate with energy and feeling. You tell stories, use your hands and make ideas come alive. People remember what you say because of how you say it.",
+      "daily": "You explain a simple trip to the shop like an action film.",
+      "power": "Inspiring and entertaining people.",
+      "watch": "Leave pauses so quieter people can join in."
+    },
+    {
+      "key": "supportive",
+      "name": "The Peacemaker",
+      "tagline": "Listening first",
+      "text": "You communicate with kindness and patience. You listen carefully, think about how others feel and help a group reach agreement. People feel safe talking to you.",
+      "daily": "You notice someone hasn’t spoken in the meeting and ask what they think.",
+      "power": "Making people feel heard.",
+      "watch": "Your opinion matters too. Say it, even if it might cause a small disagreement."
+    },
+    {
+      "key": "balanced",
+      "name": "The Flexible Communicator",
+      "tagline": "You speak every style",
+      "text": "Your four styles are close together. You can be direct, careful, lively or gentle, and you switch to fit the person and the moment. That makes you easy to talk to.",
+      "daily": "You are short and clear with your boss, playful with friends and gentle with your little cousin.",
+      "power": "Adapting to anyone.",
+      "watch": "When it really matters, decide which style is needed and commit to it."
+    }
+  ]
+}

@@ -1,0 +1,299 @@
+{
+ "headline": "Cognitive functions test: Jung’s eight functions and your function stack",
+ "keywords": [
+  "cognitive functions test",
+  "cognitive functions",
+  "jungian cognitive functions",
+  "cognitive function test",
+  "function stack",
+  "mbti cognitive functions",
+  "ne ni se si te ti fe fi",
+  "extraverted intuition",
+  "introverted feeling",
+  "cognitive functions quiz",
+  "what are my cognitive functions"
+ ],
+ "published": "2026-12-24",
+ "updated": "2026-12-24",
+ "sections": [
+  {
+   "id": "why-functions",
+   "heading": "Beyond four letters",
+   "blocks": [
+    "Many people take a 16 personality types test, get four letters and still feel something is missing. Two people with the same type can seem very different, and the letters don’t really say how you think. That is where cognitive functions come in.",
+    "Cognitive functions describe the mental tools you use to take in information and make decisions. Fans of type theory say each of the 16 types uses the same eight functions, but in a different order of strength. Learning your top functions can explain why an INFJ and an INFP, who share three letters, often feel so different.",
+    "Our [cognitive functions test](/cognitive-functions-test/) scores you on all eight functions and shows which type your top two functions point to. This article explains what each function means, how function stacks work and what the research really says."
+   ]
+  },
+  {
+   "id": "jung",
+   "heading": "Where cognitive functions come from",
+   "blocks": [
+    "The idea goes back to the Swiss psychiatrist Carl Jung. In his 1921 book Psychological Types, he described two basic attitudes, introversion and extraversion, and four functions: sensing, intuition, thinking and feeling. Each function can point outward to the world or inward to your own mind, which gives eight combinations.",
+    "Jung saw sensing and intuition as ways of perceiving, or taking in information, and thinking and feeling as ways of judging, or making decisions. He believed most people rely on one function most of all, with a second one helping it.",
+    "Later, Isabel Briggs Myers and her mother Katharine Cook Briggs turned Jung’s ideas into a questionnaire with four letter pairs. Their system mostly measures the letters, then works out the function order from them. A cognitive functions test does the opposite: it tries to measure the functions directly."
+   ]
+  },
+  {
+   "id": "eight-functions",
+   "heading": "The eight cognitive functions",
+   "blocks": [
+    "Each function has a two-letter code. The first letter is the function: N for intuition, S for sensing, T for thinking and F for feeling. The second letter says whether it points outward (e) or inward (i).",
+    {
+     "table": {
+      "head": [
+       "Code",
+       "Function",
+       "Focus",
+       "In everyday life"
+      ],
+      "rows": [
+       [
+        "Ne",
+        "Extraverted Intuition",
+        "Possibilities",
+        "Brainstorms, connects ideas, asks “what if?”"
+       ],
+       [
+        "Ni",
+        "Introverted Intuition",
+        "Patterns and the future",
+        "Senses where things are heading, follows one vision"
+       ],
+       [
+        "Se",
+        "Extraverted Sensing",
+        "The present moment",
+        "Notices details around them, acts fast, learns by doing"
+       ],
+       [
+        "Si",
+        "Introverted Sensing",
+        "Past experience",
+        "Remembers details, values routine and what has worked"
+       ],
+       [
+        "Te",
+        "Extraverted Thinking",
+        "Results",
+        "Organises people and plans, decides quickly"
+       ],
+       [
+        "Ti",
+        "Introverted Thinking",
+        "Inner logic",
+        "Takes ideas apart, wants to understand exactly how things work"
+       ],
+       [
+        "Fe",
+        "Extraverted Feeling",
+        "Group harmony",
+        "Reads the room, keeps people happy and connected"
+       ],
+       [
+        "Fi",
+        "Introverted Feeling",
+        "Personal values",
+        "Knows what feels right for them, values authenticity"
+       ]
+      ]
+     }
+    },
+    "No function is better than another. A world full of Te would be very efficient and rather tiring; a world full of Fi would be very honest and hard to organise. Most people use all eight to some degree."
+   ]
+  },
+  {
+   "id": "function-stacks",
+   "heading": "Function stacks for all 16 types",
+   "blocks": [
+    "In type theory, every type has a function stack: four functions in order of strength. The first is the dominant function, the second the auxiliary, the third the tertiary and the fourth the inferior, which is usually the weakest and can show up under stress.",
+    {
+     "table": {
+      "head": [
+       "Type",
+       "Dominant",
+       "Auxiliary",
+       "Tertiary",
+       "Inferior"
+      ],
+      "rows": [
+       [
+        "ENFP",
+        "Ne",
+        "Fi",
+        "Te",
+        "Si"
+       ],
+       [
+        "ENTP",
+        "Ne",
+        "Ti",
+        "Fe",
+        "Si"
+       ],
+       [
+        "INFJ",
+        "Ni",
+        "Fe",
+        "Ti",
+        "Se"
+       ],
+       [
+        "INTJ",
+        "Ni",
+        "Te",
+        "Fi",
+        "Se"
+       ],
+       [
+        "ESFP",
+        "Se",
+        "Fi",
+        "Te",
+        "Ni"
+       ],
+       [
+        "ESTP",
+        "Se",
+        "Ti",
+        "Fe",
+        "Ni"
+       ],
+       [
+        "ISFJ",
+        "Si",
+        "Fe",
+        "Ti",
+        "Ne"
+       ],
+       [
+        "ISTJ",
+        "Si",
+        "Te",
+        "Fi",
+        "Ne"
+       ],
+       [
+        "ENFJ",
+        "Fe",
+        "Ni",
+        "Se",
+        "Ti"
+       ],
+       [
+        "ESFJ",
+        "Fe",
+        "Si",
+        "Ne",
+        "Ti"
+       ],
+       [
+        "ENTJ",
+        "Te",
+        "Ni",
+        "Se",
+        "Fi"
+       ],
+       [
+        "ESTJ",
+        "Te",
+        "Si",
+        "Ne",
+        "Fi"
+       ],
+       [
+        "INFP",
+        "Fi",
+        "Ne",
+        "Si",
+        "Te"
+       ],
+       [
+        "ISFP",
+        "Fi",
+        "Se",
+        "Ni",
+        "Te"
+       ],
+       [
+        "INTP",
+        "Ti",
+        "Ne",
+        "Si",
+        "Fe"
+       ],
+       [
+        "ISTP",
+        "Ti",
+        "Se",
+        "Ni",
+        "Fe"
+       ]
+      ]
+     }
+    },
+    "Notice the pattern. If the dominant function is a perceiving one (N or S), the auxiliary is a judging one (T or F), and the other way round. The auxiliary also points the opposite way: an extraverted dominant gets an introverted helper. Our test uses this rule to turn your top two scores into a type."
+   ]
+  },
+  {
+   "id": "how-it-works",
+   "heading": "How our test works",
+   "blocks": [
+    "The quick test has 24 statements, three for each function. You rate each one from strongly disagree to strongly agree. One statement per function is worded the opposite way, so simply agreeing with everything doesn’t push your scores up. The full version has 48 statements, six per function.",
+    "Each function gets a score from 0 to 100. Your highest score is your leading function. If all eight scores are within 12 points of each other, you get the balanced result instead, because no single function clearly leads.",
+    "Then the test looks for your partner function: the stronger of the two functions that can follow your leading one under the stack rule. For example, if Ne leads, the partner is Fi or Ti, whichever you scored higher. Ne with Fi points to ENFP; Ne with Ti points to ENTP."
+   ]
+  },
+  {
+   "id": "reading-your-result",
+   "heading": "Reading your result",
+   "blocks": [
+    {
+     "ul": [
+      "A high top score with a clear gap to the rest means one function really stands out for you.",
+      "Two or three scores close together at the top mean you lean on several functions. Read the descriptions for each.",
+      "A low score is not a weakness to fix. It may simply be a tool you don’t reach for often.",
+      "If the suggested type doesn’t match your result on the 16 personality types test, read both type guides and see which feels more like you."
+     ]
+    },
+    "Your function stack and your four letters can disagree, and that is normal. The letters measure broad preferences; the functions try to measure specific habits of thought. Comparing both is often more revealing than either one alone. Try the [16 personality types test](/16-personality-types-test/) next and see if they agree."
+   ]
+  },
+  {
+   "id": "research",
+   "heading": "What the research says",
+   "blocks": [
+    "It is important to be honest here: cognitive functions are a popular theory, not an established scientific model. Jung based his ideas on clinical observation, not on measurement, and much of today’s function theory was developed by type enthusiasts rather than tested in research.",
+    "The studies that exist are mixed. Researchers such as Robert McCrae and Paul Costa found that the four letter scales do relate to real personality traits from the Big Five model. But the idea that each type uses a fixed order of functions, often called type dynamics, has little support. A 2009 review by James Reynierse argued that the evidence for type dynamics is weak.",
+    "So enjoy your result as a way to think about how you think, not as a diagnosis. If you want the most scientific picture of your personality, take the [Big Five personality test](/big-five-personality-test/), which is the model most psychologists use."
+   ]
+  },
+  {
+   "id": "next",
+   "heading": "Where to go next",
+   "blocks": [
+    "Read the long guides for the types whose stacks you share: [INFJ](/guides/what-does-infj-mean/), [INFP](/guides/what-does-infp-mean/), [ENFP](/guides/what-does-enfp-mean/), [INTJ](/guides/what-does-intj-mean/), [ENFJ](/guides/what-does-enfj-mean/), [ESFJ](/guides/what-does-esfj-mean/) and [ISTJ](/guides/what-does-istj-mean/).",
+    "Or explore other sides of your personality with the [Enneagram test](/enneagram-test/), which looks at your motivations, and the [thinking style test](/thinking-style-test/), which looks at how you solve problems.",
+    "Keep going with the [social personality test](/social-personality-test/), the [emotional intelligence test](/emotional-intelligence-test/) or the [Type A, B, C, D personality test](/type-a-b-c-d-personality-test/).",
+    "See all our [free personality tests](/personality-tests/) for more."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "text": "Jung, C. G. (1923). Psychological Types. Translated by H. G. Baynes. Kegan Paul (first published in German in 1921)."
+  },
+  {
+   "text": "Myers, I. B., & Myers, P. B. (1980). Gifts Differing: Understanding Personality Type. Davies-Black."
+  },
+  {
+   "text": "McCrae, R. R., & Costa, P. T. (1989). Reinterpreting the Myers-Briggs Type Indicator from the perspective of the five-factor model of personality. Journal of Personality, 57(1), 17–40."
+  },
+  {
+   "text": "Reynierse, J. H. (2009). The case against type dynamics. Journal of Psychological Type, 69(1), 1–21."
+  },
+  {
+   "text": "Pittenger, D. J. (2005). Cautionary comments regarding the Myers-Briggs Type Indicator. Consulting Psychology Journal: Practice and Research, 57(3), 210–221."
+  }
+ ]
+}

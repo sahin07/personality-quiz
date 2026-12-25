@@ -1,0 +1,198 @@
+{
+  "slug": "moral-alignment-test",
+  "title": "Moral alignment test",
+  "resultIntro": "You are",
+  "intro": "Sixteen quick statements about rules, promises and how you treat other people. Find your place on the alignment chart, from lawful good to chaotic evil.",
+  "note": "Free, about three minutes, full result at the end. Just for fun: nobody is really evil here.",
+  "description": "Take the free moral alignment test. 16 statements place you on the alignment chart: lawful, neutral or chaotic, and good, neutral or evil.",
+  "scale": [
+    "Strongly disagree",
+    "Disagree",
+    "In between",
+    "Agree",
+    "Strongly agree"
+  ],
+  "chapter": 4,
+  "outcome": "grid",
+  "traits": [
+    {
+      "id": "law",
+      "name": "Rules and order",
+      "low": "Chaotic",
+      "high": "Lawful",
+      "about": "How much you value rules, promises, plans and tradition."
+    },
+    {
+      "id": "good",
+      "name": "Others first",
+      "low": "Self first",
+      "high": "Good",
+      "about": "How much you put other people’s needs and fairness before your own gain."
+    }
+  ],
+  "items": [
+    {
+      "text": "I believe rules exist for good reasons.",
+      "trait": "law",
+      "reverse": false
+    },
+    {
+      "text": "I help strangers, even when there’s nothing in it for me.",
+      "trait": "good",
+      "reverse": false
+    },
+    {
+      "text": "I keep my promises, even when it costs me.",
+      "trait": "law",
+      "reverse": false
+    },
+    {
+      "text": "I would return a lost wallet with all the money inside.",
+      "trait": "good",
+      "reverse": false
+    },
+    {
+      "text": "I follow the rules even when nobody is watching.",
+      "trait": "law",
+      "reverse": false
+    },
+    {
+      "text": "Other people’s happiness matters as much as mine.",
+      "trait": "good",
+      "reverse": false
+    },
+    {
+      "text": "Plans and routines make life better.",
+      "trait": "law",
+      "reverse": false
+    },
+    {
+      "text": "I would share my last snack with a friend.",
+      "trait": "good",
+      "reverse": false
+    },
+    {
+      "text": "I trust my own judgement more than any rule.",
+      "trait": "law",
+      "reverse": true
+    },
+    {
+      "text": "Sometimes you have to look after number one.",
+      "trait": "good",
+      "reverse": true
+    },
+    {
+      "text": "If a rule is silly, I ignore it.",
+      "trait": "law",
+      "reverse": true
+    },
+    {
+      "text": "If I could cheat and never get caught, I might do it.",
+      "trait": "good",
+      "reverse": true
+    },
+    {
+      "text": "I would rather improvise than follow a plan.",
+      "trait": "law",
+      "reverse": true
+    },
+    {
+      "text": "Winning matters more to me than being nice.",
+      "trait": "good",
+      "reverse": true
+    },
+    {
+      "text": "Traditions are worth keeping.",
+      "trait": "law",
+      "reverse": false
+    },
+    {
+      "text": "I stand up for people who are treated unfairly.",
+      "trait": "good",
+      "reverse": false
+    }
+  ],
+  "types": [
+    {
+      "key": "lawful-good",
+      "name": "Lawful good",
+      "tagline": "The noble protector",
+      "text": "You do the right thing, and you do it the right way. You keep your word, follow the rules and protect people who need it. You are the knight in shining armour of your friend group.",
+      "daily": "You found a wallet and walked two kilometres to hand it in at the police station.",
+      "power": "Honour you can count on.",
+      "watch": "Sometimes the kindest thing breaks a rule. Don’t let a rulebook stop you from helping."
+    },
+    {
+      "key": "neutral-good",
+      "name": "Neutral good",
+      "tagline": "The kind helper",
+      "text": "You simply want to help. You follow rules when they make sense and ignore them when they get in the way of kindness. What matters is that people are OK.",
+      "daily": "You let the person with one item go ahead of you in the queue, every time.",
+      "power": "Kindness without fuss.",
+      "watch": "Say no sometimes. Your time and energy matter too."
+    },
+    {
+      "key": "chaotic-good",
+      "name": "Chaotic good",
+      "tagline": "The kind rebel",
+      "text": "You have a good heart and no time for silly rules. You follow your conscience, fight unfairness and do good in your own, slightly wild way. Think Robin Hood with a playlist.",
+      "daily": "You started a surprise party for a friend without asking anyone, and it was perfect.",
+      "power": "Courage to do what’s right.",
+      "watch": "Chaos can hurt people by accident. Think one step ahead."
+    },
+    {
+      "key": "lawful-neutral",
+      "name": "Lawful neutral",
+      "tagline": "The fair judge",
+      "text": "You believe in order, fairness and doing things properly. Rules and promises matter more to you than feelings in the moment. People know exactly what to expect from you.",
+      "daily": "You check the instructions before you start building the furniture. All of them.",
+      "power": "Fairness and reliability.",
+      "watch": "Rules are tools, not goals. Ask who they are helping."
+    },
+    {
+      "key": "true-neutral",
+      "name": "True neutral",
+      "tagline": "The balanced one",
+      "text": "You don’t lean far towards rules or chaos, selfishness or sacrifice. You keep things in balance, see every side and choose what makes sense in the moment.",
+      "daily": "Your friends argue about where to eat, and you’re genuinely happy with either.",
+      "power": "Balance and an open mind.",
+      "watch": "Sometimes you need to take a side. Your view counts."
+    },
+    {
+      "key": "chaotic-neutral",
+      "name": "Chaotic neutral",
+      "tagline": "The free spirit",
+      "text": "You follow your own path and value freedom above everything. You’re not out to hurt anyone or to save the world: you just want to do your own thing, your own way.",
+      "daily": "You went out for bread and came back with a kayak.",
+      "power": "Freedom and spontaneity.",
+      "watch": "Freedom is more fun when your friends can still count on you."
+    },
+    {
+      "key": "lawful-evil",
+      "name": "Lawful evil",
+      "tagline": "The mastermind",
+      "text": "You like order, plans and getting your way, in that order. In stories you would be the brilliant villain with a ten-step plan. In real life you are probably just very, very organised and a little bit ruthless at board games.",
+      "daily": "You won the family board game by reading the rules more carefully than anyone else.",
+      "power": "Strategy and discipline.",
+      "watch": "Winning is better when others enjoy the game too."
+    },
+    {
+      "key": "neutral-evil",
+      "name": "Neutral evil",
+      "tagline": "The sly opportunist",
+      "text": "You look out for yourself first. In a story you would be the clever character who always lands on their feet. In real life it probably just means you never lose a negotiation and always get the last slice.",
+      "daily": "Somehow you always end up with the best seat, and nobody knows how.",
+      "power": "Self-reliance and quick thinking.",
+      "watch": "Helping others often helps you too. Try it and see."
+    },
+    {
+      "key": "chaotic-evil",
+      "name": "Chaotic evil",
+      "tagline": "Here for the chaos",
+      "text": "You love chaos and you love to stir things up. In a story you would be the wild villain nobody can predict. In real life you are probably the friend who hides the TV remote and starts debates just for fun.",
+      "daily": "You change everyone’s phone language as a joke, then forget how to change it back.",
+      "power": "Fearless and unpredictable.",
+      "watch": "Mischief is fun until someone really gets hurt. Know where the line is."
+    }
+  ]
+}

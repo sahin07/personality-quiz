@@ -1,0 +1,12 @@
+node_modules
+.next
+data/store
+art-classic
+*.tsbuildinfo
+next-env.d.ts
+.env
+.env.*
+!.env.example
+deploy
+*.zip
+.git

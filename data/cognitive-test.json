@@ -1,0 +1,289 @@
+{
+ "slug": "cognitive-functions-test",
+ "title": "Cognitive functions test",
+ "resultIntro": "Your top function is",
+ "intro": "Twenty-four quick statements, three for each of Carl Jung’s eight cognitive functions. See your scores for Ne, Ni, Se, Si, Te, Ti, Fe and Fi, and the type your function stack points to.",
+ "note": "Free, about four minutes, full result at the end. You can stop and continue later on the same device.",
+ "description": "Free cognitive functions test. 24 statements score all eight Jungian functions, from Ne to Fi, and show which 16 type your function stack points to.",
+ "scale": [
+  "Strongly disagree",
+  "Disagree",
+  "In between",
+  "Agree",
+  "Strongly agree"
+ ],
+ "chapter": 6,
+ "outcome": "strongest",
+ "traits": [
+  {
+   "id": "ne",
+   "name": "Extraverted Intuition (Ne)",
+   "low": "Not you",
+   "high": "Very you",
+   "about": "Exploring possibilities."
+  },
+  {
+   "id": "ni",
+   "name": "Introverted Intuition (Ni)",
+   "low": "Not you",
+   "high": "Very you",
+   "about": "Seeing where things lead."
+  },
+  {
+   "id": "se",
+   "name": "Extraverted Sensing (Se)",
+   "low": "Not you",
+   "high": "Very you",
+   "about": "Living in the moment."
+  },
+  {
+   "id": "si",
+   "name": "Introverted Sensing (Si)",
+   "low": "Not you",
+   "high": "Very you",
+   "about": "Learning from experience."
+  },
+  {
+   "id": "te",
+   "name": "Extraverted Thinking (Te)",
+   "low": "Not you",
+   "high": "Very you",
+   "about": "Organising for results."
+  },
+  {
+   "id": "ti",
+   "name": "Introverted Thinking (Ti)",
+   "low": "Not you",
+   "high": "Very you",
+   "about": "Understanding how things work."
+  },
+  {
+   "id": "fe",
+   "name": "Extraverted Feeling (Fe)",
+   "low": "Not you",
+   "high": "Very you",
+   "about": "Reading and uniting people."
+  },
+  {
+   "id": "fi",
+   "name": "Introverted Feeling (Fi)",
+   "low": "Not you",
+   "high": "Very you",
+   "about": "Following your values."
+  }
+ ],
+ "items": [
+  {
+   "text": "Ideas spark more ideas in my head, one after another.",
+   "trait": "ne",
+   "reverse": false
+  },
+  {
+   "text": "I often get a sudden sense of how things will turn out.",
+   "trait": "ni",
+   "reverse": false
+  },
+  {
+   "text": "I notice what is happening around me right now: sounds, colours and movement.",
+   "trait": "se",
+   "reverse": false
+  },
+  {
+   "text": "I remember the details of past experiences very clearly.",
+   "trait": "si",
+   "reverse": false
+  },
+  {
+   "text": "I like to organise people and tasks to get results.",
+   "trait": "te",
+   "reverse": false
+  },
+  {
+   "text": "I like to understand exactly how something works, step by step.",
+   "trait": "ti",
+   "reverse": false
+  },
+  {
+   "text": "I can feel the mood of a room as soon as I walk in.",
+   "trait": "fe",
+   "reverse": false
+  },
+  {
+   "text": "I know very clearly what feels right or wrong to me, even if others disagree.",
+   "trait": "fi",
+   "reverse": false
+  },
+  {
+   "text": "I love exploring what could be, even if it never happens.",
+   "trait": "ne",
+   "reverse": false
+  },
+  {
+   "text": "I like to find the one deep meaning behind what is happening.",
+   "trait": "ni",
+   "reverse": false
+  },
+  {
+   "text": "I love jumping into action and learning by doing.",
+   "trait": "se",
+   "reverse": false
+  },
+  {
+   "text": "I feel most comfortable with routines and things I know work.",
+   "trait": "si",
+   "reverse": false
+  },
+  {
+   "text": "I judge ideas by whether they work in practice.",
+   "trait": "te",
+   "reverse": false
+  },
+  {
+   "text": "I notice when an argument doesn’t quite make logical sense.",
+   "trait": "ti",
+   "reverse": false
+  },
+  {
+   "text": "I try hard to keep the people around me happy and getting along.",
+   "trait": "fe",
+   "reverse": false
+  },
+  {
+   "text": "Being true to myself matters more than fitting in.",
+   "trait": "fi",
+   "reverse": false
+  },
+  {
+   "text": "I prefer to stick with one idea rather than explore lots of options.",
+   "trait": "ne",
+   "reverse": true
+  },
+  {
+   "text": "I rarely think about where my life is heading in the long run.",
+   "trait": "ni",
+   "reverse": true
+  },
+  {
+   "text": "I often miss what is going on around me because I am lost in thought.",
+   "trait": "se",
+   "reverse": true
+  },
+  {
+   "text": "I don’t care much about traditions or how things were done before.",
+   "trait": "si",
+   "reverse": true
+  },
+  {
+   "text": "Making a plan with clear steps and deadlines feels boring to me.",
+   "trait": "te",
+   "reverse": true
+  },
+  {
+   "text": "I accept explanations without needing to check the logic myself.",
+   "trait": "ti",
+   "reverse": true
+  },
+  {
+   "text": "I don’t really notice when someone in a group feels left out.",
+   "trait": "fe",
+   "reverse": true
+  },
+  {
+   "text": "I usually go along with what others think is right.",
+   "trait": "fi",
+   "reverse": true
+  }
+ ],
+ "types": [
+  {
+   "key": "ne",
+   "name": "Extraverted Intuition (Ne)",
+   "tagline": "Ideas everywhere you look",
+   "text": "Your strongest function is Ne: you see possibilities, connections and new directions everywhere. One idea quickly leads to ten more, and you love brainstorming, exploring and asking “what if?”. Ne is the leading function of ENFP and ENTP types.",
+   "daily": "You start a conversation about lunch and end up planning a business.",
+   "power": "Creativity, curiosity and seeing new options.",
+   "watch": "You can jump to the next idea before finishing the last one.",
+   "wants": "New ideas and new possibilities."
+  },
+  {
+   "key": "ni",
+   "name": "Introverted Intuition (Ni)",
+   "tagline": "You see where things are heading",
+   "text": "Your strongest function is Ni: you look for the deep pattern behind events and often sense how things will turn out. You like to focus on one clear vision and follow it. Ni is the leading function of INFJ and INTJ types.",
+   "daily": "You knew how the film would end after the first scene.",
+   "power": "Insight, focus and long-term vision.",
+   "watch": "Your hunches can feel so certain that you forget to check them.",
+   "wants": "To understand the meaning behind everything."
+  },
+  {
+   "key": "se",
+   "name": "Extraverted Sensing (Se)",
+   "tagline": "Fully in the moment",
+   "text": "Your strongest function is Se: you notice the world around you in rich detail and love to act on it. You learn by doing, react fast and enjoy anything hands-on, from sport to cooking. Se is the leading function of ESFP and ESTP types.",
+   "daily": "You are first on the dance floor and first to catch the falling glass.",
+   "power": "Quick reactions, energy and real-world skill.",
+   "watch": "You can act first and plan later, sometimes much later.",
+   "wants": "Real experiences, right now."
+  },
+  {
+   "key": "si",
+   "name": "Introverted Sensing (Si)",
+   "tagline": "Learns from every experience",
+   "text": "Your strongest function is Si: you remember details clearly and learn from what has worked before. You value routines, traditions and reliability, and people trust you to remember. Si is the leading function of ISFJ and ISTJ types.",
+   "daily": "You remember exactly where everyone sat at last year’s party.",
+   "power": "Memory, reliability and attention to detail.",
+   "watch": "Brand-new ways of doing things can feel uncomfortable.",
+   "wants": "Stability and things done properly."
+  },
+  {
+   "key": "te",
+   "name": "Extraverted Thinking (Te)",
+   "tagline": "Gets things organised and done",
+   "text": "Your strongest function is Te: you like logical plans, clear goals and efficient results. You organise people and tasks naturally, make decisions quickly and judge ideas by whether they work. Te is the leading function of ENTJ and ESTJ types.",
+   "daily": "You turned the group chat chaos into a plan with deadlines.",
+   "power": "Leadership, efficiency and decisive action.",
+   "watch": "You can push for results faster than others are ready.",
+   "wants": "Clear goals and results."
+  },
+  {
+   "key": "ti",
+   "name": "Introverted Thinking (Ti)",
+   "tagline": "Wants to know exactly how it works",
+   "text": "Your strongest function is Ti: you love understanding how things work, taking ideas apart and checking the logic for yourself. You notice inconsistencies quickly and value precise thinking. Ti is the leading function of INTP and ISTP types.",
+   "daily": "You took the remote apart just to see what was inside.",
+   "power": "Precise, independent and logical thinking.",
+   "watch": "You can keep refining an idea instead of sharing it.",
+   "wants": "To understand things fully, on your own terms."
+  },
+  {
+   "key": "fe",
+   "name": "Extraverted Feeling (Fe)",
+   "tagline": "Brings people together",
+   "text": "Your strongest function is Fe: you read people’s moods, care about harmony and help groups get along. You notice who is left out and naturally make others feel welcome. Fe is the leading function of ENFJ and ESFJ types.",
+   "daily": "You can tell a friend is upset from one word in a text.",
+   "power": "Empathy, warmth and bringing people together.",
+   "watch": "You can put everyone’s feelings ahead of your own.",
+   "wants": "Harmony and real connection."
+  },
+  {
+   "key": "fi",
+   "name": "Introverted Feeling (Fi)",
+   "tagline": "Guided by your own values",
+   "text": "Your strongest function is Fi: you have a strong inner sense of what is right for you, and you would rather be true to yourself than fit in. You feel things deeply, even if you show it to few people. Fi is the leading function of INFP and ISFP types.",
+   "daily": "You quietly refused to join in when everyone laughed at someone.",
+   "power": "Authenticity, empathy and strong values.",
+   "watch": "You can keep big feelings inside for too long.",
+   "wants": "To live true to who you are."
+  },
+  {
+   "key": "balanced",
+   "name": "Balanced functions",
+   "tagline": "A bit of everything",
+   "text": "Your eight scores are all close together, so no single function clearly leads. You can switch between ideas and details, logic and feelings, depending on what the moment needs. Try the full test for a clearer picture.",
+   "daily": "You plan the trip, then happily change it on the day.",
+   "power": "Flexibility across many ways of thinking.",
+   "watch": "It can be harder to say what your natural strength is.",
+   "wants": "Variety and balance."
+  }
+ ]
+}

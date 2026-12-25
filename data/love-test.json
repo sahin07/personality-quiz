@@ -1,0 +1,212 @@
+{
+  "slug": "love-language-test",
+  "title": "Love language test",
+  "resultIntro": "Your love language is",
+  "intro": "Twenty quick statements about what makes you feel loved and how you show it. Find your love language, with scores for all five. A free love language test with a quick and a full version.",
+  "note": "Free, about three minutes, full result at the end. Works for partners, friends and family.",
+  "description": "Take the free love language test. 20 statements show what makes you feel loved: words, quality time, gifts, acts of service or physical touch.",
+  "scale": [
+    "Strongly disagree",
+    "Disagree",
+    "In between",
+    "Agree",
+    "Strongly agree"
+  ],
+  "chapter": 5,
+  "outcome": "strongest",
+  "traits": [
+    {
+      "id": "words",
+      "name": "Words",
+      "low": "Words matter less",
+      "high": "Kind words matter a lot",
+      "about": "Compliments, thank-yous, “I love you” and messages that say how someone feels."
+    },
+    {
+      "id": "time",
+      "name": "Quality time",
+      "low": "Time matters less",
+      "high": "Time together matters a lot",
+      "about": "Full attention: talks, walks and time together without phones."
+    },
+    {
+      "id": "gifts",
+      "name": "Gifts",
+      "low": "Gifts matter less",
+      "high": "Gifts matter a lot",
+      "about": "Thoughtful presents, big or small, that show someone was thinking of you."
+    },
+    {
+      "id": "service",
+      "name": "Acts of service",
+      "low": "Help matters less",
+      "high": "Help matters a lot",
+      "about": "Helpful actions, like cooking, fixing things or taking a job off your list."
+    },
+    {
+      "id": "touch",
+      "name": "Physical touch",
+      "low": "Touch matters less",
+      "high": "Touch matters a lot",
+      "about": "Hugs, holding hands and sitting close to the people you love."
+    }
+  ],
+  "items": [
+    {
+      "text": "Hearing “I’m proud of you” means a lot to me.",
+      "trait": "words",
+      "reverse": false
+    },
+    {
+      "text": "The best gift is someone’s full attention.",
+      "trait": "time",
+      "reverse": false
+    },
+    {
+      "text": "I keep small gifts and cards for years.",
+      "trait": "gifts",
+      "reverse": false
+    },
+    {
+      "text": "When someone helps me with a task, I feel really cared for.",
+      "trait": "service",
+      "reverse": false
+    },
+    {
+      "text": "A hug from a friend or family member makes me feel better.",
+      "trait": "touch",
+      "reverse": false
+    },
+    {
+      "text": "A kind message can make my whole day.",
+      "trait": "words",
+      "reverse": false
+    },
+    {
+      "text": "I feel loved when someone puts their phone away to talk to me.",
+      "trait": "time",
+      "reverse": false
+    },
+    {
+      "text": "A surprise present, even a tiny one, makes me feel remembered.",
+      "trait": "gifts",
+      "reverse": false
+    },
+    {
+      "text": "For me, actions speak louder than words.",
+      "trait": "service",
+      "reverse": false
+    },
+    {
+      "text": "I like sitting close to people I love.",
+      "trait": "touch",
+      "reverse": false
+    },
+    {
+      "text": "I like it when people tell me what they like about me.",
+      "trait": "words",
+      "reverse": false
+    },
+    {
+      "text": "A long walk or chat with someone I love is my favourite thing.",
+      "trait": "time",
+      "reverse": false
+    },
+    {
+      "text": "I love choosing the perfect gift for someone.",
+      "trait": "gifts",
+      "reverse": false
+    },
+    {
+      "text": "I show love by doing things for people, like cooking or fixing things.",
+      "trait": "service",
+      "reverse": false
+    },
+    {
+      "text": "A hand on my shoulder tells me someone is there for me.",
+      "trait": "touch",
+      "reverse": false
+    },
+    {
+      "text": "Compliments don’t mean much to me.",
+      "trait": "words",
+      "reverse": true
+    },
+    {
+      "text": "I don’t mind if people are too busy to spend time with me.",
+      "trait": "time",
+      "reverse": true
+    },
+    {
+      "text": "Presents are not really important to me.",
+      "trait": "gifts",
+      "reverse": true
+    },
+    {
+      "text": "I’d rather hear nice words than get help with jobs.",
+      "trait": "service",
+      "reverse": true
+    },
+    {
+      "text": "I don’t like hugs very much.",
+      "trait": "touch",
+      "reverse": true
+    }
+  ],
+  "types": [
+    {
+      "key": "words",
+      "name": "Words of affirmation",
+      "tagline": "Say it out loud",
+      "text": "You feel most loved when people put their feelings into words. A sincere compliment, a thank-you or a sweet message stays with you for days. Harsh words hurt you more than most people realise.",
+      "daily": "You read a kind birthday message five times, then screenshot it.",
+      "power": "You encourage people with exactly the right words.",
+      "watch": "Tell people what you need to hear. They can’t always guess."
+    },
+    {
+      "key": "time",
+      "name": "Quality time",
+      "tagline": "Be here with me",
+      "text": "You feel most loved when someone gives you their full attention. It isn’t about where you go: a long talk or a walk together means more than any gift. Phones at dinner? Not your favourite.",
+      "daily": "Your best memories are long talks that went on until 2 am.",
+      "power": "You make people feel truly listened to.",
+      "watch": "Busy people still care. Plan time together instead of waiting for it."
+    },
+    {
+      "key": "gifts",
+      "name": "Receiving gifts",
+      "tagline": "It’s the thought that counts",
+      "text": "You feel most loved when someone gives you something that shows they were thinking of you. The price doesn’t matter: a shell from a beach or a snack you mentioned once can mean the world.",
+      "daily": "You still have the ticket from your first concert with your best friend.",
+      "power": "You give the most thoughtful presents.",
+      "watch": "Let people know the small things count. Many think gifts must be expensive."
+    },
+    {
+      "key": "service",
+      "name": "Acts of service",
+      "tagline": "Actions speak louder",
+      "text": "You feel most loved when people help you. Making you tea, doing a job you hate or fixing something without being asked says “I care” better than words.",
+      "daily": "Someone did the dishes without asking, and you felt more loved than at your birthday.",
+      "power": "You show love with real, practical help.",
+      "watch": "Ask for help when you need it. You don’t have to do everything yourself."
+    },
+    {
+      "key": "touch",
+      "name": "Physical touch",
+      "tagline": "Closeness says it all",
+      "text": "You feel most loved through warm, friendly closeness: hugs, holding hands or simply sitting side by side. A hug can fix a bad day faster than any words.",
+      "daily": "You greet your favourite people with a big hug, every time.",
+      "power": "You comfort people simply by being close.",
+      "watch": "Not everyone is a hugger. Check what others are comfortable with."
+    },
+    {
+      "key": "balanced",
+      "name": "Fluent in all five",
+      "tagline": "Every kind of love counts",
+      "text": "Your five scores are close together, so you feel loved in many ways: kind words, time, gifts, help and hugs all reach you. That makes you easy to love, and good at loving others in their own language.",
+      "daily": "A hug, a coffee and a “thanks for today” all make you equally happy.",
+      "power": "You understand how different people show love.",
+      "watch": "Notice which one you miss most on hard days. That is your secret top language."
+    }
+  ]
+}

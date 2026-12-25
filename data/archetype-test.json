@@ -1,0 +1,344 @@
+{
+ "slug": "personality-archetype-test",
+ "title": "Personality archetype test",
+ "resultIntro": "Your archetype is",
+ "intro": "Twenty-four quick statements, two for each of the twelve classic archetypes, or thirty-six in the full test. Find out if you are the Hero, the Sage, the Rebel or one of nine others.",
+ "note": "Free, about three minutes, or five for the full test, full result at the end. You can stop and continue later on the same device.",
+ "description": "Take the free personality archetype test. 24 or 36 statements show which of the 12 archetypes you are, from the Hero and the Sage to the Rebel and the Jester.",
+ "scale": [
+  "Strongly disagree",
+  "Disagree",
+  "In between",
+  "Agree",
+  "Strongly agree"
+ ],
+ "chapter": 6,
+ "outcome": "strongest",
+ "traits": [
+  {
+   "id": "innocent",
+   "name": "Innocent",
+   "low": "Not you",
+   "high": "Very you",
+   "about": "The hopeful dreamer."
+  },
+  {
+   "id": "everyman",
+   "name": "Everyman",
+   "low": "Not you",
+   "high": "Very you",
+   "about": "The down-to-earth friend."
+  },
+  {
+   "id": "hero",
+   "name": "Hero",
+   "low": "Not you",
+   "high": "Very you",
+   "about": "The brave challenger."
+  },
+  {
+   "id": "caregiver",
+   "name": "Caregiver",
+   "low": "Not you",
+   "high": "Very you",
+   "about": "The protector."
+  },
+  {
+   "id": "explorer",
+   "name": "Explorer",
+   "low": "Not you",
+   "high": "Very you",
+   "about": "The free spirit."
+  },
+  {
+   "id": "rebel",
+   "name": "Rebel",
+   "low": "Not you",
+   "high": "Very you",
+   "about": "The rule breaker."
+  },
+  {
+   "id": "lover",
+   "name": "Lover",
+   "low": "Not you",
+   "high": "Very you",
+   "about": "The romantic."
+  },
+  {
+   "id": "creator",
+   "name": "Creator",
+   "low": "Not you",
+   "high": "Very you",
+   "about": "The inventor."
+  },
+  {
+   "id": "jester",
+   "name": "Jester",
+   "low": "Not you",
+   "high": "Very you",
+   "about": "The joker."
+  },
+  {
+   "id": "sage",
+   "name": "Sage",
+   "low": "Not you",
+   "high": "Very you",
+   "about": "The wise thinker."
+  },
+  {
+   "id": "magician",
+   "name": "Magician",
+   "low": "Not you",
+   "high": "Very you",
+   "about": "The visionary."
+  },
+  {
+   "id": "ruler",
+   "name": "Ruler",
+   "low": "Not you",
+   "high": "Very you",
+   "about": "The leader."
+  }
+ ],
+ "items": [
+  {
+   "text": "I believe things usually work out for the best.",
+   "trait": "innocent",
+   "reverse": false
+  },
+  {
+   "text": "I just want to fit in and belong.",
+   "trait": "everyman",
+   "reverse": false
+  },
+  {
+   "text": "I love proving I can do hard things.",
+   "trait": "hero",
+   "reverse": false
+  },
+  {
+   "text": "Helping others makes me happiest.",
+   "trait": "caregiver",
+   "reverse": false
+  },
+  {
+   "text": "I get bored if every day is the same.",
+   "trait": "explorer",
+   "reverse": false
+  },
+  {
+   "text": "Rules that make no sense should be broken.",
+   "trait": "rebel",
+   "reverse": false
+  },
+  {
+   "text": "Close relationships are the most important thing in my life.",
+   "trait": "lover",
+   "reverse": false
+  },
+  {
+   "text": "I always want to make something new.",
+   "trait": "creator",
+   "reverse": false
+  },
+  {
+   "text": "I don’t take life too seriously.",
+   "trait": "jester",
+   "reverse": false
+  },
+  {
+   "text": "I want to understand how the world really works.",
+   "trait": "sage",
+   "reverse": false
+  },
+  {
+   "text": "I believe I can turn dreams into reality.",
+   "trait": "magician",
+   "reverse": false
+  },
+  {
+   "text": "I like being in charge.",
+   "trait": "ruler",
+   "reverse": false
+  },
+  {
+   "text": "I like life simple and honest.",
+   "trait": "innocent",
+   "reverse": false
+  },
+  {
+   "text": "I’m happiest as one of the crew, not the star.",
+   "trait": "everyman",
+   "reverse": false
+  },
+  {
+   "text": "Challenges make me try harder.",
+   "trait": "hero",
+   "reverse": false
+  },
+  {
+   "text": "I’m the first to notice when someone needs care.",
+   "trait": "caregiver",
+   "reverse": false
+  },
+  {
+   "text": "I dream of travelling to faraway places.",
+   "trait": "explorer",
+   "reverse": false
+  },
+  {
+   "text": "I like to shake things up.",
+   "trait": "rebel",
+   "reverse": false
+  },
+  {
+   "text": "I love beauty, romance and deep feelings.",
+   "trait": "lover",
+   "reverse": false
+  },
+  {
+   "text": "I have more ideas than time.",
+   "trait": "creator",
+   "reverse": false
+  },
+  {
+   "text": "Making people laugh is my favourite thing.",
+   "trait": "jester",
+   "reverse": false
+  },
+  {
+   "text": "I’d rather know the truth than be comfortable.",
+   "trait": "sage",
+   "reverse": false
+  },
+  {
+   "text": "I love big ideas that change things.",
+   "trait": "magician",
+   "reverse": false
+  },
+  {
+   "text": "I like order, plans and control.",
+   "trait": "ruler",
+   "reverse": false
+  }
+ ],
+ "types": [
+  {
+   "key": "innocent",
+   "name": "The Innocent",
+   "tagline": "Hope in every situation",
+   "text": "You see the world with hope and honesty. You trust people, enjoy simple pleasures and believe good things are coming. Your optimism makes others feel lighter.",
+   "daily": "You find a reason to smile on the greyest Monday.",
+   "power": "Hope and honesty.",
+   "watch": "Not everyone plays fair. Keep your trust, but keep your eyes open too."
+  },
+  {
+   "key": "everyman",
+   "name": "The Everyman",
+   "tagline": "One of the crew",
+   "text": "You are real, friendly and easy to relate to. You don’t need the spotlight: you want to belong, to be useful and to be part of a good group. People feel at home with you.",
+   "daily": "You know everyone at the local café by name.",
+   "power": "Belonging and empathy.",
+   "watch": "You don’t have to blend in. Your own voice matters."
+  },
+  {
+   "key": "hero",
+   "name": "The Hero",
+   "tagline": "Brave when it counts",
+   "text": "You rise to every challenge. Difficult tasks excite you, and when something needs doing, you step forward. You want to prove what courage and hard work can do.",
+   "daily": "You signed up for the hardest race just because someone said you couldn’t.",
+   "power": "Courage and determination.",
+   "watch": "Not every day is a battle. Rest is not losing."
+  },
+  {
+   "key": "caregiver",
+   "name": "The Caregiver",
+   "tagline": "Love in action",
+   "text": "You live to look after others. You notice who needs help, you give generously and you make people feel safe. The world is kinder because of people like you.",
+   "daily": "You bring soup to a sick friend before they even ask.",
+   "power": "Compassion and generosity.",
+   "watch": "Look after yourself as well as you look after others."
+  },
+  {
+   "key": "explorer",
+   "name": "The Explorer",
+   "tagline": "Always seeking more",
+   "text": "You need freedom and new horizons. You want to see new places, try new things and find out who you are along the way. A boring routine feels like a cage.",
+   "daily": "Your bucket list is three pages long, and you keep adding to it.",
+   "power": "Curiosity and independence.",
+   "watch": "The best adventures sometimes happen close to home."
+  },
+  {
+   "key": "rebel",
+   "name": "The Rebel",
+   "tagline": "Here to change the rules",
+   "text": "You question everything and you’re not afraid to stand out. When something is unfair or outdated, you want to break it and build something better.",
+   "daily": "Someone says “That’s just how it’s done”, and you immediately ask “Why?”.",
+   "power": "Courage to change things.",
+   "watch": "Not every rule is the enemy. Pick your battles."
+  },
+  {
+   "key": "lover",
+   "name": "The Lover",
+   "tagline": "Deep connections",
+   "text": "You live for closeness, beauty and real feeling. Friends, partners and family are your world, and you make the people you love feel special.",
+   "daily": "You remember the song that was playing when you met your best friend.",
+   "power": "Passion and devotion.",
+   "watch": "Your worth doesn’t depend on anyone else’s love."
+  },
+  {
+   "key": "creator",
+   "name": "The Creator",
+   "tagline": "Born to make things",
+   "text": "You need to create. Art, stories, music, recipes or inventions: you want to bring something new into the world that didn’t exist before.",
+   "daily": "You have six unfinished projects, and you love every one of them.",
+   "power": "Imagination and skill.",
+   "watch": "Done is better than perfect. Share your work."
+  },
+  {
+   "key": "jester",
+   "name": "The Jester",
+   "tagline": "Life is meant to be fun",
+   "text": "You bring joy wherever you go. You find the funny side of everything and remind people not to take life too seriously. A room is brighter with you in it.",
+   "daily": "You turned a broken-down bus into the funniest story of the year.",
+   "power": "Joy and lightness.",
+   "watch": "Humour can hide feelings. Let people see the serious side too."
+  },
+  {
+   "key": "sage",
+   "name": "The Sage",
+   "tagline": "Truth above all",
+   "text": "You seek wisdom and truth. You love learning, you think before you speak and people come to you for thoughtful advice.",
+   "daily": "You went to look up one fact and came back three hours later knowing everything about octopuses.",
+   "power": "Wisdom and clear thinking.",
+   "watch": "Knowing is not the same as doing. Act on what you learn."
+  },
+  {
+   "key": "magician",
+   "name": "The Magician",
+   "tagline": "Dreams into reality",
+   "text": "You see possibilities everywhere and you know how to make them real. You transform situations, people and ideas, and you inspire others to believe in change.",
+   "daily": "You turned a crazy idea from a late-night chat into a real plan by morning.",
+   "power": "Vision and transformation.",
+   "watch": "Keep your feet on the ground while your head is in the stars."
+  },
+  {
+   "key": "ruler",
+   "name": "The Ruler",
+   "tagline": "Order and leadership",
+   "text": "You take responsibility and bring order to chaos. You like to lead, to plan and to make sure things run well. People trust you to take charge.",
+   "daily": "The group trip only happened because you made the spreadsheet.",
+   "power": "Leadership and responsibility.",
+   "watch": "You can’t control everything. Let others lead sometimes."
+  },
+  {
+   "key": "balanced",
+   "name": "The Many-Sided",
+   "tagline": "A little of every archetype",
+   "text": "Your twelve archetype scores are close together, so no single one leads. You can be a hero, a sage, a jester or a caregiver, depending on what the story needs.",
+   "daily": "In one week you lead a project, look after a friend and plan a wild trip.",
+   "power": "Range and flexibility.",
+   "watch": "Look at your top three scores. Together they tell your story best."
+  }
+ ]
+}

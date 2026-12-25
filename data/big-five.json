@@ -1,0 +1,169 @@
+{
+ "slug": "big-five-personality-test",
+ "title": "Free Big Five personality test",
+ "intro": "Twenty short statements, or fifty in the full test. Five traits. One manga character drawn from your scores.",
+ "note": "Free, about three minutes, or six for the full test, full result at the end. You can stop and continue later on the same device.",
+ "description": "Free Big Five personality test with 20 or 50 questions. See your scores for openness, conscientiousness, extraversion, agreeableness and calm under stress.",
+ "scale": [
+  "Strongly disagree",
+  "Disagree",
+  "In between",
+  "Agree",
+  "Strongly agree"
+ ],
+ "traits": [
+  {
+   "id": "openness",
+   "name": "Openness",
+   "low": "Practical",
+   "high": "Curious",
+   "about": "How much you enjoy new ideas, imagination and abstract thinking.",
+   "lowText": "You like things real, clear and useful. You trust what works, and you don’t need a theory for everything.",
+   "midText": "You enjoy a new idea, as long as it leads somewhere. You can dream and still keep your feet on the ground.",
+   "highText": "Your mind wanders to interesting places. You love ideas, questions and things that don’t have one right answer."
+  },
+  {
+   "id": "conscientiousness",
+   "name": "Conscientiousness",
+   "low": "Easygoing",
+   "high": "Organised",
+   "about": "How much you plan, tidy and finish what you start.",
+   "lowText": "You stay flexible and go with the moment. Plans are a suggestion, and a little mess never hurt anyone.",
+   "midText": "You plan when it matters and relax when it doesn’t. People can count on you without getting a spreadsheet.",
+   "highText": "You like order, and you do what you said you would do. Details and deadlines are safe with you."
+  },
+  {
+   "id": "extraversion",
+   "name": "Extraversion",
+   "low": "Quiet",
+   "high": "Outgoing",
+   "about": "How much energy you get from being around people.",
+   "lowText": "You recharge alone or with a few people you trust. You listen more than you speak, and you miss very little.",
+   "midText": "You enjoy people and you enjoy peace. A good week has some of both.",
+   "highText": "People give you energy. You start conversations easily, and you don’t mind being noticed."
+  },
+  {
+   "id": "agreeableness",
+   "name": "Agreeableness",
+   "low": "Direct",
+   "high": "Warm",
+   "about": "How much you focus on other people’s feelings.",
+   "lowText": "You say what you think and judge things on facts. People know where they stand with you.",
+   "midText": "You care about others and still stand up for yourself. You can be kind and say no.",
+   "highText": "You notice how people feel, and you want to help. Others relax around you."
+  },
+  {
+   "id": "calm",
+   "name": "Calm under stress",
+   "low": "Sensitive",
+   "high": "Steady",
+   "about": "How calm you stay when things go wrong. Psychologists call it emotional stability, the opposite of neuroticism.",
+   "lowText": "You feel things strongly, and stress can stay with you. The same sensitivity helps you notice problems early.",
+   "midText": "Some days get to you and some don’t. You usually find your balance again.",
+   "highText": "It takes a lot to shake you. You recover quickly, and you help others stay calm."
+  }
+ ],
+ "items": [
+  {
+   "text": "I am the life of the party",
+   "trait": "extraversion",
+   "reverse": false
+  },
+  {
+   "text": "I feel little concern for others",
+   "trait": "agreeableness",
+   "reverse": true
+  },
+  {
+   "text": "I am always prepared",
+   "trait": "conscientiousness",
+   "reverse": false
+  },
+  {
+   "text": "I get stressed out easily",
+   "trait": "calm",
+   "reverse": true
+  },
+  {
+   "text": "I have a rich vocabulary",
+   "trait": "openness",
+   "reverse": false
+  },
+  {
+   "text": "I don’t talk a lot",
+   "trait": "extraversion",
+   "reverse": true
+  },
+  {
+   "text": "I am interested in people",
+   "trait": "agreeableness",
+   "reverse": false
+  },
+  {
+   "text": "I leave my belongings around",
+   "trait": "conscientiousness",
+   "reverse": true
+  },
+  {
+   "text": "I am relaxed most of the time",
+   "trait": "calm",
+   "reverse": false
+  },
+  {
+   "text": "I have difficulty understanding abstract ideas",
+   "trait": "openness",
+   "reverse": true
+  },
+  {
+   "text": "I feel comfortable around people",
+   "trait": "extraversion",
+   "reverse": false
+  },
+  {
+   "text": "I insult people",
+   "trait": "agreeableness",
+   "reverse": true
+  },
+  {
+   "text": "I pay attention to details",
+   "trait": "conscientiousness",
+   "reverse": false
+  },
+  {
+   "text": "I worry about things",
+   "trait": "calm",
+   "reverse": true
+  },
+  {
+   "text": "I have a vivid imagination",
+   "trait": "openness",
+   "reverse": false
+  },
+  {
+   "text": "I keep in the background",
+   "trait": "extraversion",
+   "reverse": true
+  },
+  {
+   "text": "I sympathize with others’ feelings",
+   "trait": "agreeableness",
+   "reverse": false
+  },
+  {
+   "text": "I make a mess of things",
+   "trait": "conscientiousness",
+   "reverse": true
+  },
+  {
+   "text": "I seldom feel blue",
+   "trait": "calm",
+   "reverse": false
+  },
+  {
+   "text": "I am not interested in abstract ideas",
+   "trait": "openness",
+   "reverse": true
+  }
+ ],
+ "chapter": 10
+}

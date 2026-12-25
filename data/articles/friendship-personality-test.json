@@ -1,0 +1,164 @@
+{
+ "headline": "What kind of friend are you? The five friendship personalities",
+ "keywords": [
+  "friendship personality test",
+  "what kind of friend am i",
+  "friendship quiz",
+  "friend type quiz",
+  "what type of friend are you",
+  "best friend quiz",
+  "friendship style",
+  "good friend qualities"
+ ],
+ "published": "2026-12-23",
+ "updated": "2026-12-23",
+ "sections": [
+  {
+   "id": "friend-roles",
+   "heading": "Every friend brings something different",
+   "blocks": [
+    "Think about your closest friends for a moment. Chances are, they are not all the same. One is the person you call at 2 a.m. Another is the one who makes every outing ten times more fun. Someone always tells you the truth, even when it stings, and someone else is forever dragging you into new adventures.",
+    "None of these is the “right” way to be a friend. They are different gifts. Our [friendship personality test](/friendship-personality-test/) helps you see which gift you bring most often, and which ones you might want to give a little more."
+   ]
+  },
+  {
+   "id": "old-question",
+   "heading": "An old question: what makes a good friend?",
+   "blocks": [
+    "People have been asking this for thousands of years. The Greek philosopher Aristotle, writing in the fourth century BCE, described three kinds of friendship. Friendships of utility are based on being useful to each other, like classmates who help with homework. Friendships of pleasure are based on enjoying each other’s company. Friendships of virtue, which he thought were the rarest and best, are based on caring about the other person for who they are.",
+    "Modern research adds a practical twist. In a 2018 study, the communication researcher Jeffrey Hall estimated how much time it takes for acquaintances to become friends. His results suggested that it takes roughly 50 hours together to move from acquaintance to casual friend, around 90 hours to become a real friend, and more than 200 hours to become a close friend. In other words, friendship is built by spending time, not just by liking each other."
+   ]
+  },
+  {
+   "id": "five-traits",
+   "heading": "The five friendship traits we measure",
+   "blocks": [
+    "You answer 20 statements, four for each trait, and get a score from 0 to 100 on each.",
+    {
+     "table": {
+      "head": [
+       "Trait",
+       "Low end",
+       "High end",
+       "Result if it is your strongest"
+      ],
+      "rows": [
+       [
+        "Loyalty",
+        "Lets friendships drift",
+        "Friends for life",
+        "The Rock: always there, no matter what"
+       ],
+       [
+        "Fun",
+        "Quiet and calm",
+        "Brings the fun",
+        "The Sunshine: life is better with you around"
+       ],
+       [
+        "Support",
+        "Not sure what to say",
+        "Great listener",
+        "The Listener: a safe place to land"
+       ],
+       [
+        "Adventure",
+        "Likes the usual plans",
+        "Always up for new things",
+        "The Adventurer: let’s go!"
+       ],
+       [
+        "Honesty",
+        "Keeps things smooth",
+        "Tells the truth",
+        "The Truth-Teller: honest, because you care"
+       ]
+      ]
+     }
+    },
+    "If all five scores sit less than 12 points apart, your result is The All-in-One Friend, someone who brings a bit of everything.",
+    "Want a clearer answer? The Full test has 40 statements, eight for each trait, so your strongest friendship trait has to stand out over many more answers."
+   ]
+  },
+  {
+   "id": "six-results",
+   "heading": "The friendship personalities",
+   "blocks": [
+    {
+     "h3": "The Rock"
+    },
+    "Rocks stay. They remember birthdays, keep in touch after people move away and show up when things go wrong. Their friendships often last for decades. They sometimes struggle to let go of friendships that have run their course.",
+    {
+     "h3": "The Sunshine"
+    },
+    "Sunshines make life brighter. They plan the fun, laugh the loudest and turn ordinary days into stories. Friends feel lighter around them. Their growth area is being comfortable in sad or serious moments too.",
+    {
+     "h3": "The Listener"
+    },
+    "Listeners are a safe place to land. They let you finish, ask good questions and never make your problem about them. They need friends who listen back.",
+    {
+     "h3": "The Adventurer"
+    },
+    "Adventurers push their friends out of their comfort zones, toward a new food, a spontaneous trip or a club they would never have joined alone. Life with them is never boring, though calmer friends may sometimes need a slower pace.",
+    {
+     "h3": "The Truth-Teller"
+    },
+    "Truth-Tellers say what others will not, because they care. They are the friend who tells you there is spinach in your teeth and that your ex was not good for you. The trick is timing and kindness, so honesty lands as help, not criticism.",
+    {
+     "h3": "The All-in-One Friend"
+    },
+    "All-in-One Friends adapt to what each friend needs. They can listen, joke, stay loyal and be honest. They are wonderful friends to have; they just need to remember to ask for what they need as well."
+   ]
+  },
+  {
+   "id": "mix-in-groups",
+   "heading": "Why friend groups need a mix",
+   "blocks": [
+    "A group made only of Sunshines would have a great time and might never deal with a problem. A group of Truth-Tellers would be honest, but maybe a little bruising. The best friend groups tend to have a blend: someone to plan the fun, someone to listen, someone to push for new experiences and someone to keep everyone honest.",
+    "If your group feels stuck, look at which friendship personality is missing. You might find that you can step into that role yourself, even a little."
+   ]
+  },
+  {
+   "id": "friendships-change",
+   "heading": "When friendships change",
+   "blocks": [
+    "Friendships naturally shift as life changes. Moving schools, starting work, moving cities or having a family can change how often you see people and what you need from each other. Research on friendship consistently finds that time together and regular contact matter a lot, so it is normal for some friendships to grow closer and others to drift.",
+    "Each friendship personality handles change differently. Rocks often keep in touch across years and distances. Sunshines and Adventurers tend to make new friends quickly in new places. Listeners may take longer to open up, but their friendships are often deep. Truth-Tellers may find that some friendships end over honest disagreements, and others become stronger because of them.",
+    "If a friendship matters to you, small regular contact goes a long way: a short message, a shared joke or a quick call. And if a friendship has drifted, it is often easier to reconnect than people expect."
+   ]
+  },
+  {
+   "id": "being-better-friend",
+   "heading": "Small ways to be an even better friend",
+   "blocks": [
+    {
+     "ul": [
+      "Rocks: check that the friendship is two-way, and let friends look after you sometimes.",
+      "Sunshines: ask one deeper question this week, and listen to the full answer.",
+      "Listeners: share something about yourself, so friends can get to know you too.",
+      "Adventurers: plan one cosy, ordinary hangout for the friend who likes calm.",
+      "Truth-Tellers: start with what you appreciate before sharing a hard truth."
+     ]
+    },
+    "Friendship personalities can change over time, especially as life moves on with school, work and family. Retaking it after a big change, like a new school or job, can show how you have grown as a friend."
+   ]
+  },
+  {
+   "id": "next",
+   "heading": "Compare with your friends",
+   "blocks": [
+    "The best way to use this test is with friends. Send your compare link and see how your personalities fit together on the [friend compare page](/compare/). You might also like the [social personality test](/social-personality-test/), which looks at your role in bigger groups, the [love language test](/love-language-test/), which works for friendships too, and the [texting style quiz](/texting-style-quiz/), which explains a lot of small friend-group misunderstandings. This test is for fun and self-reflection.",
+    "Looking for more? Take the [dog personality quiz](/dog-personality-quiz/), then compare with the [attachment style quiz](/attachment-style-quiz/) and the [communication style test](/communication-style-test/).",
+    "Find more like this in our [relationship and friendship quizzes](/relationship-quizzes/)."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "text": "Aristotle. Nicomachean Ethics, Books VIII–IX (4th century BCE)."
+  },
+  {
+   "text": "Hall, J. A. (2019). How many hours does it take to make a friend? Journal of Social and Personal Relationships, 36(4), 1278–1296."
+  }
+ ]
+}

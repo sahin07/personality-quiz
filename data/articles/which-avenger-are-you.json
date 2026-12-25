@@ -1,0 +1,188 @@
+{
+ "headline": "Which Avenger are you? The six heroes and what they say about you",
+ "keywords": [
+  "which avenger are you",
+  "avengers personality quiz",
+  "marvel personality quiz",
+  "which marvel character are you",
+  "avengers quiz",
+  "iron man personality",
+  "captain america personality",
+  "thor personality",
+  "spider-man personality",
+  "avengers doomsday"
+ ],
+ "published": "2026-12-24",
+ "updated": "2026-12-24",
+ "sections": [
+  {
+   "id": "why-avengers",
+   "heading": "Why everyone wants to know which Avenger they are",
+   "blocks": [
+    "The Avengers first appeared in Marvel comics in 1963, created by Stan Lee and Jack Kirby. Decades later, the films turned them into some of the most famous characters in the world, and in December 2026 Avengers: Doomsday brought the team back to cinemas with a record-breaking opening weekend.",
+    "Part of the appeal is that the team is built from opposites. A billionaire genius works beside a soldier from the 1940s, a god from another realm and a teenager from Queens. Everyone can see a bit of themselves in at least one of them.",
+    "Our [which Avenger are you](/which-avenger-are-you/) quiz finds the hero whose personality matches yours. It does not ask what powers you would like. It asks how you behave, and the answer is often surprising."
+   ]
+  },
+  {
+   "id": "films",
+   "heading": "The Avengers on screen",
+   "blocks": [
+    "The team first assembled on screen in The Avengers in 2012, followed by Age of Ultron in 2015, Infinity War in 2018 and Endgame in 2019, which ended one big chapter of the story. Each film added new heroes and changed old ones, so fans have watched these characters grow for well over a decade.",
+    "That long history is why the personalities feel so detailed. We have seen Iron Man learn to put others first, Captain America question the people he trusted and Thor discover that strength is not the same as wisdom. Our quiz draws on those core traits rather than any single film."
+   ]
+  },
+  {
+   "id": "six-heroes",
+   "heading": "The six Avengers in our quiz",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Hero",
+       "Personality",
+       "Superpower in real life",
+       "Weak spot"
+      ],
+      "rows": [
+       [
+        "Iron Man",
+        "Clever, witty, confident",
+        "Inventing solutions",
+        "A big ego"
+       ],
+       [
+        "Captain America",
+        "Principled, loyal, steady",
+        "Leading by example",
+        "Stubbornness"
+       ],
+       [
+        "Thor",
+        "Bold, warm, dramatic",
+        "Courage and energy",
+        "Acting before thinking"
+       ],
+       [
+        "Black Widow",
+        "Strategic, private, calm",
+        "Reading people",
+        "Keeping walls up"
+       ],
+       [
+        "Hulk",
+        "Smart, caring, intense",
+        "Strength and honesty",
+        "Bottled-up feelings"
+       ],
+       [
+        "Spider-Man",
+        "Curious, funny, kind",
+        "Helping people",
+        "Taking on too much"
+       ]
+      ]
+     }
+    },
+    {
+     "h3": "Iron Man"
+    },
+    "Iron Man types are the inventors and problem-solvers. They think fast, talk faster and love a challenge that everyone else calls impossible. Their lesson is to let others help.",
+    {
+     "h3": "Captain America"
+    },
+    "Captain America types are the moral centre of any group. They keep promises, defend people who cannot defend themselves and lead by doing the right thing, even when it is hard.",
+    {
+     "h3": "Thor"
+    },
+    "Thor types are larger than life. They are warm, loyal and brave, and they bring energy to every room, along with a bit of drama.",
+    {
+     "h3": "Black Widow"
+    },
+    "Black Widow types notice everything. They are calm in a crisis, adapt quickly and care deeply about their team, even if they rarely say so.",
+    {
+     "h3": "Hulk"
+    },
+    "Hulk types are thoughtful and brilliant, with strong feelings underneath. They are learning to use their power wisely, and they are fiercely protective of people who are treated unfairly.",
+    {
+     "h3": "Spider-Man"
+    },
+    "Spider-Man types are the friendly helpers. They are curious, funny and kind, and they try to help everyone, sometimes forgetting to look after themselves."
+   ]
+  },
+  {
+   "id": "team",
+   "heading": "What the Avengers teach us about teamwork",
+   "blocks": [
+    "The Avengers work because their differences fit together. Iron Man brings ideas, Captain America brings principles, Thor brings courage, Black Widow brings strategy, Hulk brings strength and Spider-Man brings heart. The stories are at their best when the heroes argue, listen and then combine their strengths.",
+    "Real teams are similar. A group of six Iron Men would invent a lot and agree on very little. If you take the quiz with friends, look at how your results combine: a group with a planner, a leader and a helper usually works better than a group of the same type."
+   ]
+  },
+  {
+   "id": "getting-along",
+   "heading": "Which Avengers get along best?",
+   "blocks": [
+    {
+     "ul": [
+      "Iron Man and Spider-Man: the mentor and the student, full of ideas and jokes.",
+      "Captain America and Black Widow: steady, trusted partners who plan well together.",
+      "Thor and Hulk: two powerhouses who compete and laugh in equal measure.",
+      "Iron Man and Captain America: brilliant together, but expect strong debates."
+     ]
+    },
+    "Use this when comparing results with friends: opposites can make the strongest teams, as long as everyone listens."
+   ]
+  },
+  {
+   "id": "how-it-works",
+   "heading": "How the quiz picks your Avenger",
+   "blocks": [
+    "The quick quiz has nine questions. Each one has four answers, and each answer belongs to one of the six heroes. Every hero appears exactly six times, so no one gets an unfair head start.",
+    "At the end, the quiz counts your answers. The hero you chose most often is your result. If two tie, your most recent answer decides. The full version has 36 questions, with every hero appearing 24 times.",
+    "The questions are about you, not about any film, so there are no spoilers for Avengers: Doomsday or any other Marvel story.",
+    "There are no right or wrong answers. Pick the option that feels most like you on a normal day, not the one your favourite hero would choose."
+   ]
+  },
+  {
+   "id": "your-result",
+   "heading": "Reading your result",
+   "blocks": [
+    {
+     "ul": [
+      "Look at your second hero. A Captain America with a strong Spider-Man streak is a kind, principled helper; with a Black Widow streak, a careful strategist.",
+      "A Hulk result is not about anger. It means you feel things deeply and stand up for what is fair.",
+      "If you hoped for a different hero, take the full version. More questions often make the result clearer.",
+      "Share your card with friends and build your own team."
+     ]
+    },
+    "If you would rather design your own hero, the [superpower personality test](/superpower-personality-test/) matches you with a power instead of a character."
+   ]
+  },
+  {
+   "id": "heroes-and-personality",
+   "heading": "Superheroes and personality",
+   "blocks": [
+    "Superheroes are popular partly because each one is a clear personality type in a costume. Psychologists have even found that imagining yourself as a hero can help. In a 2017 study, children who pretended to be a hard-working character such as Batman kept going longer on a boring task.",
+    "So enjoy your result, and borrow your hero’s best quality when you need it: Iron Man’s creativity before a project, Captain America’s honesty in a tough conversation, or Spider-Man’s kindness on a hard day."
+   ]
+  },
+  {
+   "id": "next",
+   "heading": "Where to go next",
+   "blocks": [
+    "Find your fantasy class with the [RPG class quiz](/rpg-class-quiz/), see if you are the [hero or villain](/hero-or-villain-quiz/) of the story, or discover your [Dune house or faction](/dune-personality-test/).",
+    "All our film and series quizzes are collected in the [movie and TV personality quizzes](/movie-tv-quizzes/) section.",
+    "Prefer the small screen? Try the [TV show character quiz](/tv-show-character-quiz/).",
+    "Want a classic film role instead? Take the [movie character quiz](/which-movie-character-are-you/)."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "text": "Lee, S., & Kirby, J. (1963). The Avengers #1. Marvel Comics."
+  },
+  {
+   "text": "White, R. E., Prager, E. O., Schaefer, C., Kross, E., Duckworth, A. L., & Carlson, S. M. (2017). The “Batman Effect”: Improving perseverance in young children. Child Development, 88(5), 1563–1571."
+  }
+ ]
+}

@@ -1,0 +1,195 @@
+{
+  "slug": "social-personality-test",
+  "title": "Social personality test",
+  "intro": "Twenty quick statements about how you act with friends and in groups. Are you the spark, the captain, the caretaker or the entertainer? Find out with your own manga character.",
+  "note": "Free, about three minutes, full result at the end. You can stop and continue later on the same device.",
+  "description": "Take the free social personality test. 20 statements show your role in a group: the spark, the captain, the caretaker, the entertainer or the chameleon.",
+  "scale": [
+    "Strongly disagree",
+    "Disagree",
+    "In between",
+    "Agree",
+    "Strongly agree"
+  ],
+  "chapter": 4,
+  "outcome": "strongest",
+  "traits": [
+    {
+      "id": "energy",
+      "name": "Social energy",
+      "low": "Small groups",
+      "high": "Big groups",
+      "about": "How much you enjoy big groups, new people and being in the middle of things."
+    },
+    {
+      "id": "lead",
+      "name": "Leading",
+      "low": "Happy to follow",
+      "high": "Takes charge",
+      "about": "How often you make the plan, speak up and guide the group."
+    },
+    {
+      "id": "care",
+      "name": "Caring",
+      "low": "Gives people space",
+      "high": "Looks after everyone",
+      "about": "How much you notice and look after the people around you."
+    },
+    {
+      "id": "fun",
+      "name": "Playfulness",
+      "low": "Serious and steady",
+      "high": "Brings the fun",
+      "about": "How much you joke, play and turn ordinary moments into fun."
+    }
+  ],
+  "items": [
+    {
+      "text": "I love being in the middle of a big group.",
+      "trait": "energy",
+      "reverse": false
+    },
+    {
+      "text": "In a group, I often end up making the plan.",
+      "trait": "lead",
+      "reverse": false
+    },
+    {
+      "text": "I notice when someone in the group is left out.",
+      "trait": "care",
+      "reverse": false
+    },
+    {
+      "text": "I’m usually the one making people laugh.",
+      "trait": "fun",
+      "reverse": false
+    },
+    {
+      "text": "I’d rather see one friend than ten.",
+      "trait": "energy",
+      "reverse": true
+    },
+    {
+      "text": "I’m happy to let others decide where we go.",
+      "trait": "lead",
+      "reverse": true
+    },
+    {
+      "text": "I remember my friends’ birthdays and big days.",
+      "trait": "care",
+      "reverse": false
+    },
+    {
+      "text": "I love silly games and inside jokes.",
+      "trait": "fun",
+      "reverse": false
+    },
+    {
+      "text": "I talk to strangers easily at events.",
+      "trait": "energy",
+      "reverse": false
+    },
+    {
+      "text": "I speak up when the group is stuck.",
+      "trait": "lead",
+      "reverse": false
+    },
+    {
+      "text": "Other people’s problems are theirs to fix.",
+      "trait": "care",
+      "reverse": true
+    },
+    {
+      "text": "I prefer serious talks to joking around.",
+      "trait": "fun",
+      "reverse": true
+    },
+    {
+      "text": "Big parties make me tired quickly.",
+      "trait": "energy",
+      "reverse": true
+    },
+    {
+      "text": "I don’t like being in charge.",
+      "trait": "lead",
+      "reverse": true
+    },
+    {
+      "text": "I check in on friends when they seem down.",
+      "trait": "care",
+      "reverse": false
+    },
+    {
+      "text": "I can turn a boring day into an adventure.",
+      "trait": "fun",
+      "reverse": false
+    },
+    {
+      "text": "I’m usually the one who invites everyone.",
+      "trait": "energy",
+      "reverse": false
+    },
+    {
+      "text": "People often ask me what to do next.",
+      "trait": "lead",
+      "reverse": false
+    },
+    {
+      "text": "I forget to ask how people are doing.",
+      "trait": "care",
+      "reverse": true
+    },
+    {
+      "text": "People sometimes say I’m too serious.",
+      "trait": "fun",
+      "reverse": true
+    }
+  ],
+  "types": [
+    {
+      "key": "energy",
+      "name": "The Spark",
+      "tagline": "The life of the room",
+      "text": "You light up a group. You love meeting people, you talk to anyone and you’re usually the one who gets everyone together. Parties feel more alive when you arrive.",
+      "daily": "You go out for one coffee and come home with three new friends and a weekend plan.",
+      "power": "Bringing people together and making them feel welcome.",
+      "watch": "Quiet friends need a little space to shine too."
+    },
+    {
+      "key": "lead",
+      "name": "The Captain",
+      "tagline": "The group follows your lead",
+      "text": "You take charge naturally. When the group can’t decide, you make the plan, and when things get stuck, you speak up. People trust you to get things moving.",
+      "daily": "Twelve people can’t pick a restaurant. You pick one, book it and send the map.",
+      "power": "Decisions, direction and confidence.",
+      "watch": "Ask what others want before you decide for everyone."
+    },
+    {
+      "key": "care",
+      "name": "The Caretaker",
+      "tagline": "Everyone is safe with you",
+      "text": "You look after your people. You notice who is left out, remember the important days and check in when someone seems down. Friends feel seen and cared for around you.",
+      "daily": "You leave the party with a friend who’s had a hard day, and you’re both glad you did.",
+      "power": "Kindness, loyalty and attention.",
+      "watch": "Let other people look after you sometimes too."
+    },
+    {
+      "key": "fun",
+      "name": "The Entertainer",
+      "tagline": "Laughter follows you",
+      "text": "You bring the fun. You make people laugh, start the silly games and turn a boring day into a story worth telling. Groups relax when you’re around.",
+      "daily": "A delayed train turns into the best hour of the trip because you invented a game.",
+      "power": "Humour, energy and lightness.",
+      "watch": "Some moments need you to be serious. Your friends will love that side too."
+    },
+    {
+      "key": "balanced",
+      "name": "The Chameleon",
+      "tagline": "You fit into every group",
+      "text": "Your four social sides are close together. You can lead, care, joke or just enjoy the crowd, depending on who you’re with. You fit in almost anywhere, and every group gets something different from you.",
+      "daily": "At lunch you plan the trip, at the party you tell the jokes and at night you listen to a friend for an hour.",
+      "power": "Reading the room and adapting.",
+      "watch": "Make sure your friends get to know the real you, not just the role you play."
+    }
+  ]
+}

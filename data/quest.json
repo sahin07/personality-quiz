@@ -1,0 +1,1580 @@
+{
+ "slug": "quest",
+ "title": "Personality Quest",
+ "description": "Play Personality Quest, a free personality game. Travel through seven worlds, make choices, shape your manga character and discover your ending.",
+ "levels": [
+  {
+   "id": "spark-village",
+   "name": "Spark Village",
+   "image": "/art/worlds/spark-village.svg",
+   "play": "Quick this-or-that picks to warm up.",
+   "reveals": "Your first character shape",
+   "intro": "You wake up in a small village. Everyone seems to be waiting for you. Pick fast, and don’t think too hard.",
+   "outro": "The villagers cheer. Someone hands you a badge with a spark on it. The sea is just over the hill.",
+   "steps": [
+    {
+     "kind": "choice",
+     "text": "You wake up in a new place.",
+     "options": [
+      {
+       "text": "Knock on every door",
+       "effects": {
+        "extraversion": 2
+       }
+      },
+      {
+       "text": "Look around quietly first",
+       "effects": {
+        "extraversion": -2
+       }
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "text": "A sign says KEEP OUT.",
+     "options": [
+      {
+       "text": "Go in",
+       "effects": {
+        "openness": 2
+       }
+      },
+      {
+       "text": "Keep walking",
+       "effects": {
+        "openness": -1,
+        "conscientiousness": 1
+       }
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "text": "Your bag is…",
+     "options": [
+      {
+       "text": "Packed and labelled",
+       "effects": {
+        "conscientiousness": 2
+       }
+      },
+      {
+       "text": "Around here somewhere",
+       "effects": {
+        "conscientiousness": -2
+       }
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "text": "Someone drops their apples.",
+     "options": [
+      {
+       "text": "Help pick them up",
+       "effects": {
+        "agreeableness": 2
+       }
+      },
+      {
+       "text": "They’ve got it, I think",
+       "effects": {
+        "agreeableness": -2
+       }
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "text": "The ground shakes.",
+     "options": [
+      {
+       "text": "Stay calm",
+       "effects": {
+        "calm": 2
+       }
+      },
+      {
+       "text": "Run!",
+       "effects": {
+        "calm": -2
+       }
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "text": "Two roads lead out.",
+     "options": [
+      {
+       "text": "The strange, twisty one",
+       "effects": {
+        "openness": 2
+       }
+      },
+      {
+       "text": "The straight one",
+       "effects": {
+        "openness": -2
+       }
+      }
+     ]
+    }
+   ],
+   "advanced": [
+    {
+     "kind": "choice",
+     "text": "The village asks for your help tonight. You pick…",
+     "options": [
+      {
+       "text": "Give a speech at the festival",
+       "effects": {
+        "extraversion": 2,
+        "calm": -1
+       }
+      },
+      {
+       "text": "Plant trees with the children",
+       "effects": {
+        "agreeableness": 2,
+        "openness": 1
+       }
+      },
+      {
+       "text": "Guard the gate alone",
+       "effects": {
+        "extraversion": -2,
+        "conscientiousness": 2
+       }
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "text": "A stranger offers to swap your map for a mystery box.",
+     "options": [
+      {
+       "text": "Swap. Mysteries are fun",
+       "effects": {
+        "openness": 2,
+        "conscientiousness": -1
+       }
+      },
+      {
+       "text": "Keep my map, politely",
+       "effects": {
+        "conscientiousness": 2,
+        "openness": -1
+       }
+      },
+      {
+       "text": "Ask what’s inside first",
+       "effects": {
+        "calm": 1,
+        "openness": 1,
+        "agreeableness": -1
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "party-island",
+   "name": "Party Island",
+   "image": "/art/worlds/party-island.svg",
+   "play": "Choose where to go and who to meet.",
+   "reveals": "Extraversion",
+   "intro": "The boat lands. There are lights in the trees, and the music is very loud.",
+   "outro": "The last song ends as the sun comes up. A path leads away from the beach, into a forest that hums.",
+   "steps": [
+    {
+     "kind": "choice",
+     "text": "The party is in full swing.",
+     "options": [
+      {
+       "text": "Straight to the dance floor",
+       "effects": {
+        "extraversion": 2
+       }
+      },
+      {
+       "text": "Find food with one good friend",
+       "effects": {
+        "agreeableness": 1
+       }
+      },
+      {
+       "text": "Find a quiet spot by the sea",
+       "effects": {
+        "extraversion": -2
+       }
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "text": "A stranger waves at you.",
+     "options": [
+      {
+       "text": "Wave back and join them",
+       "effects": {
+        "extraversion": 2
+       }
+      },
+      {
+       "text": "Smile and nod",
+       "effects": {
+        "agreeableness": 1
+       }
+      },
+      {
+       "text": "Pretend I didn’t see",
+       "effects": {
+        "extraversion": -1,
+        "agreeableness": -1
+       }
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "text": "The band needs a volunteer.",
+     "options": [
+      {
+       "text": "“Me! Me!”",
+       "effects": {
+        "extraversion": 2
+       }
+      },
+      {
+       "text": "Push a friend forward",
+       "effects": {
+        "extraversion": 1,
+        "agreeableness": -1
+       }
+      },
+      {
+       "text": "Study my shoes",
+       "effects": {
+        "extraversion": -2
+       }
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "text": "Someone is sitting alone.",
+     "options": [
+      {
+       "text": "Sit down and chat",
+       "effects": {
+        "agreeableness": 2,
+        "extraversion": 1
+       }
+      },
+      {
+       "text": "Bring them a drink",
+       "effects": {
+        "agreeableness": 2
+       }
+      },
+      {
+       "text": "Give them some space",
+       "effects": {
+        "extraversion": -1
+       }
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "text": "It’s very late.",
+     "options": [
+      {
+       "text": "Stay until sunrise",
+       "effects": {
+        "extraversion": 2,
+        "conscientiousness": -1
+       }
+      },
+      {
+       "text": "Leave when I planned to",
+       "effects": {
+        "conscientiousness": 2
+       }
+      },
+      {
+       "text": "I slipped out an hour ago",
+       "effects": {
+        "extraversion": -2
+       }
+      }
+     ]
+    }
+   ],
+   "advanced": [
+    {
+     "kind": "choice",
+     "text": "Two friends throw parties on the same night.",
+     "options": [
+      {
+       "text": "Go to both and run between them",
+       "effects": {
+        "extraversion": 2,
+        "calm": -1
+       }
+      },
+      {
+       "text": "Pick one and stay all night",
+       "effects": {
+        "conscientiousness": 1,
+        "agreeableness": 1
+       }
+      },
+      {
+       "text": "Skip both and host a tiny one",
+       "effects": {
+        "extraversion": -1,
+        "openness": 1
+       }
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "text": "Someone is crying in a corner of the party.",
+     "options": [
+      {
+       "text": "Sit with them all night",
+       "effects": {
+        "agreeableness": 2,
+        "extraversion": -1
+       }
+      },
+      {
+       "text": "Get them dancing",
+       "effects": {
+        "extraversion": 2,
+        "agreeableness": 1
+       }
+      },
+      {
+       "text": "Tell the host and keep dancing",
+       "effects": {
+        "agreeableness": -2,
+        "calm": 1
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "idea-forest",
+   "name": "Idea Forest",
+   "image": "/art/worlds/idea-forest.svg",
+   "play": "Strange doors and picture puzzles.",
+   "reveals": "Openness",
+   "intro": "The trees move when you aren’t looking. Between them stand doors with no walls.",
+   "outro": "The forest opens, as if it has made up its mind about you. Far away, a hundred clocks are ticking.",
+   "steps": [
+    {
+     "kind": "choice",
+     "text": "Three doors. You open…",
+     "options": [
+      {
+       "text": "The door to the night",
+       "effects": {
+        "openness": 2
+       },
+       "image": "/art/questions/evening.svg"
+      },
+      {
+       "text": "The door to a warm room",
+       "effects": {
+        "openness": -1,
+        "calm": 1
+       },
+       "image": "/art/questions/free-time.svg"
+      },
+      {
+       "text": "The cracked one",
+       "effects": {
+        "openness": 1,
+        "calm": 1
+       },
+       "image": "/art/questions/broken.svg"
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "text": "What do you see in the clouds?",
+     "options": [
+      {
+       "text": "A falling star",
+       "effects": {
+        "openness": 2
+       },
+       "image": "/art/questions/compliment.svg"
+      },
+      {
+       "text": "A heart",
+       "effects": {
+        "agreeableness": 1
+       },
+       "image": "/art/questions/love.svg"
+      },
+      {
+       "text": "A car. It’s clearly a car",
+       "effects": {
+        "openness": -2
+       },
+       "image": "/art/questions/traffic.svg"
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "text": "A book lies on the path. It’s about…",
+     "options": [
+      {
+       "text": "Places nobody has found",
+       "effects": {
+        "openness": 2
+       },
+       "image": "/art/questions/map.svg"
+      },
+      {
+       "text": "How everything works",
+       "effects": {
+        "openness": 1,
+        "conscientiousness": 1
+       },
+       "image": "/art/questions/course.svg"
+      },
+      {
+       "text": "Dinner",
+       "effects": {
+        "openness": -2
+       },
+       "image": "/art/questions/menu.svg"
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "text": "An owl asks you a riddle.",
+     "options": [
+      {
+       "text": "Solve it, even if it takes all night",
+       "effects": {
+        "openness": 2,
+        "conscientiousness": 1
+       },
+       "image": "/art/questions/secret.svg"
+      },
+      {
+       "text": "Ask it for a hint",
+       "effects": {
+        "extraversion": 1
+       },
+       "image": "/art/questions/hello.svg"
+      },
+      {
+       "text": "Say goodnight and walk on",
+       "effects": {
+        "openness": -2
+       },
+       "image": "/art/questions/morning.svg"
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "text": "You may keep one thing.",
+     "options": [
+      {
+       "text": "A mirror that shows ideas",
+       "effects": {
+        "openness": 2
+       },
+       "image": "/art/questions/describe.svg"
+      },
+      {
+       "text": "A cup you can use every day",
+       "effects": {
+        "openness": -2
+       },
+       "image": "/art/questions/prize.svg"
+      },
+      {
+       "text": "A stone that glows when you laugh",
+       "effects": {
+        "openness": 1,
+        "extraversion": 1
+       },
+       "image": "/art/questions/superpower.svg"
+      }
+     ]
+    }
+   ],
+   "advanced": [
+    {
+     "kind": "choice",
+     "text": "You find a strange glowing seed.",
+     "options": [
+      {
+       "text": "Plant it and see what grows",
+       "effects": {
+        "openness": 2
+       }
+      },
+      {
+       "text": "Study it in my notebook first",
+       "effects": {
+        "conscientiousness": 2,
+        "openness": 1
+       }
+      },
+      {
+       "text": "Sell it at the market",
+       "effects": {
+        "openness": -2,
+        "conscientiousness": 1
+       }
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "text": "A talking tree asks a riddle with no answer.",
+     "options": [
+      {
+       "text": "Invent a wild answer",
+       "effects": {
+        "openness": 2,
+        "calm": 1
+       }
+      },
+      {
+       "text": "Admit I don’t know",
+       "effects": {
+        "agreeableness": 1,
+        "calm": 1,
+        "openness": -1
+       }
+      },
+      {
+       "text": "Argue that the riddle is unfair",
+       "effects": {
+        "agreeableness": -2,
+        "openness": 1
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "clock-city",
+   "name": "Clock City",
+   "image": "/art/worlds/clock-city.svg",
+   "play": "Plan a whole day before time runs out.",
+   "reveals": "Conscientiousness",
+   "intro": "Every wall in this city is a clock, and they all agree. The gatekeeper gives you twelve hours.",
+   "outro": "All the clocks strike at once, and the gate swings open. You can smell the sea again.",
+   "steps": [
+    {
+     "kind": "plan",
+     "text": "You have 12 hours. Fill your day.",
+     "hours": 12,
+     "tasks": [
+      {
+       "text": "Finish the work I promised",
+       "hours": 4,
+       "effects": {
+        "conscientiousness": 2
+       }
+      },
+      {
+       "text": "Clean and sort my room",
+       "hours": 2,
+       "effects": {
+        "conscientiousness": 1
+       }
+      },
+      {
+       "text": "Help a neighbour move",
+       "hours": 3,
+       "effects": {
+        "agreeableness": 2
+       }
+      },
+      {
+       "text": "Long lunch with friends",
+       "hours": 2,
+       "effects": {
+        "extraversion": 1
+       }
+      },
+      {
+       "text": "A good nap",
+       "hours": 2,
+       "effects": {
+        "calm": 1,
+        "conscientiousness": -1
+       }
+      },
+      {
+       "text": "A very strange museum",
+       "hours": 3,
+       "effects": {
+        "openness": 1
+       }
+      },
+      {
+       "text": "Games until I forget the time",
+       "hours": 4,
+       "effects": {
+        "conscientiousness": -2
+       }
+      },
+      {
+       "text": "A walk with no plan",
+       "hours": 2,
+       "effects": {
+        "conscientiousness": -1,
+        "openness": 1
+       }
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "text": "The clocks strike nine. You are…",
+     "options": [
+      {
+       "text": "Ten minutes early",
+       "effects": {
+        "conscientiousness": 2
+       }
+      },
+      {
+       "text": "Exactly on time",
+       "effects": {
+        "conscientiousness": 1
+       }
+      },
+      {
+       "text": "Nine is more of an idea",
+       "effects": {
+        "conscientiousness": -2
+       }
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "text": "Your plan falls apart at noon.",
+     "options": [
+      {
+       "text": "Switch to plan B",
+       "effects": {
+        "conscientiousness": 1,
+        "calm": 1
+       }
+      },
+      {
+       "text": "Make it up as I go",
+       "effects": {
+        "conscientiousness": -1,
+        "openness": 1
+       }
+      },
+      {
+       "text": "Worry about it until two",
+       "effects": {
+        "calm": -2
+       }
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "text": "One job is left tonight.",
+     "options": [
+      {
+       "text": "Finish it now",
+       "effects": {
+        "conscientiousness": 2
+       }
+      },
+      {
+       "text": "First thing tomorrow",
+       "effects": {
+        "conscientiousness": -1
+       }
+      },
+      {
+       "text": "Did someone say dinner?",
+       "effects": {
+        "conscientiousness": -2
+       }
+      }
+     ]
+    }
+   ],
+   "advanced": [
+    {
+     "kind": "choice",
+     "text": "Your train leaves in five minutes, and a lost child needs help.",
+     "options": [
+      {
+       "text": "Help the child and miss the train",
+       "effects": {
+        "agreeableness": 2,
+        "conscientiousness": -1
+       }
+      },
+      {
+       "text": "Find a guard fast, then run",
+       "effects": {
+        "conscientiousness": 2,
+        "calm": 1
+       }
+      },
+      {
+       "text": "Run. Someone else will help",
+       "effects": {
+        "agreeableness": -2,
+        "conscientiousness": 1
+       }
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "text": "The city offers you a perfect schedule for life.",
+     "options": [
+      {
+       "text": "Sign it. Imagine the peace",
+       "effects": {
+        "conscientiousness": 2,
+        "openness": -2
+       }
+      },
+      {
+       "text": "Tear it up",
+       "effects": {
+        "openness": 2,
+        "conscientiousness": -2
+       }
+      },
+      {
+       "text": "Take it, but add free days",
+       "effects": {
+        "conscientiousness": 1,
+        "openness": 1
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "friend-harbour",
+   "name": "Friend Harbour",
+   "image": "/art/worlds/friend-harbour.svg",
+   "play": "Settle arguments and share the treasure.",
+   "reveals": "Agreeableness",
+   "intro": "Friend Harbour is full of small boats and big opinions. Your crew has found a chest.",
+   "outro": "The crew waves until you can’t see them any more. Ahead, black clouds sit on a mountain.",
+   "steps": [
+    {
+     "kind": "share",
+     "text": "There are 12 gold coins. Share them out.",
+     "coins": 12,
+     "people": [
+      {
+       "text": "Me",
+       "effects": {
+        "agreeableness": -3
+       }
+      },
+      {
+       "text": "My crew",
+       "effects": {
+        "agreeableness": 2,
+        "extraversion": 1
+       }
+      },
+      {
+       "text": "The stranger who helped",
+       "effects": {
+        "agreeableness": 3
+       }
+      },
+      {
+       "text": "Saved for later",
+       "effects": {
+        "conscientiousness": 3
+       }
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "text": "Two sailors want the same bed.",
+     "options": [
+      {
+       "text": "Hear them both, then find a fair way",
+       "effects": {
+        "agreeableness": 2
+       }
+      },
+      {
+       "text": "Toss a coin",
+       "effects": {
+        "calm": 1
+       }
+      },
+      {
+       "text": "First come, first served",
+       "effects": {
+        "agreeableness": -2
+       }
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "text": "A friend is wrong about something big.",
+     "options": [
+      {
+       "text": "Tell them straight",
+       "effects": {
+        "agreeableness": -1
+       }
+      },
+      {
+       "text": "Tell them gently, in private",
+       "effects": {
+        "agreeableness": 2
+       }
+      },
+      {
+       "text": "It’s not my fight",
+       "effects": {
+        "extraversion": -1
+       }
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "text": "Someone takes credit for your work.",
+     "options": [
+      {
+       "text": "Say so, right there",
+       "effects": {
+        "agreeableness": -2,
+        "extraversion": 1
+       }
+      },
+      {
+       "text": "Talk to them later",
+       "effects": {
+        "agreeableness": 1,
+        "calm": 1
+       }
+      },
+      {
+       "text": "Be upset about it all week",
+       "effects": {
+        "calm": -2
+       }
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "text": "The crew wants a song. You know one sad one.",
+     "options": [
+      {
+       "text": "Sing it anyway",
+       "effects": {
+        "extraversion": 1,
+        "openness": 1
+       }
+      },
+      {
+       "text": "Ask someone to sing with me",
+       "effects": {
+        "agreeableness": 1,
+        "extraversion": 1
+       }
+      },
+      {
+       "text": "Hand out blankets instead",
+       "effects": {
+        "agreeableness": 2,
+        "extraversion": -1
+       }
+      }
+     ]
+    }
+   ],
+   "advanced": [
+    {
+     "kind": "choice",
+     "text": "Your best friend and a new friend want different trips.",
+     "options": [
+      {
+       "text": "Plan a trip that mixes both",
+       "effects": {
+        "agreeableness": 2,
+        "openness": 1
+       }
+      },
+      {
+       "text": "Go with my best friend",
+       "effects": {
+        "conscientiousness": 1,
+        "extraversion": -1
+       }
+      },
+      {
+       "text": "Go alone and send postcards",
+       "effects": {
+        "extraversion": -2,
+        "openness": 1,
+        "agreeableness": -1
+       }
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "text": "A friend breaks your favourite thing by accident.",
+     "options": [
+      {
+       "text": "Laugh it off",
+       "effects": {
+        "calm": 2,
+        "agreeableness": 1
+       }
+      },
+      {
+       "text": "Tell them honestly that it hurts",
+       "effects": {
+        "agreeableness": -1,
+        "calm": 1
+       }
+      },
+      {
+       "text": "Say nothing, but feel upset for days",
+       "effects": {
+        "calm": -2,
+        "agreeableness": 1
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "storm-mountain",
+   "name": "Storm Mountain",
+   "image": "/art/worlds/storm-mountain.svg",
+   "play": "Make choices while the pressure rises.",
+   "reveals": "Calm under stress",
+   "intro": "The wind pulls at your coat. Up here, you get only a few seconds to choose.",
+   "outro": "The clouds break. Below you, on a rock in the sun, stands a castle made of mirrors.",
+   "seconds": 12,
+   "late": {
+    "calm": -1
+   },
+   "steps": [
+    {
+     "kind": "choice",
+     "text": "Lightning! The rope is snapping.",
+     "options": [
+      {
+       "text": "Breathe, and hold on",
+       "effects": {
+        "calm": 2
+       }
+      },
+      {
+       "text": "Shout for help",
+       "effects": {
+        "extraversion": 1
+       }
+      },
+      {
+       "text": "Panic first, then grab it",
+       "effects": {
+        "calm": -1
+       }
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "text": "You have lost the path.",
+     "options": [
+      {
+       "text": "Stop and think",
+       "effects": {
+        "calm": 1,
+        "conscientiousness": 1
+       }
+      },
+      {
+       "text": "Keep moving, any way",
+       "effects": {
+        "openness": 1
+       }
+      },
+      {
+       "text": "This is how it ends",
+       "effects": {
+        "calm": -2
+       }
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "text": "The bridge is swaying.",
+     "options": [
+      {
+       "text": "Cross it, slow and steady",
+       "effects": {
+        "calm": 2
+       }
+      },
+      {
+       "text": "Run!",
+       "effects": {
+        "extraversion": 1,
+        "calm": -1
+       }
+      },
+      {
+       "text": "Wait for the wind to drop",
+       "effects": {
+        "conscientiousness": 1
+       }
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "text": "A friend is frozen with fear.",
+     "options": [
+      {
+       "text": "Take their hand",
+       "effects": {
+        "agreeableness": 2,
+        "calm": 1
+       }
+      },
+      {
+       "text": "Make them laugh",
+       "effects": {
+        "extraversion": 1,
+        "agreeableness": 1
+       }
+      },
+      {
+       "text": "Now I’m scared too",
+       "effects": {
+        "calm": -2
+       }
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "text": "The top is close. The wind is loud.",
+     "options": [
+      {
+       "text": "One more step",
+       "effects": {
+        "calm": 1,
+        "conscientiousness": 1
+       }
+      },
+      {
+       "text": "Rest first, then go",
+       "effects": {
+        "calm": 1
+       }
+      },
+      {
+       "text": "Why did I come here?",
+       "effects": {
+        "calm": -2
+       }
+      }
+     ]
+    }
+   ],
+   "advanced": [
+    {
+     "kind": "choice",
+     "text": "Halfway up, the storm gets worse.",
+     "options": [
+      {
+       "text": "Push on to the top",
+       "effects": {
+        "calm": 2,
+        "conscientiousness": -1
+       }
+      },
+      {
+       "text": "Turn back and try tomorrow",
+       "effects": {
+        "conscientiousness": 2,
+        "calm": -1
+       }
+      },
+      {
+       "text": "Find shelter and tell stories",
+       "effects": {
+        "extraversion": 2,
+        "openness": 1
+       }
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "text": "Lightning hits a tree right next to you.",
+     "options": [
+      {
+       "text": "Freeze, then breathe slowly",
+       "effects": {
+        "calm": 2
+       }
+      },
+      {
+       "text": "Scream, then laugh",
+       "effects": {
+        "calm": -1,
+        "extraversion": 2
+       }
+      },
+      {
+       "text": "Check that everyone is OK",
+       "effects": {
+        "agreeableness": 2,
+        "calm": 1
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mirror-castle",
+   "name": "Mirror Castle",
+   "image": "/art/worlds/mirror-castle.svg",
+   "play": "A story built from your earlier choices.",
+   "reveals": "Your full trait map and your ending",
+   "intro": "Every mirror in the castle shows something you did to get here.",
+   "outro": "The last mirror doesn’t show a place. It shows you.",
+   "steps": [
+    {
+     "kind": "choice",
+     "text": "What do you tell them?",
+     "options": [
+      {
+       "text": "“Good. Never change”",
+       "effects": {
+        "calm": 1
+       }
+      },
+      {
+       "text": "“Try the other side, just once”",
+       "effects": {
+        "openness": 2
+       }
+      },
+      {
+       "text": "“We should do this again”",
+       "effects": {
+        "extraversion": 2
+       }
+      }
+     ],
+     "memory": {
+      "trait": "extraversion",
+      "high": "The first mirror shows Party Island. You are in the middle of the crowd.",
+      "low": "The first mirror shows Party Island. You are by the sea, listening from far away."
+     }
+    },
+    {
+     "kind": "choice",
+     "text": "What do you do with the list?",
+     "options": [
+      {
+       "text": "Keep it safe",
+       "effects": {
+        "conscientiousness": 1
+       }
+      },
+      {
+       "text": "Start a new one",
+       "effects": {
+        "conscientiousness": 2
+       }
+      },
+      {
+       "text": "Let it float away",
+       "effects": {
+        "conscientiousness": -2,
+        "calm": 1
+       }
+      }
+     ],
+     "memory": {
+      "trait": "conscientiousness",
+      "high": "The second mirror shows Clock City. Every line on your list is ticked.",
+      "low": "The second mirror shows Clock City. Your list is now a paper boat."
+     }
+    },
+    {
+     "kind": "choice",
+     "text": "They can see you too.",
+     "options": [
+      {
+       "text": "Wave back",
+       "effects": {
+        "agreeableness": 1,
+        "extraversion": 1
+       }
+      },
+      {
+       "text": "Go and sit with them",
+       "effects": {
+        "agreeableness": 2
+       }
+      },
+      {
+       "text": "Nod, and walk on",
+       "effects": {
+        "agreeableness": -1
+       }
+      }
+     ],
+     "memory": {
+      "trait": "agreeableness",
+      "high": "The third mirror shows the harbour. Everyone you helped is waving.",
+      "low": "The third mirror shows the harbour. They remember that you told them the truth."
+     }
+    },
+    {
+     "kind": "choice",
+     "text": "The last mirror is cracked.",
+     "options": [
+      {
+       "text": "Step through it",
+       "effects": {
+        "openness": 1,
+        "calm": 2
+       }
+      },
+      {
+       "text": "Fix it first",
+       "effects": {
+        "conscientiousness": 2
+       }
+      },
+      {
+       "text": "Look behind it",
+       "effects": {
+        "openness": 2
+       }
+      }
+     ],
+     "memory": {
+      "trait": "calm",
+      "high": "Your hands are steady.",
+      "low": "Your heart is beating fast."
+     }
+    }
+   ],
+   "advanced": [
+    {
+     "kind": "choice",
+     "text": "A mirror shows the person you could become.",
+     "options": [
+      {
+       "text": "Walk straight towards them",
+       "effects": {
+        "openness": 2,
+        "conscientiousness": 1
+       }
+      },
+      {
+       "text": "Ask the mirror what it will cost",
+       "effects": {
+        "conscientiousness": 1,
+        "calm": 1,
+        "openness": -1
+       }
+      },
+      {
+       "text": "Turn the mirror around",
+       "effects": {
+        "calm": -1,
+        "openness": -2
+       }
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "text": "The castle offers you one wish.",
+     "options": [
+      {
+       "text": "A wish for my friends",
+       "effects": {
+        "agreeableness": 2
+       }
+      },
+      {
+       "text": "A wish for a huge adventure",
+       "effects": {
+        "openness": 2,
+        "extraversion": 1
+       }
+      },
+      {
+       "text": "Save it for later",
+       "effects": {
+        "conscientiousness": 2,
+        "openness": -1
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "endings": {
+  "openness": {
+   "high": {
+    "title": "The Dreamer",
+    "text": "You leave the castle with a map of places that don’t exist yet. You will probably find them anyway."
+   },
+   "low": {
+    "title": "The Builder",
+    "text": "You look at the castle and think about the walls, the roof and the door. By morning, you have fixed all three."
+   }
+  },
+  "conscientiousness": {
+   "high": {
+    "title": "The Keeper",
+    "text": "The castle hands you its keys. It has waited a long time for someone who won’t lose them."
+   },
+   "low": {
+    "title": "The Drifter",
+    "text": "You forget your bag in the castle and walk out smiling. The best parts of your story were never planned."
+   }
+  },
+  "extraversion": {
+   "high": {
+    "title": "The Spark",
+    "text": "You open every window in the castle and shout an invitation. By evening, all seven worlds have come to visit."
+   },
+   "low": {
+    "title": "The Quiet Star",
+    "text": "You choose one small room with one good window. The people who matter already know where to find you."
+   }
+  },
+  "agreeableness": {
+   "high": {
+    "title": "The Peacemaker",
+    "text": "Friends from every world are waiting at the gate. You learned all of their names."
+   },
+   "low": {
+    "title": "The Truth-Teller",
+    "text": "The mirrors here can’t lie, and neither can you. People will travel a long way to ask what you think."
+   }
+  },
+  "calm": {
+   "high": {
+    "title": "The Lighthouse",
+    "text": "The storm comes back that night. You light a lamp at the top of the tower, and the boats find their way home."
+   },
+   "low": {
+    "title": "The Storm Reader",
+    "text": "You feel the weather change before anyone else does. This time, when you speak up, the whole castle listens."
+   }
+  }
+ },
+ "balanced": {
+  "title": "The Traveller",
+  "text": "No mirror can decide what you are, and you like it that way. You pack your bag. There must be an eighth world somewhere."
+ },
+ "secret": {
+  "id": "hidden-library",
+  "name": "The Hidden Library",
+  "image": "/art/worlds/hidden-library.svg",
+  "play": "Put things in order and make the last choices.",
+  "reveals": "The second part of your ending",
+  "intro": "Behind the last mirror is a door that wasn’t there before. Inside is a library with a book for every choice you have made.",
+  "outro": "You close the last book. Your story has two parts now, and both of them are yours.",
+  "steps": [
+   {
+    "kind": "rank",
+    "text": "Put these in order. What matters most to you?",
+    "items": [
+     {
+      "text": "Freedom",
+      "effects": {
+       "openness": 2
+      }
+     },
+     {
+      "text": "Friends",
+      "effects": {
+       "agreeableness": 2,
+       "extraversion": 1
+      }
+     },
+     {
+      "text": "Success",
+      "effects": {
+       "conscientiousness": 2
+      }
+     },
+     {
+      "text": "Peace of mind",
+      "effects": {
+       "calm": 2
+      }
+     }
+    ]
+   },
+   {
+    "kind": "choice",
+    "text": "A book shows a choice you regret.",
+    "options": [
+     {
+      "text": "Read it again and learn",
+      "effects": {
+       "conscientiousness": 1,
+       "calm": 1
+      }
+     },
+     {
+      "text": "Rewrite the ending",
+      "effects": {
+       "openness": 2,
+       "calm": -1
+      }
+     },
+     {
+      "text": "Close it. The past is past",
+      "effects": {
+       "calm": 2,
+       "openness": -1
+      }
+     }
+    ]
+   },
+   {
+    "kind": "rank",
+    "text": "Rank your perfect evening, best first.",
+    "items": [
+     {
+      "text": "A big party",
+      "effects": {
+       "extraversion": 3
+      }
+     },
+     {
+      "text": "A quiet book",
+      "effects": {
+       "extraversion": -2,
+       "openness": 1
+      }
+     },
+     {
+      "text": "Helping someone",
+      "effects": {
+       "agreeableness": 2
+      }
+     },
+     {
+      "text": "Finishing a project",
+      "effects": {
+       "conscientiousness": 2
+      }
+     }
+    ]
+   },
+   {
+    "kind": "choice",
+    "text": "The librarian asks you to look after the library forever.",
+    "options": [
+     {
+      "text": "Yes. Someone has to",
+      "effects": {
+       "conscientiousness": 2,
+       "agreeableness": 1,
+       "openness": -1
+      }
+     },
+     {
+      "text": "No. There’s a world to see",
+      "effects": {
+       "openness": 2,
+       "extraversion": 1
+      }
+     },
+     {
+      "text": "Only if my friends can visit",
+      "effects": {
+       "agreeableness": 2,
+       "extraversion": 1
+      }
+     }
+    ]
+   },
+   {
+    "kind": "choice",
+    "text": "The last page is blank. You write…",
+    "options": [
+     {
+      "text": "My own next chapter",
+      "effects": {
+       "openness": 1,
+       "conscientiousness": 1
+      }
+     },
+     {
+      "text": "A thank-you to everyone I met",
+      "effects": {
+       "agreeableness": 2
+      }
+     },
+     {
+      "text": "Nothing. Some stories don’t need an ending",
+      "effects": {
+       "calm": 2,
+       "openness": 1
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

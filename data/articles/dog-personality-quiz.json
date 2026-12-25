@@ -1,0 +1,164 @@
+{
+ "headline": "What dog breed am I? The six dog personalities and the real breeds behind them",
+ "keywords": [
+  "dog personality quiz",
+  "what dog breed am i",
+  "what dog are you",
+  "dog breed personality quiz",
+  "which dog breed am i",
+  "golden retriever personality",
+  "husky personality",
+  "border collie personality",
+  "dog personality test",
+  "dog breed personality test"
+ ],
+ "published": "2026-12-23",
+ "updated": "2026-12-24",
+ "sections": [
+  {
+   "id": "why-dogs",
+   "heading": "Why we compare people with dogs",
+   "blocks": [
+    "“She’s such a golden retriever” has become one of the most popular ways to describe a person online: friendly, enthusiastic, loyal and happy to see everyone. It works because most of us carry a clear picture of what each famous breed is like. The busy border collie, the dramatic husky, the cosy pug.",
+    "Dogs have lived alongside people for thousands of years, and we have shaped breeds for different jobs, from herding sheep to pulling sleds to sitting on laps. Those jobs gave each breed a reputation, and those reputations make a perfect personality quiz. Our [dog personality quiz](/dog-personality-quiz/) matches you with one of six breeds."
+   ]
+  },
+  {
+   "id": "six-breeds",
+   "heading": "The six dog personalities",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Breed",
+       "In one line",
+       "Human version",
+       "Small challenge"
+      ],
+      "rows": [
+       [
+        "Golden Retriever",
+        "Everyone’s best friend",
+        "Warm, upbeat, loves everyone",
+        "Saying no"
+       ],
+       [
+        "Border Collie",
+        "Too clever to sit still",
+        "Smart, driven, always busy",
+        "Relaxing"
+       ],
+       [
+        "Husky",
+        "Wild, free and a bit dramatic",
+        "Adventurous, independent, expressive",
+        "Following rules"
+       ],
+       [
+        "Pug",
+        "Comfort and comedy",
+        "Funny, cosy, easygoing",
+        "Getting off the sofa"
+       ],
+       [
+        "German Shepherd",
+        "Loyal protector",
+        "Reliable, brave, protective",
+        "Trusting new people"
+       ],
+       [
+        "Chihuahua",
+        "Small but mighty",
+        "Bold, confident, fiercely loyal",
+        "Picking battles"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "breed-stories",
+   "heading": "The real stories behind each breed",
+   "blocks": [
+    {
+     "h3": "Golden Retriever"
+    },
+    "Golden retrievers were developed in the Scottish Highlands in the second half of the nineteenth century to fetch birds for hunters, gently and without damaging them. That combination of eagerness to please and a soft mouth made them natural family dogs. Your human version is the friend who makes everyone feel welcome and never holds a grudge.",
+    {
+     "h3": "Border Collie"
+    },
+    "Border collies come from the border country between England and Scotland, where they were bred to herd sheep across hills for hours. They are famous for their intelligence and focus, and they get restless without a job. If this is your result, you probably love a challenge and find doing nothing surprisingly hard.",
+    {
+     "h3": "Husky"
+    },
+    "Siberian huskies descend from sled dogs kept by the Chukchi people of north-east Siberia, who needed dogs that could run long distances in extreme cold. In 1925, relay teams of sled dogs carried medicine hundreds of miles across Alaska to the town of Nome during a diphtheria outbreak, and huskies became famous. Today they are known for their independence and their dramatic howls. Human huskies love freedom, adventure and expressing exactly how they feel.",
+    {
+     "h3": "Pug"
+    },
+    "Pugs are an ancient breed from China, where small flat-faced dogs were kept as companions by the imperial court. They later became popular with European royalty, especially in the Netherlands. They were bred for company rather than work, which shows: human pugs are funny, affectionate and very good at enjoying a quiet night in.",
+    {
+     "h3": "German Shepherd"
+    },
+    "German shepherds were developed in Germany at the end of the nineteenth century, when a cavalry officer named Max von Stephanitz set out to create the ideal working sheepdog. Their intelligence and loyalty later made them famous as police, rescue and guide dogs. Human German shepherds are dependable, protective and the people you want on your side.",
+    {
+     "h3": "Chihuahua"
+    },
+    "Chihuahuas are named after a state in northern Mexico, and they are thought to descend from small companion dogs kept in the region centuries ago. They are the smallest breed in our quiz and often the boldest. Human chihuahuas do not let their size, age or position stop them from speaking up."
+   ]
+  },
+  {
+   "id": "science",
+   "heading": "Does breed really decide a dog’s personality?",
+   "blocks": [
+    "Less than you might think. In 2022, a large study published in the journal Science, led by Kathleen Morrill and Elinor Karlsson, combined genetic data from more than 2,000 dogs with survey answers from over 18,000 owners. They found that breed explained only about nine percent of the variation in an individual dog’s behaviour. Some traits, such as how easily a dog responds to training, were more linked to breed than others, but every breed included dogs with very different personalities.",
+    "In other words, breed stereotypes are a starting point, not a rule. There are shy golden retrievers and laid-back border collies. The same is true for people: your quiz result describes a tendency, and you are free to be your own mix."
+   ]
+  },
+  {
+   "id": "how-it-works",
+   "heading": "How the quiz picks your breed",
+   "blocks": [
+    "The quiz asks ten everyday questions: what you do when a friend calls at midnight, your perfect weekend, how you react when someone is rude to a friend, what fills your camera roll and how you treat a new person in your group. Each answer points to one breed. The breed you match most often is your result, and ties go to your most recent answer.",
+    "Your result page shows your mix too. A golden retriever with border collie scores is friendly and hard-working; a husky with pug scores is adventurous one day and happily lazy the next. Each result can be drawn as a girl, boy, woman or man.",
+    "For a more reliable match, choose the Full test on the start screen. It asks 36 questions, and each of the six breeds appears exactly 24 times, so your runners-up are based on far more answers.",
+    "Some people call it a dog personality test, others a dog breed quiz. Ours does the same job either way: each answer points to one breed, every breed gets the same number of chances, and your mix shows which other dogs you are like."
+   ]
+  },
+  {
+   "id": "pairs",
+   "heading": "Which dog personalities get along?",
+   "blocks": [
+    "Just for fun, here is how the breeds tend to mix in a friend group. Golden retrievers get along with almost everyone, and they bring out the soft side of German shepherds. Border collies and huskies make an energetic, adventurous pair, though they may argue about who is in charge. Pugs are the perfect calm companion for a busy border collie. Chihuahuas and German shepherds share a fierce loyalty and will defend their friends together.",
+    "Send the quiz to your friends and compare your results on the [friend compare page](/compare/) to see what kind of pack you make."
+   ]
+  },
+  {
+   "id": "everyday",
+   "heading": "Your dog personality on a normal day",
+   "blocks": [
+    "Golden retrievers start the day by greeting everyone and end it by checking that friends got home safely. Border collies have finished three tasks before breakfast and are already planning the next. Huskies wake up wanting to go somewhere new, preferably somewhere outdoors. Pugs press snooze, make a cosy breakfast and make everyone laugh at lunch. German shepherds show up exactly on time and quietly keep an eye on the people they care about. Chihuahuas have strong opinions about everything, and share them, loudly.",
+    "Knowing your dog personality can be a fun way to explain your habits to friends. “Sorry, I’m a border collie, I can’t sit still on holiday” or “I’m a pug, I need a quiet night” is a light way to say what you need."
+   ]
+  },
+  {
+   "id": "next",
+   "heading": "Where to go next",
+   "blocks": [
+    "If you enjoyed finding your dog, try the [cat personality quiz](/cat-personality-quiz/) and the [bird personality quiz](/bird-personality-quiz/), or the [what animal am I quiz](/what-animal-am-i/) for wild animals. For the traits behind your breed, the [personality test](/personality-test/) measures five of them in about three minutes.",
+    "This quiz is just for fun and is suitable for all ages. Every breed is a good boy, or girl.",
+    "Want another one? The [love language test](/love-language-test/), the [texting style quiz](/texting-style-quiz/) and the [friendship personality test](/friendship-personality-test/) are good next steps.",
+    "Curious how dog breeds compare with cats, birds and wild animals? Read [Animal personalities explained](/guides/animal-personalities/).",
+    "See all our [animal personality quizzes](/animal-quizzes/) for more."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "text": "Morrill, K., Hekman, J., Li, X., et al. (2022). Ancestry-inclusive dog genomics challenges popular breed stereotypes. Science, 376(6592), eabk0639."
+  },
+  {
+   "text": "Gosling, S. D., Kwan, V. S. Y., & John, O. P. (2003). A dog’s got personality: A cross-species comparative approach to personality judgments in dogs and humans. Journal of Personality and Social Psychology, 85(6), 1161–1169."
+  }
+ ]
+}

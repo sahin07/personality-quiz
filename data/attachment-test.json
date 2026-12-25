@@ -1,0 +1,154 @@
+{
+  "slug": "attachment-style-quiz",
+  "title": "Attachment style quiz",
+  "resultIntro": "Your attachment style looks",
+  "intro": "Sixteen statements about closeness, trust and worry in your relationships. See which attachment style fits you best right now.",
+  "note": "Free, about three minutes. This quiz is for self-reflection only. It is not a diagnosis.",
+  "description": "Take the free attachment style quiz. 16 statements measure worry and need for distance in relationships: secure, anxious, avoidant or fearful-avoidant.",
+  "scale": [
+    "Strongly disagree",
+    "Disagree",
+    "In between",
+    "Agree",
+    "Strongly agree"
+  ],
+  "chapter": 4,
+  "outcome": "quadrant",
+  "cutoff": 55,
+  "traits": [
+    {
+      "id": "anxiety",
+      "name": "Relationship worry",
+      "low": "Feels secure",
+      "high": "Worries a lot",
+      "about": "How much you worry about being left, not loved enough or not replied to."
+    },
+    {
+      "id": "avoidance",
+      "name": "Need for distance",
+      "low": "Comfortable being close",
+      "high": "Needs space",
+      "about": "How uncomfortable closeness, depending on others and sharing feelings feel to you."
+    }
+  ],
+  "items": [
+    {
+      "text": "I worry that people I love will leave me.",
+      "trait": "anxiety",
+      "reverse": false
+    },
+    {
+      "text": "I find it hard to depend on other people.",
+      "trait": "avoidance",
+      "reverse": false
+    },
+    {
+      "text": "I need a lot of reassurance that I’m loved.",
+      "trait": "anxiety",
+      "reverse": false
+    },
+    {
+      "text": "I feel uncomfortable when someone wants to be very close.",
+      "trait": "avoidance",
+      "reverse": false
+    },
+    {
+      "text": "If someone doesn’t reply quickly, I start to worry.",
+      "trait": "anxiety",
+      "reverse": false
+    },
+    {
+      "text": "I prefer not to share my deep feelings.",
+      "trait": "avoidance",
+      "reverse": false
+    },
+    {
+      "text": "I rarely worry that people close to me will leave.",
+      "trait": "anxiety",
+      "reverse": true
+    },
+    {
+      "text": "I find it easy to open up to people I trust.",
+      "trait": "avoidance",
+      "reverse": true
+    },
+    {
+      "text": "I’m afraid I care more about people than they care about me.",
+      "trait": "anxiety",
+      "reverse": false
+    },
+    {
+      "text": "I need a lot of space in relationships.",
+      "trait": "avoidance",
+      "reverse": false
+    },
+    {
+      "text": "I feel calm and safe in my close relationships.",
+      "trait": "anxiety",
+      "reverse": true
+    },
+    {
+      "text": "I’m comfortable asking for help when I need it.",
+      "trait": "avoidance",
+      "reverse": true
+    },
+    {
+      "text": "Small arguments make me fear the relationship is ending.",
+      "trait": "anxiety",
+      "reverse": false
+    },
+    {
+      "text": "I pull away when a relationship gets serious.",
+      "trait": "avoidance",
+      "reverse": false
+    },
+    {
+      "text": "I trust that the people I love will be there for me.",
+      "trait": "anxiety",
+      "reverse": true
+    },
+    {
+      "text": "Being close to someone feels natural to me.",
+      "trait": "avoidance",
+      "reverse": true
+    }
+  ],
+  "types": [
+    {
+      "key": "secure",
+      "name": "Secure",
+      "tagline": "Close and calm",
+      "text": "You feel mostly comfortable with closeness and trust. You can depend on people, let them depend on you and talk about problems without panicking. Arguments don’t feel like the end of the world to you.",
+      "daily": "Your friend cancels plans, and you simply reschedule. No drama in your head.",
+      "power": "Trust, openness and calm.",
+      "watch": "Secure people still have bad days. Keep talking about feelings, even when things are good."
+    },
+    {
+      "key": "anxious",
+      "name": "Anxious",
+      "tagline": "Close, but worried",
+      "text": "You care deeply and want to feel close, but you often worry about being left or not loved enough. A slow reply or a cold tone can send your mind racing. That worry comes from caring, and it can soften with time and trust.",
+      "daily": "Someone reads your message and doesn’t reply, and you replay the conversation all evening.",
+      "power": "Deep care, loyalty and warmth.",
+      "watch": "When worry rises, pause and check the facts before you react. Calmly saying what you need helps more than guessing."
+    },
+    {
+      "key": "avoidant",
+      "name": "Avoidant",
+      "tagline": "Independent first",
+      "text": "You value your freedom and feel most comfortable relying on yourself. Closeness can feel a bit too much, and sharing deep feelings is not easy. You care about people, but you show it from a little distance.",
+      "daily": "A friend wants a long talk about feelings, and you suddenly remember a very urgent errand.",
+      "power": "Independence and calm in a crisis.",
+      "watch": "Letting people in a little more can feel safe. Try sharing one small feeling at a time."
+    },
+    {
+      "key": "fearful",
+      "name": "Fearful-avoidant",
+      "tagline": "Wants closeness, fears it too",
+      "text": "You want to be close to people, but closeness can also feel risky. You may pull people in and then push them away, or trust and then doubt. This mix is common, especially after hard experiences, and it can change.",
+      "daily": "You miss someone a lot, then feel nervous when they want to see you.",
+      "power": "Sensitivity and deep feeling.",
+      "watch": "Go gently with yourself. A counsellor or a trusted friend can help you feel safer in relationships."
+    }
+  ]
+}

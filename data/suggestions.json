@@ -1,0 +1,776 @@
+{
+ "personality-test": [
+  [
+   "16-personality-types-test",
+   "Turn your main trait into a four-letter type"
+  ],
+  [
+   "big-five-personality-test",
+   "See all five traits in full detail"
+  ],
+  [
+   "enneagram-test",
+   "Find what drives you, not just how you act"
+  ],
+  [
+   "emotional-intelligence-test",
+   "Measure how you handle feelings"
+  ]
+ ],
+ "16-personality-types-test": [
+  [
+   "enneagram-test",
+   "Your type says how you think. The Enneagram says why"
+  ],
+  [
+   "big-five-personality-test",
+   "The science-based test behind most personality research"
+  ],
+  [
+   "career-personality-test",
+   "Match your type to the work that suits you"
+  ],
+  [
+   "cognitive-functions-test",
+   "Go deeper with your cognitive functions"
+  ]
+ ],
+ "big-five-personality-test": [
+  [
+   "16-personality-types-test",
+   "Get a four-letter type to go with your scores"
+  ],
+  [
+   "enneagram-test",
+   "Find the motivation under your traits"
+  ],
+  [
+   "type-a-b-c-d-personality-test",
+   "See how you handle stress and deadlines"
+  ],
+  [
+   "career-personality-test",
+   "Put your traits to work"
+  ]
+ ],
+ "enneagram-test": [
+  [
+   "16-personality-types-test",
+   "Pair your Enneagram number with a four-letter type"
+  ],
+  [
+   "big-five-personality-test",
+   "Measure your traits from 0 to 100"
+  ],
+  [
+   "7-deadly-sins-test",
+   "Every Enneagram type has a sin. Find yours"
+  ],
+  [
+   "hero-or-villain-quiz",
+   "See which side your drive pulls you to"
+  ]
+ ],
+ "introvert-or-extrovert-test": [
+  [
+   "16-personality-types-test",
+   "Your I or E is the first letter of your type"
+  ],
+  [
+   "texting-style-quiz",
+   "Introverts and extroverts text very differently"
+  ],
+  [
+   "personality-test",
+   "See your strongest trait"
+  ],
+  [
+   "social-personality-test",
+   "Find your role in a group"
+  ]
+ ],
+ "7-deadly-sins-test": [
+  [
+   "hero-or-villain-quiz",
+   "Now find out if you are the hero or the villain"
+  ],
+  [
+   "dere-personality-test",
+   "Sins meet anime: what kind of dere are you?"
+  ],
+  [
+   "enneagram-test",
+   "The Enneagram explains the sin under each type"
+  ],
+  [
+   "what-animal-am-i",
+   "Every sin has an animal side"
+  ]
+ ],
+ "what-animal-am-i": [
+  [
+   "rpg-class-quiz",
+   "Take your animal on an adventure"
+  ],
+  [
+   "dog-personality-quiz",
+   "Find out which dog breed you are"
+  ],
+  [
+   "introvert-or-extrovert-test",
+   "Pack animal or lone wolf? Check your energy"
+  ],
+  [
+   "cat-personality-quiz",
+   "Find out which cat breed you are"
+  ]
+ ],
+ "dere-personality-test": [
+  [
+   "anime-archetype-quiz",
+   "Find your anime archetype next"
+  ],
+  [
+   "anime-character-personality-quiz",
+   "Find your role in the story"
+  ],
+  [
+   "7-deadly-sins-test",
+   "Find the sin under your dere side"
+  ],
+  [
+   "texting-style-quiz",
+   "See how your dere side texts"
+  ]
+ ],
+ "career-personality-test": [
+  [
+   "type-a-b-c-d-personality-test",
+   "See how you work under pressure"
+  ],
+  [
+   "16-personality-types-test",
+   "The type behind your career match"
+  ],
+  [
+   "big-five-personality-test",
+   "See which traits shape your work style"
+  ],
+  [
+   "thinking-style-test",
+   "See how you solve problems at work"
+  ]
+ ],
+ "type-a-b-c-d-personality-test": [
+  [
+   "career-personality-test",
+   "Find work that fits your type"
+  ],
+  [
+   "big-five-personality-test",
+   "See the traits behind your type"
+  ],
+  [
+   "introvert-or-extrovert-test",
+   "Check where you get your energy back"
+  ],
+  [
+   "texting-style-quiz",
+   "Find out if you reply fast or slow"
+  ]
+ ],
+ "hero-or-villain-quiz": [
+  [
+   "7-deadly-sins-test",
+   "Every villain has a sin. What is yours?"
+  ],
+  [
+   "which-movie-character-are-you",
+   "Find your movie role"
+  ],
+  [
+   "harry-potter-house-quiz",
+   "Find your Hogwarts house"
+  ],
+  [
+   "superpower-personality-test",
+   "Every hero has a superpower. What is yours?"
+  ]
+ ],
+ "rpg-class-quiz": [
+  [
+   "hero-or-villain-quiz",
+   "Are you the hero of this adventure?"
+  ],
+  [
+   "what-animal-am-i",
+   "Find your animal companion"
+  ],
+  [
+   "dere-personality-test",
+   "Find your anime side"
+  ],
+  [
+   "lord-of-the-rings-personality-quiz",
+   "Which Fellowship member are you?"
+  ]
+ ],
+ "texting-style-quiz": [
+  [
+   "communication-style-test",
+   "See your communication style beyond texts"
+  ],
+  [
+   "dere-personality-test",
+   "See your anime side"
+  ],
+  [
+   "type-a-b-c-d-personality-test",
+   "Instant reply or tomorrow? Check your type"
+  ],
+  [
+   "social-personality-test",
+   "Find your role in the group chat"
+  ]
+ ],
+ "quest": [
+  [
+   "big-five-personality-test",
+   "The Quest uses the same five traits. See them in full"
+  ],
+  [
+   "rpg-class-quiz",
+   "Pick a class for your next adventure"
+  ],
+  [
+   "16-personality-types-test",
+   "Get your four-letter type"
+  ],
+  [
+   "hero-or-villain-quiz",
+   "See which side you would take"
+  ]
+ ],
+ "emotional-intelligence-test": [
+  [
+   "social-personality-test",
+   "Put your people skills into a group role"
+  ],
+  [
+   "big-five-personality-test",
+   "See the personality traits under your EQ"
+  ],
+  [
+   "introvert-or-extrovert-test",
+   "Find out where your social energy comes from"
+  ],
+  [
+   "thinking-style-test",
+   "See how you solve problems, not just feelings"
+  ]
+ ],
+ "thinking-style-test": [
+  [
+   "16-personality-types-test",
+   "Your thinking style is one part of your four-letter type"
+  ],
+  [
+   "career-personality-test",
+   "Find work that fits the way you think"
+  ],
+  [
+   "emotional-intelligence-test",
+   "Check the feeling side of your decisions"
+  ],
+  [
+   "enneagram-test",
+   "Find what drives your thinking"
+  ]
+ ],
+ "social-personality-test": [
+  [
+   "emotional-intelligence-test",
+   "See the skills behind your group role"
+  ],
+  [
+   "introvert-or-extrovert-test",
+   "Check your social energy in detail"
+  ],
+  [
+   "texting-style-quiz",
+   "See how your social side texts"
+  ],
+  [
+   "hero-or-villain-quiz",
+   "Find your role in a story too"
+  ]
+ ],
+ "dog-personality-quiz": [
+  [
+   "cat-personality-quiz",
+   "Now find out which cat you are"
+  ],
+  [
+   "what-animal-am-i",
+   "See which wild animal you match"
+  ],
+  [
+   "bird-personality-quiz",
+   "Find your bird too"
+  ],
+  [
+   "social-personality-test",
+   "Find your role in your pack"
+  ]
+ ],
+ "cat-personality-quiz": [
+  [
+   "dog-personality-quiz",
+   "Cat person or dog person? Find your dog breed too"
+  ],
+  [
+   "bird-personality-quiz",
+   "Find the bird that matches you"
+  ],
+  [
+   "what-animal-am-i",
+   "See which wild animal you match"
+  ],
+  [
+   "introvert-or-extrovert-test",
+   "Independent like a cat? Check your energy"
+  ]
+ ],
+ "bird-personality-quiz": [
+  [
+   "dog-personality-quiz",
+   "Find your dog breed"
+  ],
+  [
+   "cat-personality-quiz",
+   "Find your cat breed"
+  ],
+  [
+   "what-animal-am-i",
+   "See your wild animal side"
+  ],
+  [
+   "thinking-style-test",
+   "Clever crow or dreamy hummingbird? See how you think"
+  ]
+ ],
+ "love-language-test": [
+  [
+   "attachment-style-quiz",
+   "See how you handle closeness and trust"
+  ],
+  [
+   "communication-style-test",
+   "Learn how you talk and listen"
+  ],
+  [
+   "friendship-personality-test",
+   "Find out what kind of friend you are"
+  ],
+  [
+   "dere-personality-test",
+   "See how you show love, anime style"
+  ]
+ ],
+ "friendship-personality-test": [
+  [
+   "love-language-test",
+   "See how you like to give and get love"
+  ],
+  [
+   "social-personality-test",
+   "Find your role in a group"
+  ],
+  [
+   "communication-style-test",
+   "Learn how you talk and listen"
+  ],
+  [
+   "texting-style-quiz",
+   "See what kind of texter you are"
+  ]
+ ],
+ "communication-style-test": [
+  [
+   "emotional-intelligence-test",
+   "Measure the feeling side of talking"
+  ],
+  [
+   "texting-style-quiz",
+   "See how your style works by text"
+  ],
+  [
+   "love-language-test",
+   "Find the words and actions that mean love to you"
+  ],
+  [
+   "thinking-style-test",
+   "See how you think before you speak"
+  ]
+ ],
+ "attachment-style-quiz": [
+  [
+   "love-language-test",
+   "Find what makes you feel loved"
+  ],
+  [
+   "emotional-intelligence-test",
+   "Build the skills behind secure relationships"
+  ],
+  [
+   "communication-style-test",
+   "Learn how you talk and listen"
+  ],
+  [
+   "friendship-personality-test",
+   "See what kind of friend you are"
+  ]
+ ],
+ "what-is-my-aesthetic": [
+  [
+   "personality-archetype-test",
+   "Find the story character behind your style"
+  ],
+  [
+   "cat-personality-quiz",
+   "Find your cat breed"
+  ],
+  [
+   "texting-style-quiz",
+   "See how you text"
+  ],
+  [
+   "color-personality-test",
+   "Now find your personality color"
+  ]
+ ],
+ "personality-archetype-test": [
+  [
+   "moral-alignment-test",
+   "Now find your place on the alignment chart"
+  ],
+  [
+   "hero-or-villain-quiz",
+   "Hero or villain? See which side you would take"
+  ],
+  [
+   "enneagram-test",
+   "Find the motivation under your archetype"
+  ],
+  [
+   "what-is-my-aesthetic",
+   "Find the style that matches you"
+  ]
+ ],
+ "moral-alignment-test": [
+  [
+   "personality-archetype-test",
+   "Find your story archetype"
+  ],
+  [
+   "hero-or-villain-quiz",
+   "See if you are the hero or the villain"
+  ],
+  [
+   "7-deadly-sins-test",
+   "Every alignment has a favourite sin"
+  ],
+  [
+   "rpg-class-quiz",
+   "Pick a class to match your alignment"
+  ]
+ ],
+ "anime-character-personality-quiz": [
+  [
+   "anime-archetype-quiz",
+   "Now find your anime archetype"
+  ],
+  [
+   "dere-personality-test",
+   "See how your character shows love"
+  ],
+  [
+   "hero-or-villain-quiz",
+   "Hero or villain? Pick your side"
+  ],
+  [
+   "rpg-class-quiz",
+   "Pick your class for the next arc"
+  ]
+ ],
+ "anime-archetype-quiz": [
+  [
+   "anime-character-personality-quiz",
+   "Find your role in the story"
+  ],
+  [
+   "dere-personality-test",
+   "Find your dere type"
+  ],
+  [
+   "what-is-my-aesthetic",
+   "Find the style that matches you"
+  ],
+  [
+   "jojo-personality-test",
+   "Find your JoJo part"
+  ]
+ ],
+ "harry-potter-house-quiz": [
+  [
+   "hunger-games-personality-quiz",
+   "Now find your Panem district"
+  ],
+  [
+   "personality-archetype-test",
+   "Find your story archetype"
+  ],
+  [
+   "moral-alignment-test",
+   "See where you land on the alignment chart"
+  ],
+  [
+   "lord-of-the-rings-personality-quiz",
+   "Which Fellowship member are you?"
+  ]
+ ],
+ "hunger-games-personality-quiz": [
+  [
+   "harry-potter-house-quiz",
+   "Find your Hogwarts house"
+  ],
+  [
+   "hero-or-villain-quiz",
+   "Would you be the hero or the villain?"
+  ],
+  [
+   "type-a-b-c-d-personality-test",
+   "See how you handle pressure"
+  ],
+  [
+   "dune-personality-test",
+   "Which Dune faction are you?"
+  ]
+ ],
+ "jojo-personality-test": [
+  [
+   "anime-character-personality-quiz",
+   "Find your anime role"
+  ],
+  [
+   "anime-archetype-quiz",
+   "Find your anime archetype"
+  ],
+  [
+   "dere-personality-test",
+   "Find your dere type"
+  ],
+  [
+   "moral-alignment-test",
+   "Find your alignment"
+  ]
+ ],
+ "south-park-personality-test": [
+  [
+   "tv-show-character-quiz",
+   "Find your TV character type"
+  ],
+  [
+   "which-movie-character-are-you",
+   "Find your movie role"
+  ],
+  [
+   "moral-alignment-test",
+   "See where you land on the alignment chart"
+  ],
+  [
+   "friendship-personality-test",
+   "See what kind of friend you are"
+  ]
+ ],
+ "which-movie-character-are-you": [
+  [
+   "tv-show-character-quiz",
+   "Now find your TV character type"
+  ],
+  [
+   "hero-or-villain-quiz",
+   "Hero or villain? Pick your side"
+  ],
+  [
+   "harry-potter-house-quiz",
+   "Find your Hogwarts house"
+  ],
+  [
+   "personality-archetype-test",
+   "Find your story archetype"
+  ]
+ ],
+ "tv-show-character-quiz": [
+  [
+   "which-movie-character-are-you",
+   "Now find your movie role"
+  ],
+  [
+   "south-park-personality-test",
+   "Find your South Park match"
+  ],
+  [
+   "friendship-personality-test",
+   "See what kind of friend you are"
+  ],
+  [
+   "social-personality-test",
+   "Find your role in a group"
+  ]
+ ],
+ "superpower-personality-test": [
+  [
+   "hero-or-villain-quiz",
+   "Hero or villain? Pick your side"
+  ],
+  [
+   "rpg-class-quiz",
+   "Find your fantasy class"
+  ],
+  [
+   "which-movie-character-are-you",
+   "Find your movie role"
+  ],
+  [
+   "which-avenger-are-you",
+   "Which Avenger are you?"
+  ]
+ ],
+ "pokemon-personality-test": [
+  [
+   "anime-character-personality-quiz",
+   "Find your anime character type"
+  ],
+  [
+   "rpg-class-quiz",
+   "Find your fantasy class"
+  ],
+  [
+   "superpower-personality-test",
+   "Find your superpower"
+  ],
+  [
+   "k-pop-role-quiz",
+   "Find your K-pop group role"
+  ]
+ ],
+ "k-pop-role-quiz": [
+  [
+   "what-is-my-aesthetic",
+   "Find your stage aesthetic"
+  ],
+  [
+   "anime-character-personality-quiz",
+   "Find your anime character type"
+  ],
+  [
+   "pokemon-personality-test",
+   "Find your Pokémon type"
+  ],
+  [
+   "16-personality-types-test",
+   "Find your personality type"
+  ]
+ ],
+ "color-personality-test": [
+  [
+   "what-is-my-aesthetic",
+   "Find your aesthetic"
+  ],
+  [
+   "superpower-personality-test",
+   "Find your superpower"
+  ],
+  [
+   "personality-test",
+   "Take the free personality test"
+  ],
+  [
+   "16-personality-types-test",
+   "Find your personality type"
+  ]
+ ],
+ "cognitive-functions-test": [
+  [
+   "16-personality-types-test",
+   "Compare with your four letters"
+  ],
+  [
+   "enneagram-test",
+   "Find your Enneagram type"
+  ],
+  [
+   "big-five-personality-test",
+   "See your Big Five traits"
+  ],
+  [
+   "thinking-style-test",
+   "Find your thinking style"
+  ]
+ ],
+ "dune-personality-test": [
+  [
+   "hunger-games-personality-quiz",
+   "Find your Panem district"
+  ],
+  [
+   "harry-potter-house-quiz",
+   "Find your Hogwarts house"
+  ],
+  [
+   "hero-or-villain-quiz",
+   "Hero or villain? Pick your side"
+  ],
+  [
+   "which-avenger-are-you",
+   "Which Avenger are you?"
+  ]
+ ],
+ "which-avenger-are-you": [
+  [
+   "superpower-personality-test",
+   "Find your superpower"
+  ],
+  [
+   "hero-or-villain-quiz",
+   "Hero or villain? Pick your side"
+  ],
+  [
+   "dune-personality-test",
+   "Which Dune faction are you?"
+  ],
+  [
+   "rpg-class-quiz",
+   "Find your fantasy class"
+  ]
+ ],
+ "lord-of-the-rings-personality-quiz": [
+  [
+   "harry-potter-house-quiz",
+   "Find your Hogwarts house"
+  ],
+  [
+   "rpg-class-quiz",
+   "Find your fantasy class"
+  ],
+  [
+   "dune-personality-test",
+   "Which Dune faction are you?"
+  ],
+  [
+   "personality-archetype-test",
+   "Find your story archetype"
+  ]
+ ]
+}

@@ -1,0 +1,321 @@
+{
+ "slug": "16-personality-types-test",
+ "title": "16 personality types test",
+ "intro": "Twenty-four quick statements, or forty in the full test. Four letters. One of 16 personality types, drawn as your own manga character. It is a free Myers-Briggs-style, 4-letter personality test.",
+ "note": "Free, about three minutes, or five for the full test, full result at the end. You can stop and continue later on the same device.",
+ "description": "Take the free 16 personality types test. 24 or 40 quick statements show your four-letter type, such as INFJ or ESTP, with a full result and your own character.",
+ "scale": [
+  "Strongly disagree",
+  "Disagree",
+  "In between",
+  "Agree",
+  "Strongly agree"
+ ],
+ "chapter": 10,
+ "traits": [
+  {
+   "id": "energy",
+   "name": "Energy",
+   "low": "Introverted",
+   "high": "Extraverted",
+   "lowLetter": "I",
+   "highLetter": "E",
+   "about": "Where you get your energy: from quiet time alone or from people."
+  },
+  {
+   "id": "information",
+   "name": "Information",
+   "low": "Sensing",
+   "high": "Intuitive",
+   "lowLetter": "S",
+   "highLetter": "N",
+   "about": "What you notice first: facts and details, or patterns and possibilities."
+  },
+  {
+   "id": "decisions",
+   "name": "Decisions",
+   "low": "Thinking",
+   "high": "Feeling",
+   "lowLetter": "T",
+   "highLetter": "F",
+   "about": "How you decide: with logic first, or with people and values first."
+  },
+  {
+   "id": "lifestyle",
+   "name": "Lifestyle",
+   "low": "Perceiving",
+   "high": "Judging",
+   "lowLetter": "P",
+   "highLetter": "J",
+   "about": "How you like your days: open and flexible, or planned and settled."
+  }
+ ],
+ "items": [
+  {
+   "text": "After a busy week, I want to go out with friends.",
+   "trait": "energy",
+   "reverse": false
+  },
+  {
+   "text": "I often wonder what something could become, not just what it is.",
+   "trait": "information",
+   "reverse": false
+  },
+  {
+   "text": "When I decide, I think about how people will feel.",
+   "trait": "decisions",
+   "reverse": false
+  },
+  {
+   "text": "I like to have a plan before I start.",
+   "trait": "lifestyle",
+   "reverse": false
+  },
+  {
+   "text": "I need quiet time alone to recharge.",
+   "trait": "energy",
+   "reverse": true
+  },
+  {
+   "text": "I trust facts and experience more than hunches.",
+   "trait": "information",
+   "reverse": true
+  },
+  {
+   "text": "I can make a hard choice, even if someone gets upset.",
+   "trait": "decisions",
+   "reverse": true
+  },
+  {
+   "text": "I like to keep my options open.",
+   "trait": "lifestyle",
+   "reverse": true
+  },
+  {
+   "text": "I start conversations with people I don’t know.",
+   "trait": "energy",
+   "reverse": false
+  },
+  {
+   "text": "I enjoy theories, symbols and hidden meanings.",
+   "trait": "information",
+   "reverse": false
+  },
+  {
+   "text": "I find it hard to criticise someone, even when it’s needed.",
+   "trait": "decisions",
+   "reverse": false
+  },
+  {
+   "text": "I finish work well before the deadline.",
+   "trait": "lifestyle",
+   "reverse": false
+  },
+  {
+   "text": "I prefer one deep talk to many short ones.",
+   "trait": "energy",
+   "reverse": true
+  },
+  {
+   "text": "I like clear, step-by-step instructions.",
+   "trait": "information",
+   "reverse": true
+  },
+  {
+   "text": "I like to argue both sides just to test an idea.",
+   "trait": "decisions",
+   "reverse": true
+  },
+  {
+   "text": "I often do things at the last minute, and it works out.",
+   "trait": "lifestyle",
+   "reverse": true
+  },
+  {
+   "text": "I think best when I talk my ideas through out loud.",
+   "trait": "energy",
+   "reverse": false
+  },
+  {
+   "text": "I get bored when I have to repeat the same task.",
+   "trait": "information",
+   "reverse": false
+  },
+  {
+   "text": "Peace in a group matters a lot to me.",
+   "trait": "decisions",
+   "reverse": false
+  },
+  {
+   "text": "I feel better when my room is tidy.",
+   "trait": "lifestyle",
+   "reverse": false
+  },
+  {
+   "text": "I think for a while before I speak.",
+   "trait": "energy",
+   "reverse": true
+  },
+  {
+   "text": "I notice small, practical details around me.",
+   "trait": "information",
+   "reverse": true
+  },
+  {
+   "text": "Logic matters more to me than feelings when I decide.",
+   "trait": "decisions",
+   "reverse": true
+  },
+  {
+   "text": "Sudden changes to my plans don’t bother me.",
+   "trait": "lifestyle",
+   "reverse": true
+  }
+ ],
+ "types": [
+  {
+   "code": "INTJ",
+   "name": "The Strategist",
+   "tagline": "A plan for everything, and a backup plan",
+   "text": "You see where things are going long before others do, and you quietly build the path there. You like ideas that are clever and also work.",
+   "daily": "You improve a system nobody asked you to improve, and then everyone uses it.",
+   "power": "Long-range thinking and independent work.",
+   "watch": "You can seem cold when you are only concentrating."
+  },
+  {
+   "code": "INTP",
+   "name": "The Thinker",
+   "tagline": "Curious about how everything works",
+   "text": "Your mind takes things apart to see how they fit together. You love a good question more than a quick answer.",
+   "daily": "You fall into a two-hour reading trip that started with one small question.",
+   "power": "Original ideas and clear logic.",
+   "watch": "Finishing can feel less interesting than understanding."
+  },
+  {
+   "code": "ENTJ",
+   "name": "The Captain",
+   "tagline": "Born to organise the team",
+   "text": "You turn a messy situation into a clear plan with names and dates. People follow you because you know where you are going.",
+   "daily": "You take over the group trip planning, and the trip is great.",
+   "power": "Decisions, leadership and big goals.",
+   "watch": "You can push so fast that others feel left behind."
+  },
+  {
+   "code": "ENTP",
+   "name": "The Spark",
+   "tagline": "Ideas, debates and wild what-ifs",
+   "text": "You love new ideas and the debates that come with them. A rule is just a puzzle waiting for a smarter solution.",
+   "daily": "You argue the other side of a discussion just to see what happens.",
+   "power": "Quick thinking and creative problem solving.",
+   "watch": "Boring details can slip through your fingers."
+  },
+  {
+   "code": "INFJ",
+   "name": "The Guide",
+   "tagline": "Quiet, deep and quietly determined",
+   "text": "You read between the lines and understand people more than they expect. You want your life to mean something, and you work towards it quietly.",
+   "daily": "A friend tells you a problem, and you already guessed it last week.",
+   "power": "Insight into people and strong values.",
+   "watch": "You may hide your own needs while caring for everyone else."
+  },
+  {
+   "code": "INFP",
+   "name": "The Dreamer",
+   "tagline": "A big heart and a bigger imagination",
+   "text": "You live by your values and see beauty in small things. Your inner world is rich, full of stories, music and what could be.",
+   "daily": "You write, draw or play music that you never show anyone.",
+   "power": "Empathy, creativity and honesty with yourself.",
+   "watch": "Criticism can hurt more than it should."
+  },
+  {
+   "code": "ENFJ",
+   "name": "The Coach",
+   "tagline": "Brings out the best in everyone",
+   "text": "You notice what people could become and help them get there. Groups feel warmer and more organised when you are in them.",
+   "daily": "You remember everyone’s birthday and organise the surprise.",
+   "power": "Encouragement, communication and team spirit.",
+   "watch": "You can take on other people’s problems as your own."
+  },
+  {
+   "code": "ENFP",
+   "name": "The Firework",
+   "tagline": "Enthusiasm that spreads to everyone",
+   "text": "You are full of ideas and excitement, and people catch it from you. You make friends easily and see possibilities everywhere.",
+   "daily": "You start three new hobbies in a month and love all of them.",
+   "power": "Energy, warmth and imagination.",
+   "watch": "Routine tasks can lose against something more exciting."
+  },
+  {
+   "code": "ISTJ",
+   "name": "The Keeper",
+   "tagline": "Reliable, careful and true to their word",
+   "text": "You do what you promised, on time and properly. People trust you because you are steady and you know the facts.",
+   "daily": "You are the one who remembers where the important documents are.",
+   "power": "Responsibility, accuracy and patience.",
+   "watch": "Sudden change can feel unnecessary to you."
+  },
+  {
+   "code": "ISFJ",
+   "name": "The Caretaker",
+   "tagline": "Looks after everyone, quietly",
+   "text": "You notice what people need and take care of it without fuss. You remember small details about the people you love.",
+   "daily": "You bring a snack for someone because you remembered they skip lunch.",
+   "power": "Kindness, loyalty and attention to detail.",
+   "watch": "You may say yes too often and get tired."
+  },
+  {
+   "code": "ESTJ",
+   "name": "The Director",
+   "tagline": "Gets things done, the right way",
+   "text": "You like clear rules, clear goals and people who keep their promises. When something needs organising, you are already on it.",
+   "daily": "You turn a chaotic group project into a schedule that works.",
+   "power": "Organisation, fairness and leadership.",
+   "watch": "You may be impatient with people who work differently."
+  },
+  {
+   "code": "ESFJ",
+   "name": "The Host",
+   "tagline": "Makes everyone feel welcome",
+   "text": "You bring people together and make sure everyone has what they need. A happy group is your favourite thing.",
+   "daily": "You notice the new person and introduce them to everyone.",
+   "power": "Warmth, generosity and teamwork.",
+   "watch": "You may worry too much about what others think."
+  },
+  {
+   "code": "ISTP",
+   "name": "The Fixer",
+   "tagline": "Calm hands, practical mind",
+   "text": "You learn by doing and stay cool when something breaks. You like to understand how things work and fix them yourself.",
+   "daily": "You repair something everyone else had given up on.",
+   "power": "Practical skill and calm in a crisis.",
+   "watch": "You may keep your feelings to yourself for too long."
+  },
+  {
+   "code": "ISFP",
+   "name": "The Artist",
+   "tagline": "Gentle, free and full of feeling",
+   "text": "You enjoy the moment and express yourself through what you make, wear or do. You are kind and you follow your own path.",
+   "daily": "You change your room, your style or your playlist when your mood changes.",
+   "power": "Creativity, sensitivity and open-mindedness.",
+   "watch": "Planning far ahead can feel heavy to you."
+  },
+  {
+   "code": "ESTP",
+   "name": "The Daredevil",
+   "tagline": "Action first, questions later",
+   "text": "You love action, risk and real experiences. You read a room quickly and make things happen right now.",
+   "daily": "You say yes to the adventure before anyone else has finished thinking.",
+   "power": "Courage, quick reactions and charm.",
+   "watch": "Long-term consequences can be easy to skip."
+  },
+  {
+   "code": "ESFP",
+   "name": "The Star",
+   "tagline": "Life is a party, and you’re invited",
+   "text": "You bring fun and energy wherever you go, and you love to share good moments. People enjoy being around you.",
+   "daily": "You turn a normal afternoon into a story people retell for weeks.",
+   "power": "Joy, spontaneity and making others smile.",
+   "watch": "Serious planning can get pushed to tomorrow."
+  }
+ ]
+}

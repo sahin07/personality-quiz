@@ -1,0 +1,185 @@
+{
+ "headline": "What animal am I? The eight animal personalities and what they say about you",
+ "keywords": [
+  "what animal am i",
+  "animal personality quiz",
+  "what animal are you",
+  "animal personality test",
+  "spirit animal quiz",
+  "which animal am i",
+  "wolf personality",
+  "fox personality",
+  "owl personality"
+ ],
+ "published": "2026-12-23",
+ "updated": "2026-12-23",
+ "sections": [
+  {
+   "id": "why-animals",
+   "heading": "Why we describe people as animals",
+   "blocks": [
+    "Long before anyone wrote a personality test, people already had a quick way to describe each other: they borrowed an animal. A friend who never misses a trick is a fox. A grandmother who keeps everyone fed and safe is a mother hen. A teammate who charges in first is a lion. One word, and everybody pictures the same thing.",
+    "That habit is very old. Aesop’s fables, told in ancient Greece, used a clever fox, a proud lion and a patient tortoise to teach lessons about human behaviour. The Chinese zodiac links each birth year to an animal with its own temperament. Many cultures around the world have stories in which an animal stands for courage, wisdom or cunning. Animals give us a shared, picture-based language for character, and that is exactly what makes an animal quiz so fun."
+   ]
+  },
+  {
+   "id": "eight-animals",
+   "heading": "The eight animals in our quiz",
+   "blocks": [
+    "Our [what animal am I quiz](/what-animal-am-i/) matches you with one of eight animals. Each one stands for a different way of handling friends, problems and free time.",
+    {
+     "table": {
+      "head": [
+       "Animal",
+       "In one line",
+       "Best at",
+       "Can struggle with"
+      ],
+      "rows": [
+       [
+        "Wolf",
+        "Loyal to the pack",
+        "Teamwork, protecting friends",
+        "Trusting outsiders"
+       ],
+       [
+        "Cat",
+        "Nobody’s but your own",
+        "Independence, knowing what they like",
+        "Asking for help"
+       ],
+       [
+        "Owl",
+        "Thinks first, speaks once",
+        "Careful thinking, good advice",
+        "Acting quickly"
+       ],
+       [
+        "Fox",
+        "Always has a plan B",
+        "Clever solutions, adapting fast",
+        "Being fully open"
+       ],
+       [
+        "Dolphin",
+        "Brings the good mood",
+        "Making groups fun and friendly",
+        "Being alone or serious"
+       ],
+       [
+        "Lion",
+        "Goes first",
+        "Leading, courage under pressure",
+        "Letting others lead"
+       ],
+       [
+        "Rabbit",
+        "Soft heart, sharp ears",
+        "Noticing feelings, gentleness",
+        "Handling conflict"
+       ],
+       [
+        "Bear",
+        "Calm, warm and steady",
+        "Patience, being a safe place",
+        "Changing routines"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "in-real-life",
+   "heading": "What each animal looks like in real life",
+   "blocks": [
+    {
+     "h3": "Wolf"
+    },
+    "Wolves live for their group. In a class or office, they are the ones who organise the birthday card and notice who was left out of the plan. Their loyalty is a huge strength, though it can make them slow to welcome new people.",
+    {
+     "h3": "Cat"
+    },
+    "Cats are self-sufficient and selective. They are warm with a few chosen people and happy with their own company. Others sometimes read them as distant, when really they just value their freedom.",
+    {
+     "h3": "Owl"
+    },
+    "Owls are the quiet thinkers. They listen, weigh things up and then say one thing that changes the conversation. Their challenge is that the moment to act can pass while they are still thinking.",
+    {
+     "h3": "Fox"
+    },
+    "Foxes are quick, curious and resourceful. When a plan falls apart, they already have another one. Their cleverness is fun to be around, as long as they remember to be straight with people too.",
+    {
+     "h3": "Dolphin"
+    },
+    "Dolphins are social and playful. They make friends easily, lift the mood of a room and turn chores into games. Quiet days can feel long for them.",
+    {
+     "h3": "Lion"
+    },
+    "Lions step forward when everyone else hesitates. They are natural captains and protectors, and they like to win. The best lions also learn when to step back and let someone else shine.",
+    {
+     "h3": "Rabbit"
+    },
+    "Rabbits are sensitive and caring. They pick up on moods before anyone says a word and are wonderful listeners. Arguments feel very heavy to them, so they may avoid saying what they need.",
+    {
+     "h3": "Bear"
+    },
+    "Bears are steady and comforting. They are slow to anger, generous with their time and the friend you call in a crisis. They like their routines, so sudden change can unsettle them."
+   ]
+  },
+  {
+   "id": "how-it-works",
+   "heading": "How the quiz picks your animal",
+   "blocks": [
+    "The quiz asks ten picture questions about everyday situations, such as a free afternoon, a friend in trouble or a surprise change of plan. Each answer points toward one animal. The animal you match most often becomes your result, and if two are tied, the one you chose most recently wins.",
+    "Your result page also shows your mix, so you can see the runners-up. Many people are, say, mostly owl with a bit of bear. That mix is often more accurate than the single headline, because real people combine traits.",
+    "Go with your first instinct when you answer. People who overthink tend to pick the answer they admire rather than the one they would actually choose, and the result then describes their ideal self instead of their everyday self.",
+    "For a more reliable match, pick the Full test on the start screen. It asks 40 questions instead of ten, and each of the eight animals appears exactly 20 times, so your mix shows a much clearer picture of your runners-up."
+   ]
+  },
+  {
+   "id": "animal-friends",
+   "heading": "Which animals get along?",
+   "blocks": [
+    "Just for fun, here is how the animals tend to mix. Wolves and bears make a loyal, steady pair who look after everyone. Foxes and owls make a clever team: the fox comes up with ideas and the owl checks them. Dolphins and lions bring energy to any group, though they may compete for the spotlight. Cats and rabbits both value calm and quiet, and they respect each other’s space.",
+    "Opposites can work well too. A lion and a rabbit might seem an odd pair, but the lion’s courage and the rabbit’s sensitivity balance each other. Compare your result with friends on the [friend compare page](/compare/) to see your own animal team."
+   ]
+  },
+  {
+   "id": "spirit-animal",
+   "heading": "Is this a spirit animal quiz?",
+   "blocks": [
+    "Not exactly. The phrase “spirit animal” comes from the spiritual traditions of some Indigenous peoples, where animal guides have deep cultural and religious meaning. Many people from those communities prefer that the term is not used casually.",
+    "Our quiz is simpler and more playful: it describes your personality with the help of an animal that shares some of the same traits. You can think of it as your personality animal, your animal match or your animal twin."
+   ]
+  },
+  {
+   "id": "do-animals-have-personality",
+   "heading": "Do animals really have personalities?",
+   "blocks": [
+    "Here is a fun twist: scientists say yes. Researchers who study animal behaviour have found consistent individual differences in many species. Some octopuses are bolder than others, some dogs are more sociable, and some chimpanzees are more curious.",
+    "The psychologist Samuel Gosling reviewed this research in 2001 and argued that personality differences in animals can be measured reliably, and that studying them can help us understand human personality too. In later work, he and his colleagues showed that people can rate the personalities of dogs about as consistently as they rate other people.",
+    "Of course, the animals in our quiz are symbols rather than science. Real foxes are not always clever and real owls are not especially wise. But the symbols work because everyone shares the same picture of them."
+   ]
+  },
+  {
+   "id": "next",
+   "heading": "Where to go next",
+   "blocks": [
+    "If you enjoyed this, there are three more animal quizzes to try: the [dog personality quiz](/dog-personality-quiz/), the [cat personality quiz](/cat-personality-quiz/) and the [bird personality quiz](/bird-personality-quiz/). For a deeper look at the traits behind your animal, the [personality test](/personality-test/) measures five broad traits in about three minutes.",
+    "This quiz is just for fun. Every animal has strengths, and no result is better than another.",
+    "Pokémon fans can find their type with the [Pokémon personality test](/pokemon-personality-test/).",
+    "For all four of our animal quizzes in one place, plus what research says about dog people and cat people, read [Animal personalities explained](/guides/animal-personalities/).",
+    "Find more like this in our [animal personality quizzes](/animal-quizzes/)."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "text": "Gosling, S. D. (2001). From mice to men: What can we learn about personality from animal research? Psychological Bulletin, 127(1), 45–86."
+  },
+  {
+   "text": "Gosling, S. D., Kwan, V. S. Y., & John, O. P. (2003). A dog’s got personality: A cross-species comparative approach to personality judgments in dogs and humans. Journal of Personality and Social Psychology, 85(6), 1161–1169."
+  }
+ ]
+}

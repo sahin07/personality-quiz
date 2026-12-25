@@ -1,0 +1,266 @@
+{
+  "slug": "personality-test",
+  "title": "Free personality test",
+  "intro": "Twenty quick statements. Five traits. Find your main personality type and meet the manga character drawn from your answers. It is a free personality test that plays like a quick personality quiz.",
+  "note": "Free, about three minutes, full result at the end. You can stop and continue later on the same device.",
+  "description": "Take the free personality test. 20 quick statements show your main personality type and five trait scores, with your own manga character.",
+  "scale": [
+    "Strongly disagree",
+    "Disagree",
+    "In between",
+    "Agree",
+    "Strongly agree"
+  ],
+  "chapter": 5,
+  "traits": [
+    {
+      "id": "openness",
+      "name": "Openness",
+      "low": "Practical",
+      "high": "Curious",
+      "about": "How much you enjoy new ideas, imagination and abstract thinking."
+    },
+    {
+      "id": "conscientiousness",
+      "name": "Conscientiousness",
+      "low": "Easygoing",
+      "high": "Organised",
+      "about": "How much you plan, tidy and finish what you start."
+    },
+    {
+      "id": "extraversion",
+      "name": "Extraversion",
+      "low": "Quiet",
+      "high": "Outgoing",
+      "about": "How much energy you get from being around people."
+    },
+    {
+      "id": "agreeableness",
+      "name": "Agreeableness",
+      "low": "Direct",
+      "high": "Warm",
+      "about": "How much you focus on other people’s feelings."
+    },
+    {
+      "id": "calm",
+      "name": "Calm under stress",
+      "low": "Sensitive",
+      "high": "Steady",
+      "about": "How calm you stay when things go wrong. Psychologists call it emotional stability, the opposite of neuroticism."
+    }
+  ],
+  "items": [
+    {
+      "text": "I love learning about new ideas just for fun.",
+      "trait": "openness",
+      "reverse": false
+    },
+    {
+      "text": "I keep my promises, even the small ones.",
+      "trait": "conscientiousness",
+      "reverse": false
+    },
+    {
+      "text": "I feel full of energy after time with a group.",
+      "trait": "extraversion",
+      "reverse": false
+    },
+    {
+      "text": "I go out of my way to help people.",
+      "trait": "agreeableness",
+      "reverse": false
+    },
+    {
+      "text": "I stay relaxed under pressure.",
+      "trait": "calm",
+      "reverse": false
+    },
+    {
+      "text": "I prefer familiar routines to new experiences.",
+      "trait": "openness",
+      "reverse": true
+    },
+    {
+      "text": "I often leave things until the last minute.",
+      "trait": "conscientiousness",
+      "reverse": true
+    },
+    {
+      "text": "I prefer to stay in the background.",
+      "trait": "extraversion",
+      "reverse": true
+    },
+    {
+      "text": "I can be blunt, even if it hurts someone.",
+      "trait": "agreeableness",
+      "reverse": true
+    },
+    {
+      "text": "I worry about things that might go wrong.",
+      "trait": "calm",
+      "reverse": true
+    },
+    {
+      "text": "I enjoy art, music or stories that make me think.",
+      "trait": "openness",
+      "reverse": false
+    },
+    {
+      "text": "I plan my week ahead.",
+      "trait": "conscientiousness",
+      "reverse": false
+    },
+    {
+      "text": "I find it easy to talk to strangers.",
+      "trait": "extraversion",
+      "reverse": false
+    },
+    {
+      "text": "I trust people until they give me a reason not to.",
+      "trait": "agreeableness",
+      "reverse": false
+    },
+    {
+      "text": "Bad news rarely ruins my whole day.",
+      "trait": "calm",
+      "reverse": false
+    },
+    {
+      "text": "Abstract ideas feel like a waste of time to me.",
+      "trait": "openness",
+      "reverse": true
+    },
+    {
+      "text": "My things are often in a mess.",
+      "trait": "conscientiousness",
+      "reverse": true
+    },
+    {
+      "text": "I need a lot of time on my own.",
+      "trait": "extraversion",
+      "reverse": true
+    },
+    {
+      "text": "Winning matters more to me than getting along.",
+      "trait": "agreeableness",
+      "reverse": true
+    },
+    {
+      "text": "My mood can change very quickly.",
+      "trait": "calm",
+      "reverse": true
+    }
+  ],
+  "types": [
+    {
+      "key": "openness-high",
+      "trait": "openness",
+      "side": "high",
+      "name": "The Visionary",
+      "tagline": "Curious about everything",
+      "text": "Your mind loves new ideas, places and questions. You see possibilities where others see a normal Tuesday.",
+      "daily": "You fall into an hour of reading about a topic you didn’t know existed this morning.",
+      "power": "Imagination and open-mindedness.",
+      "watch": "You may lose interest once the idea becomes routine work."
+    },
+    {
+      "key": "openness-low",
+      "trait": "openness",
+      "side": "low",
+      "name": "The Realist",
+      "tagline": "Feet firmly on the ground",
+      "text": "You trust what is real, proven and useful. People come to you for common sense and a straight answer.",
+      "daily": "You fix the problem while others are still discussing the theory.",
+      "power": "Practical thinking and good judgement.",
+      "watch": "Brand-new ideas may get a “no” before they get a chance."
+    },
+    {
+      "key": "conscientiousness-high",
+      "trait": "conscientiousness",
+      "side": "high",
+      "name": "The Planner",
+      "tagline": "A list for everything, and it works",
+      "text": "You keep your promises and finish what you start. Calendars, deadlines and details are safe with you.",
+      "daily": "You arrive on time, with the thing you said you’d bring.",
+      "power": "Reliability and focus.",
+      "watch": "Plans that change at the last minute can ruin your mood."
+    },
+    {
+      "key": "conscientiousness-low",
+      "trait": "conscientiousness",
+      "side": "low",
+      "name": "The Free Spirit",
+      "tagline": "Lives in the moment",
+      "text": "You go with the flow and enjoy surprises. Rules feel like suggestions, and some of your best days were never planned.",
+      "daily": "You say yes to a last-minute trip and it turns out great.",
+      "power": "Flexibility and spontaneity.",
+      "watch": "Deadlines can sneak up on you."
+    },
+    {
+      "key": "extraversion-high",
+      "trait": "extraversion",
+      "side": "high",
+      "name": "The Energiser",
+      "tagline": "Brings the party with them",
+      "text": "People give you energy, and you give it back. You start conversations easily and make groups feel alive.",
+      "daily": "You know three new people by the end of any event.",
+      "power": "Enthusiasm and social confidence.",
+      "watch": "Quiet days can make you restless."
+    },
+    {
+      "key": "extraversion-low",
+      "trait": "extraversion",
+      "side": "low",
+      "name": "The Quiet One",
+      "tagline": "Deep waters, calm surface",
+      "text": "You recharge on your own or with a few close people. You listen more than you talk, and you notice a lot.",
+      "daily": "Your favourite evening is a good book, a game or one long chat.",
+      "power": "Focus, listening and depth.",
+      "watch": "People may not see how much you have to say."
+    },
+    {
+      "key": "agreeableness-high",
+      "trait": "agreeableness",
+      "side": "high",
+      "name": "The Peacekeeper",
+      "tagline": "Kindness is the superpower",
+      "text": "You notice how people feel and want everyone to be OK. Others feel safe and relaxed around you.",
+      "daily": "You are the friend people message when they need to talk.",
+      "power": "Empathy, patience and teamwork.",
+      "watch": "You may say yes when you want to say no."
+    },
+    {
+      "key": "agreeableness-low",
+      "trait": "agreeableness",
+      "side": "low",
+      "name": "The Straight Talker",
+      "tagline": "Honest, direct and fair",
+      "text": "You say what you think and judge things on facts. People always know where they stand with you.",
+      "daily": "You give the honest feedback that everyone else was too polite to give.",
+      "power": "Honesty and independence.",
+      "watch": "Your words can land harder than you meant."
+    },
+    {
+      "key": "calm-high",
+      "trait": "calm",
+      "side": "high",
+      "name": "The Rock",
+      "tagline": "Steady when the storm comes",
+      "text": "It takes a lot to shake you. When things go wrong, you stay calm and help others find their feet.",
+      "daily": "You stay relaxed when the plan falls apart and quietly find plan B.",
+      "power": "Calm, resilience and balance.",
+      "watch": "Others may think you don’t care when you are simply calm."
+    },
+    {
+      "key": "calm-low",
+      "trait": "calm",
+      "side": "low",
+      "name": "The Sensitive Soul",
+      "tagline": "Feels everything deeply",
+      "text": "You feel emotions strongly, both the good and the hard ones. That makes you aware, caring and quick to notice problems.",
+      "daily": "A kind message can make your whole day.",
+      "power": "Awareness, empathy and depth of feeling.",
+      "watch": "Stress can stay with you longer than it should."
+    }
+  ]
+}

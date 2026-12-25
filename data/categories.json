@@ -1,0 +1,465 @@
+[
+ {
+  "id": "personality",
+  "slug": "personality-tests",
+  "name": "Personality",
+  "heading": "Free personality tests",
+  "line": "How you think, decide, work and recharge.",
+  "tone": "white",
+  "image": "/art/categories/personality.svg",
+  "title": "Free Personality Tests: Big Five, 16 Types & Enneagram",
+  "description": "Free personality tests online: a quick personality test, the Big Five, 16 personality types, Enneagram, emotional intelligence, introvert or extrovert and more.",
+  "text": [
+   "A personality test asks how you usually think, feel and act, and turns the answers into a short description. The tests on this page look at your traits, your working style and how you handle stress.",
+   "Start with the quick personality test, which takes three minutes. For more detail, take the Big Five personality test with 50 statements from a public research collection. The 16 personality types test gives you a four-letter type, the Enneagram test shows what drives you, and the introvert or extrovert test shows where you get your energy. For skills with people and problems, try the emotional intelligence test, the thinking style test and the social personality test."
+  ],
+  "faq": [
+   {
+    "question": "Which personality test should I take first?",
+    "answer": "Start with the quick personality test. Then take the Big Five test for scores, the 16 personality types test for a four-letter type, or the introvert or extrovert test if you have two minutes."
+   },
+   {
+    "question": "Are these personality tests free?",
+    "answer": "Yes. You see your full result at the end without paying or signing up."
+   },
+   {
+    "question": "How accurate are online personality tests?",
+    "answer": "It depends on the test. Tests with more questions and scores on a scale tell you more than short quizzes. No online test can give you a diagnosis."
+   }
+  ],
+  "quizzes": [
+   {
+    "title": "Free personality test",
+    "quiz": "personality-test"
+   },
+   {
+    "title": "Free Big Five personality test",
+    "quiz": "big-five-personality-test"
+   },
+   {
+    "title": "16 personality types test",
+    "quiz": "16-personality-types-test"
+   },
+   {
+    "title": "Cognitive functions test",
+    "quiz": "cognitive-functions-test"
+   },
+   {
+    "title": "Enneagram test",
+    "quiz": "enneagram-test"
+   },
+   {
+    "title": "Introvert or extrovert test",
+    "quiz": "introvert-or-extrovert-test"
+   },
+   {
+    "title": "Type A, B, C, D personality test",
+    "quiz": "type-a-b-c-d-personality-test"
+   },
+   {
+    "title": "Career personality test",
+    "quiz": "career-personality-test"
+   },
+   {
+    "title": "Emotional intelligence test",
+    "quiz": "emotional-intelligence-test"
+   },
+   {
+    "title": "Thinking style test",
+    "quiz": "thinking-style-test"
+   },
+   {
+    "title": "Social personality test",
+    "quiz": "social-personality-test"
+   },
+   {
+    "title": "What is your work style?"
+   },
+   {
+    "title": "Are you a leader or a maker?"
+   },
+   {
+    "title": "Should you work for yourself?"
+   },
+   {
+    "title": "What is your study style?"
+   },
+   {
+    "title": "Which team role fits you?"
+   }
+  ]
+ },
+ {
+  "id": "anime",
+  "slug": "anime-quizzes",
+  "name": "Anime",
+  "heading": "Anime personality quizzes",
+  "line": "Hero, rival or quiet genius?",
+  "tone": "red",
+  "image": "/art/categories/anime.svg",
+  "title": "Anime Personality Quizzes: Which Type Are You?",
+  "description": "Free anime personality quizzes with original manga characters: the dere personality test, the anime character quiz and the anime archetype quiz.",
+  "text": [
+   "Anime characters often come in types that fans recognise at once: the cold one with a soft heart, the silent one, the one who hugs everybody. Our anime personality quizzes turn those types into a mirror for you.",
+   "Start with the dere personality test, then find your anime role in the anime character personality quiz and your type in the anime archetype quiz. Every result has its own manga character, and Personality Quest draws one that is only yours. Pokémon fans can find their type with the Pokémon personality test."
+  ],
+  "faq": [
+   {
+    "question": "What is an anime personality quiz?",
+    "answer": "A quiz that matches your answers with a type of anime character, such as a tsundere or a kuudere."
+   },
+   {
+    "question": "Are the characters from a real anime?",
+    "answer": "No. We draw all our characters ourselves. They are not from any series."
+   },
+   {
+    "question": "Which dere types are in the quiz?",
+    "answer": "Tsundere, yandere, kuudere, dandere, deredere and himedere."
+   }
+  ],
+  "quizzes": [
+   {
+    "title": "Dere personality test",
+    "quiz": "dere-personality-test"
+   },
+   {
+    "title": "JoJo personality test",
+    "quiz": "jojo-personality-test"
+   },
+   {
+    "title": "Anime character personality quiz",
+    "quiz": "anime-character-personality-quiz"
+   },
+   {
+    "title": "Anime archetype quiz",
+    "quiz": "anime-archetype-quiz"
+   },
+   {
+    "title": "Pokémon personality test",
+    "quiz": "pokemon-personality-test"
+   },
+   {
+    "title": "Hero, rival or villain?"
+   },
+   {
+    "title": "What would your power be?"
+   },
+   {
+    "title": "Which anime genre is your life?"
+   },
+   {
+    "title": "What is your role in the squad?"
+   }
+  ]
+ },
+ {
+  "id": "animals",
+  "slug": "animal-quizzes",
+  "name": "Animals",
+  "heading": "Animal personality quizzes",
+  "line": "Meet your inner creature.",
+  "tone": "white",
+  "image": "/art/categories/animals.svg",
+  "title": "Animal Personality Quizzes: What Animal Are You?",
+  "description": "Free animal personality quizzes. What animal am I? What dog breed, cat breed or bird am I? Fun quizzes with a full result and a picture card.",
+  "text": [
+   "Animal personality quizzes are the quickest way to describe a person. Is your friend a lion or a rabbit? You probably knew the answer before you finished reading.",
+   "Start with “What animal am I?”, which has ten questions and eight animals. Then find your dog breed, your cat breed and your bird. Each result tells you about your strength, your weak spot and what you are like on a normal day."
+  ],
+  "faq": [
+   {
+    "question": "What animal am I?",
+    "answer": "Take the quiz and find out in about two minutes. There are eight possible animals."
+   },
+   {
+    "question": "What dog breed am I?",
+    "answer": "Take the dog personality quiz. It matches you with a golden retriever, border collie, husky, pug, German shepherd or chihuahua."
+   },
+   {
+    "question": "What do the animals mean?",
+    "answer": "Each animal stands for a way of behaving. The wolf is loyal, the owl is thoughtful and the dolphin is social, for example. Our animal guide explains them all."
+   },
+   {
+    "question": "Can children take the animal quiz?",
+    "answer": "Yes. The questions are about everyday things, and no name or email is needed. Children under 13 should play with a parent or guardian, and only someone 13 or older should accept analytics cookies or send us a message."
+   }
+  ],
+  "quizzes": [
+   {
+    "title": "What animal am I?",
+    "quiz": "what-animal-am-i"
+   },
+   {
+    "title": "Dog personality quiz",
+    "quiz": "dog-personality-quiz"
+   },
+   {
+    "title": "Cat personality quiz",
+    "quiz": "cat-personality-quiz"
+   },
+   {
+    "title": "Bird personality quiz",
+    "quiz": "bird-personality-quiz"
+   },
+   {
+    "title": "What is your spirit animal?"
+   },
+   {
+    "title": "Cat person or dog person?"
+   },
+   {
+    "title": "Which ocean animal are you?"
+   },
+   {
+    "title": "Which mythical creature are you?"
+   },
+   {
+    "title": "Which bird matches your mood?"
+   }
+  ]
+ },
+ {
+  "id": "movies",
+  "slug": "movie-tv-quizzes",
+  "name": "Movies & TV",
+  "heading": "Movie and TV personality quizzes",
+  "line": "Find your role in the story.",
+  "tone": "red",
+  "image": "/art/categories/movies.svg",
+  "title": "Movie & TV Personality Quizzes: Find Your Role",
+  "description": "Free movie and TV personality quizzes: which movie character are you, the TV show character quiz, Harry Potter, Hunger Games and South Park.",
+  "text": [
+   "Every film has roles that come back again and again. Someone runs towards the danger, someone holds the torch, and someone is already three steps ahead with a worrying smile. Our movie and TV personality quizzes show which role fits you.",
+   "Find your movie role, your TV character type, your Hogwarts house, your Panem district and your South Park match, or take the hero or villain quiz. Fan quizzes are unofficial and use our own original characters. Sci-fi fans can find their house or faction with the Dune personality test. Find out which Avenger you are, or which member of the Fellowship from The Lord of the Rings."
+  ],
+  "faq": [
+   {
+    "question": "Which movie role am I?",
+    "answer": "Take the hero or villain quiz. It matches you with the hero, the sidekick, the villain or the mentor."
+   },
+   {
+    "question": "Are these quizzes connected with a film studio?",
+    "answer": "No. WhatMyPersonality is independent, and the characters are our own drawings."
+   }
+  ],
+  "quizzes": [
+   {
+    "title": "Hero or villain quiz",
+    "quiz": "hero-or-villain-quiz"
+   },
+   {
+    "title": "Which Avenger are you?",
+    "quiz": "which-avenger-are-you"
+   },
+   {
+    "title": "South Park personality test",
+    "quiz": "south-park-personality-test"
+   },
+   {
+    "title": "Hunger Games personality quiz",
+    "quiz": "hunger-games-personality-quiz"
+   },
+   {
+    "title": "Lord of the Rings personality quiz",
+    "quiz": "lord-of-the-rings-personality-quiz"
+   },
+   {
+    "title": "Harry Potter house quiz",
+    "quiz": "harry-potter-house-quiz"
+   },
+   {
+    "title": "Dune personality test",
+    "quiz": "dune-personality-test"
+   },
+   {
+    "title": "Which movie character are you?",
+    "quiz": "which-movie-character-are-you"
+   },
+   {
+    "title": "TV show character quiz",
+    "quiz": "tv-show-character-quiz"
+   },
+   {
+    "title": "Which movie genre is your life?"
+   },
+   {
+    "title": "Would you survive a horror film?"
+   },
+   {
+    "title": "Which sitcom friend are you?"
+   },
+   {
+    "title": "What is your movie soundtrack?"
+   },
+   {
+    "title": "Which plot twist are you?"
+   }
+  ]
+ },
+ {
+  "id": "fun",
+  "slug": "fun-personality-quizzes",
+  "name": "Fun",
+  "heading": "Fun personality quizzes",
+  "line": "Quick, silly and made to share.",
+  "tone": "black",
+  "image": "/art/categories/fun.svg",
+  "title": "Fun Personality Quizzes to Take With Friends",
+  "description": "Free fun personality quizzes: what is my aesthetic, the moral alignment test, the archetype test, the 7 deadly sins test and the RPG class quiz.",
+  "text": [
+   "Fun personality quizzes don’t need to be serious to be true. A question about the last slice of pizza can say quite a lot. These quizzes take one or two minutes, and they are made to share.",
+   "Find your aesthetic, your place on the moral alignment chart and your story archetype. Or try the 7 deadly sins test and the RPG class quiz. Every result comes with a picture card for your friends. Want to know which superpower matches your personality? Take the superpower personality test. K-pop fans can find their group role with the K-pop role quiz. Or find out what color your personality is with the color personality test."
+  ],
+  "faq": [
+   {
+    "question": "What is the most fun personality quiz?",
+    "answer": "Try the 7 deadly sins test first. It only has seven questions, and people love to argue about the results."
+   },
+   {
+    "question": "Can I take the quizzes with friends?",
+    "answer": "Yes. Take a quiz, share your result and compare. In Personality Quest, you can also see how well you and a friend match."
+   },
+   {
+    "question": "How long do the quizzes take?",
+    "answer": "Most need one or two minutes."
+   }
+  ],
+  "quizzes": [
+   {
+    "title": "7 deadly sins test",
+    "quiz": "7-deadly-sins-test"
+   },
+   {
+    "title": "RPG class quiz",
+    "quiz": "rpg-class-quiz"
+   },
+   {
+    "title": "What is my aesthetic?",
+    "quiz": "what-is-my-aesthetic"
+   },
+   {
+    "title": "Color personality test",
+    "quiz": "color-personality-test"
+   },
+   {
+    "title": "Superpower personality test",
+    "quiz": "superpower-personality-test"
+   },
+   {
+    "title": "K-pop role quiz",
+    "quiz": "k-pop-role-quiz"
+   },
+   {
+    "title": "Personality archetype test",
+    "quiz": "personality-archetype-test"
+   },
+   {
+    "title": "Moral alignment test",
+    "quiz": "moral-alignment-test"
+   },
+   {
+    "title": "Color personality test"
+   },
+   {
+    "title": "What does your handwriting say?"
+   },
+   {
+    "title": "Which decade do you belong in?"
+   },
+   {
+    "title": "What kind of weather are you?"
+   },
+   {
+    "title": "Which snack are you?"
+   },
+   {
+    "title": "What type of player are you?"
+   },
+   {
+    "title": "Strategy or chaos?"
+   },
+   {
+    "title": "Are you a team player?"
+   },
+   {
+    "title": "Which game world suits you?"
+   },
+   {
+    "title": "What is your boss battle style?"
+   }
+  ]
+ },
+ {
+  "id": "love",
+  "slug": "relationship-quizzes",
+  "name": "Relationships",
+  "heading": "Relationship and friendship quizzes",
+  "line": "How you love, text and make up.",
+  "tone": "white",
+  "image": "/art/categories/love.svg",
+  "title": "Relationship Quizzes: Love, Friends & Texting",
+  "description": "Free relationship quizzes: love language test, attachment style quiz, friendship personality test, communication style test and texting style quiz.",
+  "text": [
+   "Relationship quizzes are a good excuse to talk. You learn how you stay in touch, how you show that you care, and why a certain friend always answers two days later.",
+   "Find your love language, your attachment style, what kind of friend you are and how you communicate, then the texting style quiz. Take them with a partner or friend and compare your results on your profile."
+  ],
+  "faq": [
+   {
+    "question": "What is my love language?",
+    "answer": "Take the love language test. It scores you on words, quality time, gifts, acts of service and physical touch."
+   },
+   {
+    "question": "What is my texting style?",
+    "answer": "Take the quiz to see if you are a Novelist, a Ghoster, a Meme Machine or an Instant Replier."
+   },
+   {
+    "question": "Can a quiz tell if we are a good match?",
+    "answer": "No. A quiz can start a conversation, but it can’t decide about a relationship."
+   },
+   {
+    "question": "Is this relationship advice?",
+    "answer": "No. The quizzes are for fun. If a relationship makes you feel unsafe or very unhappy, please talk to someone you trust or to a professional."
+   }
+  ],
+  "quizzes": [
+   {
+    "title": "Texting style quiz",
+    "quiz": "texting-style-quiz"
+   },
+   {
+    "title": "Love language test",
+    "quiz": "love-language-test"
+   },
+   {
+    "title": "Friendship personality test",
+    "quiz": "friendship-personality-test"
+   },
+   {
+    "title": "Communication style test",
+    "quiz": "communication-style-test"
+   },
+   {
+    "title": "Relationship personality quiz"
+   },
+   {
+    "title": "Attachment style quiz",
+    "quiz": "attachment-style-quiz"
+   },
+   {
+    "title": "What kind of friend are you?"
+   },
+   {
+    "title": "How do you show love?"
+   },
+   {
+    "title": "How do you handle arguments?"
+   },
+   {
+    "title": "What is your ideal date?"
+   },
+   {
+    "title": "How well do you two match?"
+   }
+  ]
+ }
+]

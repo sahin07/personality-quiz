@@ -1,0 +1,237 @@
+{
+  "slug": "emotional-intelligence-test",
+  "title": "Emotional intelligence test",
+  "intro": "Twenty-five quick statements about how you handle feelings, yours and other people’s. Get your EQ score, your strongest skill and your own manga character.",
+  "note": "Free, about four minutes, full result at the end. You can stop and continue later on the same device.",
+  "description": "Take the free emotional intelligence test. 25 statements measure your EQ in five skills: self-awareness, self-control, motivation, empathy and social skills.",
+  "scale": [
+    "Strongly disagree",
+    "Disagree",
+    "In between",
+    "Agree",
+    "Strongly agree"
+  ],
+  "chapter": 5,
+  "outcome": "strongest",
+  "scoreName": "EQ score",
+  "traits": [
+    {
+      "id": "awareness",
+      "name": "Self-awareness",
+      "low": "Still learning",
+      "high": "Knows own feelings",
+      "about": "Noticing and naming your feelings as they happen, and knowing what sets them off."
+    },
+    {
+      "id": "control",
+      "name": "Self-control",
+      "low": "Quick to react",
+      "high": "Calm under pressure",
+      "about": "Staying steady when you are angry, stressed or surprised, and thinking before you act."
+    },
+    {
+      "id": "drive",
+      "name": "Motivation",
+      "low": "Needs a push",
+      "high": "Self-driven",
+      "about": "Keeping going for your own reasons, and bouncing back after a setback."
+    },
+    {
+      "id": "empathy",
+      "name": "Empathy",
+      "low": "Misses signals",
+      "high": "Reads people well",
+      "about": "Understanding how other people feel, even when they don’t say it."
+    },
+    {
+      "id": "social",
+      "name": "Social skills",
+      "low": "Avoids friction",
+      "high": "Handles people well",
+      "about": "Talking through problems, calming arguments and working well in a group."
+    }
+  ],
+  "items": [
+    {
+      "text": "I can usually name the feeling I am having.",
+      "trait": "awareness",
+      "reverse": false
+    },
+    {
+      "text": "When I’m angry, I can wait before I react.",
+      "trait": "control",
+      "reverse": false
+    },
+    {
+      "text": "I keep going on a goal even when it gets boring.",
+      "trait": "drive",
+      "reverse": false
+    },
+    {
+      "text": "I can tell how a friend feels before they say it.",
+      "trait": "empathy",
+      "reverse": false
+    },
+    {
+      "text": "I can calm down an argument between friends.",
+      "trait": "social",
+      "reverse": false
+    },
+    {
+      "text": "I know which situations put me in a bad mood.",
+      "trait": "awareness",
+      "reverse": false
+    },
+    {
+      "text": "I say things in the heat of the moment that I regret later.",
+      "trait": "control",
+      "reverse": true
+    },
+    {
+      "text": "I give up quickly when something goes wrong.",
+      "trait": "drive",
+      "reverse": true
+    },
+    {
+      "text": "I find it hard to understand why people get upset.",
+      "trait": "empathy",
+      "reverse": true
+    },
+    {
+      "text": "I find it easy to start a conversation with someone new.",
+      "trait": "social",
+      "reverse": false
+    },
+    {
+      "text": "My own feelings often surprise me.",
+      "trait": "awareness",
+      "reverse": true
+    },
+    {
+      "text": "I can stay calm when plans suddenly change.",
+      "trait": "control",
+      "reverse": false
+    },
+    {
+      "text": "I set goals for myself without anyone asking.",
+      "trait": "drive",
+      "reverse": false
+    },
+    {
+      "text": "I can see a problem from the other person’s side.",
+      "trait": "empathy",
+      "reverse": false
+    },
+    {
+      "text": "I avoid hard conversations, even when they are needed.",
+      "trait": "social",
+      "reverse": true
+    },
+    {
+      "text": "I notice how my mood changes the way I act.",
+      "trait": "awareness",
+      "reverse": false
+    },
+    {
+      "text": "Stress makes me snap at people.",
+      "trait": "control",
+      "reverse": true
+    },
+    {
+      "text": "After a setback, I look for what I can learn.",
+      "trait": "drive",
+      "reverse": false
+    },
+    {
+      "text": "People come to me when they need someone to listen.",
+      "trait": "empathy",
+      "reverse": false
+    },
+    {
+      "text": "I can say no without hurting the other person.",
+      "trait": "social",
+      "reverse": false
+    },
+    {
+      "text": "Sometimes I’m upset and don’t know why.",
+      "trait": "awareness",
+      "reverse": true
+    },
+    {
+      "text": "I can cheer myself up after a bad day.",
+      "trait": "control",
+      "reverse": false
+    },
+    {
+      "text": "I need someone to push me to finish things.",
+      "trait": "drive",
+      "reverse": true
+    },
+    {
+      "text": "Other people’s feelings are not really my business.",
+      "trait": "empathy",
+      "reverse": true
+    },
+    {
+      "text": "Working in a group often ends in trouble for me.",
+      "trait": "social",
+      "reverse": true
+    }
+  ],
+  "types": [
+    {
+      "key": "awareness",
+      "name": "The Mirror",
+      "tagline": "You know your own heart",
+      "text": "Your strongest skill is self-awareness. You notice your feelings as they happen and you can usually name them. That makes you honest with yourself, and it is the base that every other emotional skill is built on.",
+      "daily": "You realise you’re grumpy because you skipped lunch, not because of your friend, and you eat a sandwich instead of starting an argument.",
+      "power": "Honesty with yourself and clear decisions.",
+      "watch": "Knowing a feeling is step one. Remember to act on what you learn."
+    },
+    {
+      "key": "control",
+      "name": "The Anchor",
+      "tagline": "Calm in the storm",
+      "text": "Your strongest skill is self-control. When things go wrong, you stay steady and think before you act. People feel safe around you, because your mood doesn’t swing with every surprise.",
+      "daily": "Someone pushes in front of you in the queue, and you count to three instead of starting a fight.",
+      "power": "Staying steady under pressure.",
+      "watch": "Calm is not the same as silent. Tell people when something really bothers you."
+    },
+    {
+      "key": "drive",
+      "name": "The Engine",
+      "tagline": "You keep going",
+      "text": "Your strongest skill is motivation. Your drive comes from inside: you set your own goals and you bounce back after a setback. Problems feel like puzzles to solve, not reasons to stop.",
+      "daily": "Your plan fails at 3 pm. By 4 pm you have a plan B, and you’re a little excited about it.",
+      "power": "Grit, hope and follow-through.",
+      "watch": "Rest is part of the plan too. You don’t have to earn a break."
+    },
+    {
+      "key": "empathy",
+      "name": "The Heart",
+      "tagline": "You feel what others feel",
+      "text": "Your strongest skill is empathy. You read faces, voices and silences, and you often know how someone feels before they say a word. Friends come to you because you really listen.",
+      "daily": "You spot the quiet friend at the edge of the party and go and sit with them.",
+      "power": "Understanding people deeply.",
+      "watch": "You don’t have to carry everyone’s feelings. Yours matter too."
+    },
+    {
+      "key": "social",
+      "name": "The Bridge",
+      "tagline": "You bring people together",
+      "text": "Your strongest skill is social skill. You can calm an argument, start a conversation with anyone and get a group working together. You turn feelings into good teamwork.",
+      "daily": "Two friends are arguing. Ten minutes later they’re laughing, and neither knows quite how you did it.",
+      "power": "Teamwork, persuasion and keeping the peace.",
+      "watch": "Don’t keep everyone happy at your own cost."
+    },
+    {
+      "key": "balanced",
+      "name": "The All-Rounder",
+      "tagline": "Every skill in balance",
+      "text": "Your five emotional skills are close together, so no single one stands out. You can switch between knowing yourself, staying calm, pushing on and helping others, whatever the moment needs.",
+      "daily": "In one day you comfort a friend, stay calm in a traffic jam and finish the task you promised yourself.",
+      "power": "Flexibility in any situation.",
+      "watch": "Pick one skill to grow on purpose. The others often follow."
+    }
+  ]
+}

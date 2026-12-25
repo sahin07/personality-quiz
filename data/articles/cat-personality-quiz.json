@@ -1,0 +1,162 @@
+{
+ "headline": "What cat breed am I? The six cat personalities, from chatty Siamese to bold Sphynx",
+ "keywords": [
+  "cat personality quiz",
+  "what cat breed am i",
+  "what cat are you",
+  "cat breed personality quiz",
+  "cat person or dog person",
+  "siamese cat personality",
+  "maine coon personality",
+  "ragdoll cat personality"
+ ],
+ "published": "2026-12-23",
+ "updated": "2026-12-23",
+ "sections": [
+  {
+   "id": "cat-energy",
+   "heading": "What it means to have “cat energy”",
+   "blocks": [
+    "People with cat energy are easy to spot. They choose their friends carefully, love their own space, show affection on their own terms and can go from fierce to cuddly in a second. They are not cold; they just do not hand out their trust to everyone.",
+    "But not all cats are the same. A chatty Siamese, a regal Persian and a cuddly Ragdoll are very different company. Our [cat personality quiz](/cat-personality-quiz/) asks about parties, bedrooms, holidays and friendships, then matches you with one of six breeds."
+   ]
+  },
+  {
+   "id": "six-breeds",
+   "heading": "The six cat personalities",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Breed",
+       "In one line",
+       "Human version",
+       "Small challenge"
+      ],
+      "rows": [
+       [
+        "Siamese",
+        "The chatterbox",
+        "Talkative, social, loves attention",
+        "Letting others talk"
+       ],
+       [
+        "Persian",
+        "Royal and relaxed",
+        "Calm, elegant, loves comfort",
+        "Rushing for anyone"
+       ],
+       [
+        "Maine Coon",
+        "The gentle giant",
+        "Big-hearted, friendly, easygoing",
+        "Being taken for granted"
+       ],
+       [
+        "Bengal",
+        "Wild energy",
+        "Adventurous, playful, curious",
+        "Sitting still"
+       ],
+       [
+        "Ragdoll",
+        "The sweet cuddler",
+        "Affectionate, gentle, trusting",
+        "Standing their ground"
+       ],
+       [
+        "Sphynx",
+        "Bold and different",
+        "Unique, confident, warm",
+        "Fitting in, and caring about it"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "breed-stories",
+   "heading": "The real stories behind each breed",
+   "blocks": [
+    {
+     "h3": "Siamese"
+    },
+    "Siamese cats come from Thailand, which was once called Siam, where pointed cats with pale bodies and dark ears, faces and tails appear in old manuscripts of cat poems. They arrived in Europe in the late nineteenth century. Siamese cats are famous for their loud, constant “conversations”. Human Siamese love to talk, share news and be part of everything.",
+    {
+     "h3": "Persian"
+    },
+    "Long-haired cats from Persia, now Iran, were brought to Europe in the seventeenth century and became a symbol of luxury. Modern Persians are known for their calm, gentle nature and their love of a comfortable cushion. Human Persians are elegant, relaxed and refuse to be hurried.",
+    {
+     "h3": "Maine Coon"
+    },
+    "Maine Coons are one of the oldest natural breeds in North America and the official state cat of Maine. Their large size, thick coats and tufted ears helped them survive cold winters. Despite their size, they are known for being friendly and gentle. Human Maine Coons are big-hearted and get along with almost everyone.",
+    {
+     "h3": "Bengal"
+    },
+    "Bengals are a modern breed, developed in the United States in the 1970s and 1980s by crossing domestic cats with the wild Asian leopard cat. They have spotted, glittery coats and a lot of energy. Human Bengals are adventurous, playful and always looking for something new to explore.",
+    {
+     "h3": "Ragdoll"
+    },
+    "Ragdolls were developed in California in the 1960s. Their name comes from their habit of going limp and relaxed when picked up. They are known for being calm, affectionate and people-focused. Human Ragdolls are warm, trusting and give the best hugs.",
+    {
+     "h3": "Sphynx"
+    },
+    "The Sphynx breed began with a hairless kitten born in Toronto, Canada, in 1966, the result of a natural genetic change. Without fur, Sphynx cats look striking, and they are known for being bold, curious and surprisingly cuddly, partly to keep warm. Human Sphynx cats are happy to stand out and are much softer than they look."
+   ]
+  },
+  {
+   "id": "science",
+   "heading": "Do cat breeds really have different personalities?",
+   "blocks": [
+    "Researchers say there is something to it, but with lots of variation. In a 2019 study published in Scientific Reports, Milla Salonen, Hannes Lohi and colleagues analysed survey data on thousands of cats and found that breeds differed on behaviours such as activity, shyness and aggression, and that some of these traits were partly heritable. At the same time, individual cats within a breed varied a lot.",
+    "So breed gives a rough idea, but each cat, like each person, is an individual. Your result describes a tendency, not a fixed rule."
+   ]
+  },
+  {
+   "id": "cat-or-dog-person",
+   "heading": "Are you a cat person or a dog person?",
+   "blocks": [
+    "It is one of the oldest friendly arguments around, and psychologists have actually studied it. In a 2010 study, Samuel Gosling and colleagues asked more than 4,500 people whether they saw themselves as dog people, cat people, both or neither, and gave them a Big Five personality test.",
+    "Self-described dog people scored higher on average on extraversion, agreeableness and conscientiousness. Self-described cat people scored higher on openness and on neuroticism, the tendency to feel emotions and stress strongly. The differences were small, so plenty of outgoing cat people and introverted dog people exist. If you want to compare, take the [dog personality quiz](/dog-personality-quiz/) too and see which result fits better."
+   ]
+  },
+  {
+   "id": "everyday",
+   "heading": "Your cat personality on a normal day",
+   "blocks": [
+    "Siamese start chatting the moment they wake up and keep the group chat busy all day. Persians take a slow morning, enjoy the finer things and politely decline anything rushed. Maine Coons help a friend move house, then help another friend with homework, without being asked. Bengals have three new hobbies this month and a plan to try a fourth. Ragdolls are the friend you call for a hug and a film. Sphynx cats wear the outfit nobody else would dare to, and somehow it works.",
+    "Like real cats, human cats show love in their own way. A Persian might not text often but will always show up for the big moments. A Bengal might not sit still for long talks but will drag you on an adventure that you remember for years. Knowing your friends’ cat personalities can help you notice the ways they care.",
+    "If your result surprises you, look at your mix. Many people are a blend, like a Ragdoll with Siamese scores, who is both cuddly and very chatty."
+   ]
+  },
+  {
+   "id": "how-it-works",
+   "heading": "How the quiz picks your breed",
+   "blocks": [
+    "The quiz asks ten questions: how you walk into a party, what your bedroom looks like, how you comfort a sad friend, your role in the group chat, your ideal holiday and what matters most to you. Each answer points to one breed. The breed you match most often is your result, and ties go to your most recent choice.",
+    "Look at your mix as well. A Siamese with Bengal scores is chatty and full of energy; a Persian with Ragdoll scores is calm, gentle and very cosy. Every result can be drawn as a girl, boy, woman or man, and comes with a share card.",
+    "Want to be sure? The Full test has 36 questions instead of ten, and every breed gets exactly the same number of chances. It is the best way to tell a Ragdoll from a Maine Coon if you are somewhere between the two."
+   ]
+  },
+  {
+   "id": "next",
+   "heading": "Where to go next",
+   "blocks": [
+    "Enjoyed this? Try the [bird personality quiz](/bird-personality-quiz/) or the [what animal am I quiz](/what-animal-am-i/), where the cat appears as one of eight wild personalities. For the research-based traits mentioned above, the [Big Five personality test](/big-five-personality-test/) gives you all five scores.",
+    "This quiz is just for fun. Every cat result is purr-fectly good.",
+    "Want another one? The [aesthetic quiz](/what-is-my-aesthetic/), the [moral alignment test](/moral-alignment-test/) and the [personality archetype test](/personality-archetype-test/) are good next steps.",
+    "Are cat people really different from dog people? Our guide [Animal personalities explained](/guides/animal-personalities/) looks at the research.",
+    "Find more like this in our [animal personality quizzes](/animal-quizzes/)."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "text": "Salonen, M., Vapalahti, K., Tiira, K., Mäki-Tanila, A., & Lohi, H. (2019). Breed differences of heritable behaviour traits in cats. Scientific Reports, 9, 7949."
+  },
+  {
+   "text": "Gosling, S. D., Sandy, C. J., & Potter, J. (2010). Personalities of self-identified “dog people” and “cat people”. Anthrozoös, 23(3), 213–222."
+  }
+ ]
+}

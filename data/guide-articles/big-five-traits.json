@@ -1,0 +1,159 @@
+{
+ "headline": "The Big Five personality traits: what OCEAN means, with examples",
+ "keywords": [
+  "big five personality traits",
+  "big five traits",
+  "ocean personality",
+  "five factor model",
+  "openness",
+  "conscientiousness",
+  "extraversion",
+  "agreeableness",
+  "neuroticism",
+  "big five explained"
+ ],
+ "published": "2026-12-24",
+ "updated": "2026-12-24",
+ "lead": "The Big Five are five broad traits that psychologists use to describe personality: openness, conscientiousness, extraversion, agreeableness and neuroticism. Together they are often called OCEAN. Unlike type systems, the Big Five gives everyone a score on each trait, which is why it is the model most researchers use. This guide explains each trait with everyday examples, where the model came from and what your scores can tell you. To see your own scores, take our free [Big Five personality test](/big-five-personality-test/).",
+ "sections": [
+  {
+   "id": "ocean",
+   "heading": "The five traits at a glance",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Trait",
+       "High scorers tend to be",
+       "Low scorers tend to be"
+      ],
+      "rows": [
+       [
+        "Openness",
+        "Curious, imaginative, keen on new ideas",
+        "Practical, down to earth, happy with the familiar"
+       ],
+       [
+        "Conscientiousness",
+        "Organised, reliable, goal-focused",
+        "Flexible, spontaneous, relaxed about plans"
+       ],
+       [
+        "Extraversion",
+        "Outgoing, energetic, talkative",
+        "Quiet, reserved, happy alone"
+       ],
+       [
+        "Agreeableness",
+        "Kind, trusting, cooperative",
+        "Direct, sceptical, competitive"
+       ],
+       [
+        "Neuroticism",
+        "Sensitive to stress, easily worried",
+        "Calm, steady, hard to upset"
+       ]
+      ]
+     }
+    },
+    "Our test shows the last trait from the other side, as calm under stress, because it is easier to read. A high calm score is the same as low neuroticism."
+   ]
+  },
+  {
+   "id": "where-from",
+   "heading": "Where the Big Five came from",
+   "blocks": [
+    "The Big Five was not invented by one person. It grew out of a simple idea called the lexical hypothesis: if a personality difference matters, people will have a word for it. In 1936, the psychologists Gordon Allport and Henry Odbert went through an English dictionary and found around 18,000 words that describe people.",
+    "Over the next decades, researchers asked people to rate themselves and others on such words, then used statistics to see which words go together. Someone called tidy is often also called reliable; someone called talkative is often also called sociable. Again and again, the words fell into about five groups. Lewis Goldberg named them the Big Five, and Paul Costa and Robert McCrae built a well-known questionnaire around the same model."
+   ]
+  },
+  {
+   "id": "each-trait",
+   "heading": "Each trait, with everyday examples",
+   "blocks": [
+    {
+     "h3": "Openness"
+    },
+    "Open people love new ideas, art, travel and unusual questions. They are the friend who wants to try the strange new restaurant. People lower in openness prefer the tried and tested, and are often very practical.",
+    {
+     "h3": "Conscientiousness"
+    },
+    "Conscientious people plan ahead, keep promises and finish what they start. They are the friend with the shared calendar. Lower scorers are more spontaneous and flexible, and often better at going with the flow.",
+    {
+     "h3": "Extraversion"
+    },
+    "Extraverts get energy from people and activity. Introverts recharge with quiet time. Neither is better, and many people are somewhere in between. Our [introvert or extrovert test](/introvert-or-extrovert-test/) looks at this one trait in more detail.",
+    {
+     "h3": "Agreeableness"
+    },
+    "Agreeable people are warm, helpful and trusting. They keep the peace. Lower scorers are more direct and competitive, which can be a strength when someone needs to say a hard truth or negotiate.",
+    {
+     "h3": "Neuroticism (calm under stress)"
+    },
+    "People high in neuroticism feel worry, sadness and stress more strongly. People low in it stay calm when things go wrong. A high score is not an illness, and sensitive people often notice problems early."
+   ]
+  },
+  {
+   "id": "facets",
+   "heading": "Traits have smaller parts, called facets",
+   "blocks": [
+    "Each Big Five trait is broad, and researchers often split it into smaller facets. Extraversion, for example, includes warmth, sociability, assertiveness, activity and cheerfulness. Two people with the same extraversion score can differ: one may be bold and assertive, the other friendly and cheerful.",
+    "That is why your exact scores, and how they combine, matter more than any one number. Someone high in openness and conscientiousness might be an organised creative; someone high in openness but low in conscientiousness might be a brilliant but chaotic ideas person."
+   ]
+  },
+  {
+   "id": "reading-scores",
+   "heading": "How to read your scores",
+   "blocks": [
+    "On our test, each trait gets a score from 0 to 100. Around 50 means you are in the middle, which is where most people land on most traits. Scores below 40 or above 60 show a clearer lean. There is no good or bad score: each end of every trait has its own strengths.",
+    "Look at your highest and lowest scores first, because they usually describe you best. Then look at combinations: a calm, agreeable extravert and an anxious, competitive extravert are both outgoing, but they feel very different to be around."
+   ]
+  },
+  {
+   "id": "big-five-vs-types",
+   "heading": "The Big Five and the 16 personality types",
+   "blocks": [
+    "The four letters of the 16 personality types match parts of the Big Five quite closely. Introversion and extraversion appear in both. Intuition lines up with openness, feeling with agreeableness and judging with conscientiousness. The 16 types have no letter for neuroticism, which is one reason some online tests add a fifth letter, -A or -T.",
+    "The main difference is that the Big Five keeps the scores, while type systems turn each score into one of two letters. If you like labels, use both: the type for a quick summary and the Big Five for the detail."
+   ]
+  },
+  {
+   "id": "change",
+   "heading": "Do your Big Five traits change?",
+   "blocks": [
+    "Yes, slowly. A large 2006 review of long-term studies by Brent Roberts and colleagues found that, on average, people become more conscientious, more agreeable and calmer as they grow older. Psychologists call this the maturity principle.",
+    "Twin studies suggest that roughly half of the differences between people in these traits are linked to genes, and the rest to life experience. So your traits are part of who you are, but they are not fixed forever."
+   ]
+  },
+  {
+   "id": "why-it-matters",
+   "heading": "What the Big Five can predict",
+   "blocks": [
+    "Big Five scores are linked, on average, to many parts of life. Conscientiousness is one of the most consistent predictors of job and school performance; a well-known 1991 review by Murray Barrick and Michael Mount found it predicted performance across many kinds of work. Extraversion is linked to enjoying social roles, and agreeableness to teamwork.",
+    "These are averages across thousands of people, not destinies. Plenty of disorganised people do brilliant work, and plenty of introverts lead teams well. Your scores describe tendencies, and you decide what to do with them."
+   ]
+  },
+  {
+   "id": "next",
+   "heading": "See your own scores",
+   "blocks": [
+    "Take the free [Big Five personality test](/big-five-personality-test/): the quick test has 20 statements and the full test has 50. For a shorter, playful version, try the [free personality test](/personality-test/), which uses the same five traits.",
+    "Curious how traits compare with types? Read [Personality types explained](/guides/personality-types/) or take the [16 personality types test](/16-personality-types-test/)."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "text": "Allport, G. W., & Odbert, H. S. (1936). Trait-names: A psycho-lexical study. Psychological Monographs, 47(1)."
+  },
+  {
+   "text": "Goldberg, L. R. (1990). An alternative “description of personality”: The Big-Five factor structure. Journal of Personality and Social Psychology, 59(6), 1216–1229."
+  },
+  {
+   "text": "Roberts, B. W., Walton, K. E., & Viechtbauer, W. (2006). Patterns of mean-level change in personality traits across the life course: A meta-analysis of longitudinal studies. Psychological Bulletin, 132(1), 1–25."
+  },
+  {
+   "text": "Barrick, M. R., & Mount, M. K. (1991). The Big Five personality dimensions and job performance: A meta-analysis. Personnel Psychology, 44(1), 1–26."
+  }
+ ]
+}

@@ -1,0 +1,219 @@
+[
+  {
+    "text": "Window seat or aisle seat?",
+    "options": [
+      "Window",
+      "Aisle"
+    ]
+  },
+  {
+    "text": "Read the last page first?",
+    "options": [
+      "Never",
+      "Sometimes"
+    ]
+  },
+  {
+    "text": "Morning person or night person?",
+    "options": [
+      "Morning",
+      "Night"
+    ]
+  },
+  {
+    "text": "Text or call?",
+    "options": [
+      "Text",
+      "Call"
+    ]
+  },
+  {
+    "text": "Plan the trip or just go?",
+    "options": [
+      "Plan it",
+      "Just go"
+    ]
+  },
+  {
+    "text": "Sweet or salty?",
+    "options": [
+      "Sweet",
+      "Salty"
+    ]
+  },
+  {
+    "text": "Know the future or change the past?",
+    "options": [
+      "Know the future",
+      "Change the past"
+    ]
+  },
+  {
+    "text": "Be very early or a little late?",
+    "options": [
+      "Very early",
+      "A little late"
+    ]
+  },
+  {
+    "text": "One best friend or a big group?",
+    "options": [
+      "One best friend",
+      "A big group"
+    ]
+  },
+  {
+    "text": "Mountains or sea?",
+    "options": [
+      "Mountains",
+      "Sea"
+    ]
+  },
+  {
+    "text": "Follow the recipe?",
+    "options": [
+      "Exactly",
+      "Roughly"
+    ]
+  },
+  {
+    "text": "Win alone or lose together?",
+    "options": [
+      "Win alone",
+      "Lose together"
+    ]
+  },
+  {
+    "text": "Sing in public or dance in public?",
+    "options": [
+      "Sing",
+      "Dance"
+    ]
+  },
+  {
+    "text": "Save the best bite for last?",
+    "options": [
+      "Yes",
+      "No, eat it first"
+    ]
+  },
+  {
+    "text": "Be invisible or fly?",
+    "options": [
+      "Invisible",
+      "Fly"
+    ]
+  },
+  {
+    "text": "Say sorry first?",
+    "options": [
+      "Usually",
+      "Not usually"
+    ]
+  },
+  {
+    "text": "Same seat every time?",
+    "options": [
+      "Same seat",
+      "Any seat"
+    ]
+  },
+  {
+    "text": "Book or film?",
+    "options": [
+      "Book",
+      "Film"
+    ]
+  },
+  {
+    "text": "Talk to your neighbour on a train?",
+    "options": [
+      "Yes",
+      "Headphones on"
+    ]
+  },
+  {
+    "text": "Check the weather before going out?",
+    "options": [
+      "Always",
+      "I look out of the window"
+    ]
+  },
+  {
+    "text": "Surprise party for you?",
+    "options": [
+      "Yes please",
+      "Please don’t"
+    ]
+  },
+  {
+    "text": "Finish a book you don’t like?",
+    "options": [
+      "Finish it",
+      "Stop reading"
+    ]
+  },
+  {
+    "text": "Rain on the roof or sun on your face?",
+    "options": [
+      "Rain",
+      "Sun"
+    ]
+  },
+  {
+    "text": "Make a list or keep it in your head?",
+    "options": [
+      "List",
+      "In my head"
+    ]
+  },
+  {
+    "text": "First to speak or last to speak?",
+    "options": [
+      "First",
+      "Last"
+    ]
+  },
+  {
+    "text": "Old photos or new places?",
+    "options": [
+      "Old photos",
+      "New places"
+    ]
+  },
+  {
+    "text": "Share your dessert?",
+    "options": [
+      "Of course",
+      "Order your own"
+    ]
+  },
+  {
+    "text": "Follow the map or follow your nose?",
+    "options": [
+      "Map",
+      "Nose"
+    ]
+  },
+  {
+    "text": "Fix it or buy a new one?",
+    "options": [
+      "Fix it",
+      "Buy new"
+    ]
+  },
+  {
+    "text": "Quiet night in or big night out?",
+    "options": [
+      "Quiet night in",
+      "Big night out"
+    ]
+  },
+  {
+    "text": "Hard truth or kind lie?",
+    "options": [
+      "Hard truth",
+      "Kind lie"
+    ]
+  }
+]

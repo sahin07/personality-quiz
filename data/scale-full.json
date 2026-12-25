@@ -1,0 +1,1532 @@
+{
+ "personality-test": [
+  {
+   "text": "I like trying food I have never eaten before.",
+   "trait": "openness",
+   "reverse": false
+  },
+  {
+   "text": "I finish my work before I relax.",
+   "trait": "conscientiousness",
+   "reverse": false
+  },
+  {
+   "text": "I enjoy being the centre of attention.",
+   "trait": "extraversion",
+   "reverse": false
+  },
+  {
+   "text": "I find it easy to forgive people.",
+   "trait": "agreeableness",
+   "reverse": false
+  },
+  {
+   "text": "I recover quickly when things go wrong.",
+   "trait": "calm",
+   "reverse": false
+  },
+  {
+   "text": "I stick to what I know works.",
+   "trait": "openness",
+   "reverse": true
+  },
+  {
+   "text": "I forget appointments more often than I’d like.",
+   "trait": "conscientiousness",
+   "reverse": true
+  },
+  {
+   "text": "I keep my thoughts to myself in a group.",
+   "trait": "extraversion",
+   "reverse": true
+  },
+  {
+   "text": "I often think people are trying to take advantage of me.",
+   "trait": "agreeableness",
+   "reverse": true
+  },
+  {
+   "text": "Small problems can keep me awake at night.",
+   "trait": "calm",
+   "reverse": true
+  },
+  {
+   "text": "I often wonder how things could be done differently.",
+   "trait": "openness",
+   "reverse": false
+  },
+  {
+   "text": "I pay attention to details.",
+   "trait": "conscientiousness",
+   "reverse": false
+  },
+  {
+   "text": "I make friends quickly.",
+   "trait": "extraversion",
+   "reverse": false
+  },
+  {
+   "text": "I care about how others are feeling.",
+   "trait": "agreeableness",
+   "reverse": false
+  },
+  {
+   "text": "I rarely feel nervous before big events.",
+   "trait": "calm",
+   "reverse": false
+  },
+  {
+   "text": "Museums and galleries bore me.",
+   "trait": "openness",
+   "reverse": true
+  },
+  {
+   "text": "I rarely make a plan for my day.",
+   "trait": "conscientiousness",
+   "reverse": true
+  },
+  {
+   "text": "Busy social weekends wear me out.",
+   "trait": "extraversion",
+   "reverse": true
+  },
+  {
+   "text": "I enjoy a good argument, even with friends.",
+   "trait": "agreeableness",
+   "reverse": true
+  },
+  {
+   "text": "I get stressed easily.",
+   "trait": "calm",
+   "reverse": true
+  }
+ ],
+ "introvert-or-extrovert-test": [
+  {
+   "text": "Seeing friends is how I relax after a long day.",
+   "trait": "social",
+   "reverse": false
+  },
+  {
+   "text": "I work out what I think by saying it out loud.",
+   "trait": "talk",
+   "reverse": false
+  },
+  {
+   "text": "Festivals and concerts are my kind of place.",
+   "trait": "buzz",
+   "reverse": false
+  },
+  {
+   "text": "I need a quiet evening after a busy day with people.",
+   "trait": "social",
+   "reverse": true
+  },
+  {
+   "text": "I like to think carefully before I speak.",
+   "trait": "talk",
+   "reverse": true
+  },
+  {
+   "text": "I like quiet cafés more than busy bars.",
+   "trait": "buzz",
+   "reverse": true
+  },
+  {
+   "text": "I would rather go out than stay in on a Friday.",
+   "trait": "social",
+   "reverse": false
+  },
+  {
+   "text": "I enjoy chatting with people I’ve just met.",
+   "trait": "talk",
+   "reverse": false
+  },
+  {
+   "text": "I get excited by new places full of people.",
+   "trait": "buzz",
+   "reverse": false
+  },
+  {
+   "text": "Too many plans in one week drain me.",
+   "trait": "social",
+   "reverse": true
+  },
+  {
+   "text": "I find small talk tiring.",
+   "trait": "talk",
+   "reverse": true
+  },
+  {
+   "text": "Crowds make me want to leave.",
+   "trait": "buzz",
+   "reverse": true
+  },
+  {
+   "text": "I feel lonely quickly when I’m by myself.",
+   "trait": "social",
+   "reverse": false
+  },
+  {
+   "text": "I often fill silences in a conversation.",
+   "trait": "talk",
+   "reverse": false
+  },
+  {
+   "text": "I enjoy a packed, lively party.",
+   "trait": "buzz",
+   "reverse": false
+  },
+  {
+   "text": "My favourite days are calm days at home.",
+   "trait": "social",
+   "reverse": true
+  },
+  {
+   "text": "I would rather send a message than make a phone call.",
+   "trait": "talk",
+   "reverse": true
+  },
+  {
+   "text": "I prefer calm holidays to busy city trips.",
+   "trait": "buzz",
+   "reverse": true
+  },
+  {
+   "text": "Being around people gives me energy.",
+   "trait": "social",
+   "reverse": false
+  },
+  {
+   "text": "I like to share my ideas in meetings or class.",
+   "trait": "talk",
+   "reverse": false
+  },
+  {
+   "text": "Noise and action keep me awake and happy.",
+   "trait": "buzz",
+   "reverse": false
+  }
+ ],
+ "emotional-intelligence-test": [
+  {
+   "text": "I can tell when I’m starting to get stressed.",
+   "trait": "awareness",
+   "reverse": false
+  },
+  {
+   "text": "I can stop myself from saying something I would regret.",
+   "trait": "control",
+   "reverse": false
+  },
+  {
+   "text": "I finish what I start, even without a reward.",
+   "trait": "drive",
+   "reverse": false
+  },
+  {
+   "text": "I notice when someone is quieter than usual.",
+   "trait": "empathy",
+   "reverse": false
+  },
+  {
+   "text": "I can give feedback in a kind way.",
+   "trait": "social",
+   "reverse": false
+  },
+  {
+   "text": "I often don’t notice I’m in a bad mood until someone tells me.",
+   "trait": "awareness",
+   "reverse": true
+  },
+  {
+   "text": "Little things can make me lose my temper.",
+   "trait": "control",
+   "reverse": true
+  },
+  {
+   "text": "When I fail, I feel like giving up for good.",
+   "trait": "drive",
+   "reverse": true
+  },
+  {
+   "text": "I sometimes miss that a friend is upset.",
+   "trait": "empathy",
+   "reverse": true
+  },
+  {
+   "text": "I find it hard to make people work together.",
+   "trait": "social",
+   "reverse": true
+  },
+  {
+   "text": "I know what my strengths and weaknesses are.",
+   "trait": "awareness",
+   "reverse": false
+  },
+  {
+   "text": "I can put my feelings aside to focus on a task.",
+   "trait": "control",
+   "reverse": false
+  },
+  {
+   "text": "I stay hopeful when things are hard.",
+   "trait": "drive",
+   "reverse": false
+  },
+  {
+   "text": "I try to understand people before I judge them.",
+   "trait": "empathy",
+   "reverse": false
+  },
+  {
+   "text": "People find it easy to talk to me.",
+   "trait": "social",
+   "reverse": false
+  }
+ ],
+ "thinking-style-test": [
+  {
+   "text": "I compare the pros and cons before a big choice.",
+   "trait": "logic",
+   "reverse": false
+  },
+  {
+   "text": "I like to finish one task before starting the next.",
+   "trait": "order",
+   "reverse": false
+  },
+  {
+   "text": "I often see links between things that others miss.",
+   "trait": "ideas",
+   "reverse": false
+  },
+  {
+   "text": "I learn best in a group.",
+   "trait": "people",
+   "reverse": false
+  },
+  {
+   "text": "I trust my gut more than any facts.",
+   "trait": "logic",
+   "reverse": true
+  },
+  {
+   "text": "My notes are usually all over the place.",
+   "trait": "order",
+   "reverse": true
+  },
+  {
+   "text": "I prefer clear instructions to open questions.",
+   "trait": "ideas",
+   "reverse": true
+  },
+  {
+   "text": "I prefer to study alone, in silence.",
+   "trait": "people",
+   "reverse": true
+  },
+  {
+   "text": "I like to understand how things work inside.",
+   "trait": "logic",
+   "reverse": false
+  },
+  {
+   "text": "I keep a calendar or to-do list.",
+   "trait": "order",
+   "reverse": false
+  },
+  {
+   "text": "I enjoy art, music or writing projects.",
+   "trait": "ideas",
+   "reverse": false
+  },
+  {
+   "text": "I like to hear other people’s opinions before I decide.",
+   "trait": "people",
+   "reverse": false
+  },
+  {
+   "text": "Long explanations make me lose interest.",
+   "trait": "logic",
+   "reverse": true
+  },
+  {
+   "text": "Rules and routines feel boring to me.",
+   "trait": "order",
+   "reverse": true
+  },
+  {
+   "text": "New ideas make me a bit uneasy.",
+   "trait": "ideas",
+   "reverse": true
+  },
+  {
+   "text": "I don’t think much about how my choices affect others.",
+   "trait": "people",
+   "reverse": true
+  },
+  {
+   "text": "I spot mistakes in arguments quickly.",
+   "trait": "logic",
+   "reverse": false
+  },
+  {
+   "text": "I break big tasks into smaller steps.",
+   "trait": "order",
+   "reverse": false
+  },
+  {
+   "text": "I like to ask “what if?”",
+   "trait": "ideas",
+   "reverse": false
+  },
+  {
+   "text": "I explain ideas with stories about real people.",
+   "trait": "people",
+   "reverse": false
+  }
+ ],
+ "social-personality-test": [
+  {
+   "text": "I feel at home in a crowded room.",
+   "trait": "energy",
+   "reverse": false
+  },
+  {
+   "text": "I like to organise group trips and events.",
+   "trait": "lead",
+   "reverse": false
+  },
+  {
+   "text": "I make sure new people feel welcome.",
+   "trait": "care",
+   "reverse": false
+  },
+  {
+   "text": "I like to plan surprises for friends.",
+   "trait": "fun",
+   "reverse": false
+  },
+  {
+   "text": "I leave parties early.",
+   "trait": "energy",
+   "reverse": true
+  },
+  {
+   "text": "I wait for someone else to take charge.",
+   "trait": "lead",
+   "reverse": true
+  },
+  {
+   "text": "I don’t always notice when someone is sad.",
+   "trait": "care",
+   "reverse": true
+  },
+  {
+   "text": "I don’t really enjoy party games.",
+   "trait": "fun",
+   "reverse": true
+  },
+  {
+   "text": "I like meeting friends of friends.",
+   "trait": "energy",
+   "reverse": false
+  },
+  {
+   "text": "I’m comfortable making decisions for a group.",
+   "trait": "lead",
+   "reverse": false
+  },
+  {
+   "text": "Friends come to me with their problems.",
+   "trait": "care",
+   "reverse": false
+  },
+  {
+   "text": "I can make people laugh even on bad days.",
+   "trait": "fun",
+   "reverse": false
+  },
+  {
+   "text": "I find big group chats overwhelming.",
+   "trait": "energy",
+   "reverse": true
+  },
+  {
+   "text": "I get nervous when everyone looks to me.",
+   "trait": "lead",
+   "reverse": true
+  },
+  {
+   "text": "I find it hard to comfort people.",
+   "trait": "care",
+   "reverse": true
+  },
+  {
+   "text": "I’d rather talk about serious things than joke.",
+   "trait": "fun",
+   "reverse": true
+  },
+  {
+   "text": "I get restless if I don’t see people for a few days.",
+   "trait": "energy",
+   "reverse": false
+  },
+  {
+   "text": "I can get a group moving when it’s stuck.",
+   "trait": "lead",
+   "reverse": false
+  },
+  {
+   "text": "I look out for the quiet person in a group.",
+   "trait": "care",
+   "reverse": false
+  },
+  {
+   "text": "I’m always up for something spontaneous.",
+   "trait": "fun",
+   "reverse": false
+  }
+ ],
+ "love-language-test": [
+  {
+   "text": "I remember kind words people said to me years ago.",
+   "trait": "words",
+   "reverse": false
+  },
+  {
+   "text": "I feel close to people when we do things together.",
+   "trait": "time",
+   "reverse": false
+  },
+  {
+   "text": "I notice when someone remembers what I like.",
+   "trait": "gifts",
+   "reverse": false
+  },
+  {
+   "text": "I feel loved when someone makes me a cup of tea without asking.",
+   "trait": "service",
+   "reverse": false
+  },
+  {
+   "text": "A high five or a pat on the back lifts my mood.",
+   "trait": "touch",
+   "reverse": false
+  },
+  {
+   "text": "I don’t need people to say how they feel about me.",
+   "trait": "words",
+   "reverse": true
+  },
+  {
+   "text": "Spending a whole day with someone sounds tiring to me.",
+   "trait": "time",
+   "reverse": true
+  },
+  {
+   "text": "I forget who gave me which present.",
+   "trait": "gifts",
+   "reverse": true
+  },
+  {
+   "text": "I don’t really notice when people do jobs for me.",
+   "trait": "service",
+   "reverse": true
+  },
+  {
+   "text": "I like to keep some personal space, even with people I love.",
+   "trait": "touch",
+   "reverse": true
+  },
+  {
+   "text": "A thank-you note means more to me than a gift.",
+   "trait": "words",
+   "reverse": false
+  },
+  {
+   "text": "Cancelled plans hurt me more than most things.",
+   "trait": "time",
+   "reverse": false
+  },
+  {
+   "text": "A souvenir from someone’s trip makes me smile.",
+   "trait": "gifts",
+   "reverse": false
+  },
+  {
+   "text": "Help with a boring task feels like a gift.",
+   "trait": "service",
+   "reverse": false
+  },
+  {
+   "text": "Holding hands makes me feel safe.",
+   "trait": "touch",
+   "reverse": false
+  },
+  {
+   "text": "I rarely think about compliments after I get them.",
+   "trait": "words",
+   "reverse": true
+  },
+  {
+   "text": "I’m happy to see loved ones only now and then.",
+   "trait": "time",
+   "reverse": true
+  },
+  {
+   "text": "I’d rather people didn’t buy me things.",
+   "trait": "gifts",
+   "reverse": true
+  },
+  {
+   "text": "I prefer to do everything myself.",
+   "trait": "service",
+   "reverse": true
+  },
+  {
+   "text": "Physical affection makes me a bit uncomfortable.",
+   "trait": "touch",
+   "reverse": true
+  }
+ ],
+ "friendship-personality-test": [
+  {
+   "text": "I would drop my plans if a friend needed me.",
+   "trait": "loyal",
+   "reverse": false
+  },
+  {
+   "text": "I bring the energy when my friends hang out.",
+   "trait": "fun",
+   "reverse": false
+  },
+  {
+   "text": "I check in on friends after a hard day.",
+   "trait": "support",
+   "reverse": false
+  },
+  {
+   "text": "I suggest new places to go with my friends.",
+   "trait": "adventure",
+   "reverse": false
+  },
+  {
+   "text": "I tell friends when I think they’re making a mistake.",
+   "trait": "honest",
+   "reverse": false
+  },
+  {
+   "text": "I don’t mind if old friendships fade away.",
+   "trait": "loyal",
+   "reverse": true
+  },
+  {
+   "text": "I’m not usually the funny one in a group.",
+   "trait": "fun",
+   "reverse": true
+  },
+  {
+   "text": "I’m not sure how to comfort people.",
+   "trait": "support",
+   "reverse": true
+  },
+  {
+   "text": "I prefer plans I already know I’ll enjoy.",
+   "trait": "adventure",
+   "reverse": true
+  },
+  {
+   "text": "I avoid saying anything that might upset a friend.",
+   "trait": "honest",
+   "reverse": true
+  },
+  {
+   "text": "I still talk to friends from years ago.",
+   "trait": "loyal",
+   "reverse": false
+  },
+  {
+   "text": "I love organising games and parties.",
+   "trait": "fun",
+   "reverse": false
+  },
+  {
+   "text": "I let friends talk without interrupting.",
+   "trait": "support",
+   "reverse": false
+  },
+  {
+   "text": "I say yes to last-minute invitations.",
+   "trait": "adventure",
+   "reverse": false
+  },
+  {
+   "text": "My friends know I’ll always give my real opinion.",
+   "trait": "honest",
+   "reverse": false
+  },
+  {
+   "text": "I sometimes forget to keep in touch.",
+   "trait": "loyal",
+   "reverse": true
+  },
+  {
+   "text": "I find big, loud nights out tiring.",
+   "trait": "fun",
+   "reverse": true
+  },
+  {
+   "text": "I change the subject when friends get emotional.",
+   "trait": "support",
+   "reverse": true
+  },
+  {
+   "text": "Trying new things with friends makes me nervous.",
+   "trait": "adventure",
+   "reverse": true
+  },
+  {
+   "text": "I tell small white lies to keep things friendly.",
+   "trait": "honest",
+   "reverse": true
+  }
+ ],
+ "communication-style-test": [
+  {
+   "text": "I tell people exactly what I need.",
+   "trait": "direct",
+   "reverse": false
+  },
+  {
+   "text": "I check facts before I share them.",
+   "trait": "analytical",
+   "reverse": false
+  },
+  {
+   "text": "I talk with my hands.",
+   "trait": "expressive",
+   "reverse": false
+  },
+  {
+   "text": "I make sure everyone has a turn to speak.",
+   "trait": "supportive",
+   "reverse": false
+  },
+  {
+   "text": "I hint instead of asking directly.",
+   "trait": "direct",
+   "reverse": true
+  },
+  {
+   "text": "I make decisions based on how things feel.",
+   "trait": "analytical",
+   "reverse": true
+  },
+  {
+   "text": "People find it hard to tell what I’m feeling.",
+   "trait": "expressive",
+   "reverse": true
+  },
+  {
+   "text": "I interrupt when I have something to say.",
+   "trait": "supportive",
+   "reverse": true
+  },
+  {
+   "text": "I prefer short messages to long ones.",
+   "trait": "direct",
+   "reverse": false
+  },
+  {
+   "text": "I like to think a question over before answering.",
+   "trait": "analytical",
+   "reverse": false
+  },
+  {
+   "text": "I love telling stories to a group.",
+   "trait": "expressive",
+   "reverse": false
+  },
+  {
+   "text": "I try to understand how people feel before I reply.",
+   "trait": "supportive",
+   "reverse": false
+  },
+  {
+   "text": "I find it hard to say no.",
+   "trait": "direct",
+   "reverse": true
+  },
+  {
+   "text": "Charts and numbers bore me in a conversation.",
+   "trait": "analytical",
+   "reverse": true
+  },
+  {
+   "text": "I speak quietly and calmly, even when excited.",
+   "trait": "expressive",
+   "reverse": true
+  },
+  {
+   "text": "I don’t worry much about upsetting people.",
+   "trait": "supportive",
+   "reverse": true
+  },
+  {
+   "text": "I’m comfortable giving people honest feedback.",
+   "trait": "direct",
+   "reverse": false
+  },
+  {
+   "text": "I prefer a clear agenda for meetings.",
+   "trait": "analytical",
+   "reverse": false
+  },
+  {
+   "text": "My enthusiasm is easy to spot.",
+   "trait": "expressive",
+   "reverse": false
+  },
+  {
+   "text": "I help people agree when a group disagrees.",
+   "trait": "supportive",
+   "reverse": false
+  }
+ ],
+ "attachment-style-quiz": [
+  {
+   "text": "I often think about whether people really like me.",
+   "trait": "anxiety",
+   "reverse": false
+  },
+  {
+   "text": "I prefer to solve my problems on my own.",
+   "trait": "avoidance",
+   "reverse": false
+  },
+  {
+   "text": "I feel secure even when I don’t hear from someone for a while.",
+   "trait": "anxiety",
+   "reverse": true
+  },
+  {
+   "text": "I like being close to the people I love.",
+   "trait": "avoidance",
+   "reverse": true
+  },
+  {
+   "text": "I worry when someone I care about seems distant.",
+   "trait": "anxiety",
+   "reverse": false
+  },
+  {
+   "text": "I feel a bit trapped when someone needs me a lot.",
+   "trait": "avoidance",
+   "reverse": false
+  },
+  {
+   "text": "I rarely feel jealous in relationships.",
+   "trait": "anxiety",
+   "reverse": true
+  },
+  {
+   "text": "I share my worries with people I trust.",
+   "trait": "avoidance",
+   "reverse": true
+  },
+  {
+   "text": "I need to know where I stand with people.",
+   "trait": "anxiety",
+   "reverse": false
+  },
+  {
+   "text": "I keep parts of my life private, even from close people.",
+   "trait": "avoidance",
+   "reverse": false
+  },
+  {
+   "text": "I don’t overthink messages from people I love.",
+   "trait": "anxiety",
+   "reverse": true
+  },
+  {
+   "text": "I feel comfortable when people depend on me.",
+   "trait": "avoidance",
+   "reverse": true
+  },
+  {
+   "text": "I fear being replaced by someone better.",
+   "trait": "anxiety",
+   "reverse": false
+  },
+  {
+   "text": "Talking about feelings makes me uncomfortable.",
+   "trait": "avoidance",
+   "reverse": false
+  },
+  {
+   "text": "I feel confident that people want me around.",
+   "trait": "anxiety",
+   "reverse": true
+  },
+  {
+   "text": "I let people see me when I’m upset.",
+   "trait": "avoidance",
+   "reverse": true
+  },
+  {
+   "text": "When someone is quiet, I wonder if I did something wrong.",
+   "trait": "anxiety",
+   "reverse": false
+  },
+  {
+   "text": "I value my independence above closeness.",
+   "trait": "avoidance",
+   "reverse": false
+  },
+  {
+   "text": "Disagreements don’t make me doubt a relationship.",
+   "trait": "anxiety",
+   "reverse": true
+  },
+  {
+   "text": "I enjoy deep, personal conversations.",
+   "trait": "avoidance",
+   "reverse": true
+  },
+  {
+   "text": "I feel upset if I’m not invited to things.",
+   "trait": "anxiety",
+   "reverse": false
+  },
+  {
+   "text": "I change the subject when things get emotional.",
+   "trait": "avoidance",
+   "reverse": false
+  }
+ ],
+ "moral-alignment-test": [
+  {
+   "text": "I wait for the green light, even on an empty road.",
+   "trait": "law",
+   "reverse": false
+  },
+  {
+   "text": "I give to charity or help people when I can.",
+   "trait": "good",
+   "reverse": false
+  },
+  {
+   "text": "I make my own rules.",
+   "trait": "law",
+   "reverse": true
+  },
+  {
+   "text": "I mostly look out for myself.",
+   "trait": "good",
+   "reverse": true
+  },
+  {
+   "text": "Laws keep society working.",
+   "trait": "law",
+   "reverse": false
+  },
+  {
+   "text": "I feel bad when someone is treated unkindly.",
+   "trait": "good",
+   "reverse": false
+  },
+  {
+   "text": "Breaking a rule can be fun.",
+   "trait": "law",
+   "reverse": true
+  },
+  {
+   "text": "I would take credit for someone else’s idea if nobody found out.",
+   "trait": "good",
+   "reverse": true
+  },
+  {
+   "text": "I respect people in charge, even when I disagree.",
+   "trait": "law",
+   "reverse": false
+  },
+  {
+   "text": "I try to make other people’s day a little better.",
+   "trait": "good",
+   "reverse": false
+  },
+  {
+   "text": "Schedules feel like a cage to me.",
+   "trait": "law",
+   "reverse": true
+  },
+  {
+   "text": "Being kind is a weakness.",
+   "trait": "good",
+   "reverse": true
+  },
+  {
+   "text": "I like to know exactly what is expected of me.",
+   "trait": "law",
+   "reverse": false
+  },
+  {
+   "text": "I would give up something I want so a friend could have it.",
+   "trait": "good",
+   "reverse": false
+  },
+  {
+   "text": "I go with my mood, not a plan.",
+   "trait": "law",
+   "reverse": true
+  },
+  {
+   "text": "Other people’s problems aren’t my concern.",
+   "trait": "good",
+   "reverse": true
+  },
+  {
+   "text": "I think promises should never be broken.",
+   "trait": "law",
+   "reverse": false
+  },
+  {
+   "text": "I tell the truth even when a lie would help me.",
+   "trait": "good",
+   "reverse": false
+  },
+  {
+   "text": "Tradition shouldn’t stop people doing what they want.",
+   "trait": "law",
+   "reverse": true
+  },
+  {
+   "text": "I enjoy a bit of mischief at other people’s expense.",
+   "trait": "good",
+   "reverse": true
+  },
+  {
+   "text": "Fair systems matter more than any one person.",
+   "trait": "law",
+   "reverse": false
+  },
+  {
+   "text": "I want the world to be fairer for everyone.",
+   "trait": "good",
+   "reverse": false
+  }
+ ],
+ "cognitive-functions-test": [
+  {
+   "text": "I find it hard to resist starting a new project or hobby.",
+   "trait": "ne",
+   "reverse": false
+  },
+  {
+   "text": "I can usually see the pattern behind a situation before others do.",
+   "trait": "ni",
+   "reverse": false
+  },
+  {
+   "text": "I enjoy sports, movement or anything hands-on.",
+   "trait": "se",
+   "reverse": false
+  },
+  {
+   "text": "I like to compare new things with what I have experienced before.",
+   "trait": "si",
+   "reverse": false
+  },
+  {
+   "text": "I like making decisions quickly and moving on.",
+   "trait": "te",
+   "reverse": false
+  },
+  {
+   "text": "I enjoy taking ideas apart to see if they hold up.",
+   "trait": "ti",
+   "reverse": false
+  },
+  {
+   "text": "I change how I act depending on who I’m with, so everyone feels comfortable.",
+   "trait": "fe",
+   "reverse": false
+  },
+  {
+   "text": "I need my work to match my personal values.",
+   "trait": "fi",
+   "reverse": false
+  },
+  {
+   "text": "Brainstorming lots of “what ifs” feels like a waste of time.",
+   "trait": "ne",
+   "reverse": true
+  },
+  {
+   "text": "I find it hard to imagine the future; I take things as they come.",
+   "trait": "ni",
+   "reverse": true
+  },
+  {
+   "text": "I would rather think about something than try it straight away.",
+   "trait": "se",
+   "reverse": true
+  },
+  {
+   "text": "I easily forget the details of things that happened to me.",
+   "trait": "si",
+   "reverse": true
+  },
+  {
+   "text": "I find it hard to take charge when a group is disorganised.",
+   "trait": "te",
+   "reverse": true
+  },
+  {
+   "text": "I trust the experts rather than working things out myself.",
+   "trait": "ti",
+   "reverse": true
+  },
+  {
+   "text": "Other people’s feelings rarely affect my decisions.",
+   "trait": "fe",
+   "reverse": true
+  },
+  {
+   "text": "I don’t spend much time thinking about my own values.",
+   "trait": "fi",
+   "reverse": true
+  },
+  {
+   "text": "I often see links between things that seem unrelated.",
+   "trait": "ne",
+   "reverse": false
+  },
+  {
+   "text": "I would rather have lots of facts than one big insight.",
+   "trait": "ni",
+   "reverse": true
+  },
+  {
+   "text": "I react quickly when something unexpected happens.",
+   "trait": "se",
+   "reverse": false
+  },
+  {
+   "text": "I get bored doing things the same way twice.",
+   "trait": "si",
+   "reverse": true
+  },
+  {
+   "text": "Getting things done efficiently matters a lot to me.",
+   "trait": "te",
+   "reverse": false
+  },
+  {
+   "text": "Precise definitions and exact words don’t matter much to me.",
+   "trait": "ti",
+   "reverse": true
+  },
+  {
+   "text": "I often know what someone needs before they ask.",
+   "trait": "fe",
+   "reverse": false
+  },
+  {
+   "text": "If a group agrees on something, I usually agree too.",
+   "trait": "fi",
+   "reverse": true
+  }
+ ],
+ "big-five-personality-test": [
+  {
+   "text": "I start conversations",
+   "trait": "extraversion",
+   "reverse": false
+  },
+  {
+   "text": "I am not interested in other people’s problems",
+   "trait": "agreeableness",
+   "reverse": true
+  },
+  {
+   "text": "I get chores done right away",
+   "trait": "conscientiousness",
+   "reverse": false
+  },
+  {
+   "text": "I am easily disturbed",
+   "trait": "calm",
+   "reverse": true
+  },
+  {
+   "text": "I have excellent ideas",
+   "trait": "openness",
+   "reverse": false
+  },
+  {
+   "text": "I have little to say",
+   "trait": "extraversion",
+   "reverse": true
+  },
+  {
+   "text": "I have a soft heart",
+   "trait": "agreeableness",
+   "reverse": false
+  },
+  {
+   "text": "I often forget to put things back in their proper place",
+   "trait": "conscientiousness",
+   "reverse": true
+  },
+  {
+   "text": "I get upset easily",
+   "trait": "calm",
+   "reverse": true
+  },
+  {
+   "text": "I do not have a good imagination",
+   "trait": "openness",
+   "reverse": true
+  },
+  {
+   "text": "I talk to a lot of different people at parties",
+   "trait": "extraversion",
+   "reverse": false
+  },
+  {
+   "text": "I am not really interested in others",
+   "trait": "agreeableness",
+   "reverse": true
+  },
+  {
+   "text": "I like order",
+   "trait": "conscientiousness",
+   "reverse": false
+  },
+  {
+   "text": "I change my mood a lot",
+   "trait": "calm",
+   "reverse": true
+  },
+  {
+   "text": "I am quick to understand things",
+   "trait": "openness",
+   "reverse": false
+  },
+  {
+   "text": "I don’t like to draw attention to myself",
+   "trait": "extraversion",
+   "reverse": true
+  },
+  {
+   "text": "I take time out for others",
+   "trait": "agreeableness",
+   "reverse": false
+  },
+  {
+   "text": "I shirk my duties",
+   "trait": "conscientiousness",
+   "reverse": true
+  },
+  {
+   "text": "I have frequent mood swings",
+   "trait": "calm",
+   "reverse": true
+  },
+  {
+   "text": "I use difficult words",
+   "trait": "openness",
+   "reverse": false
+  },
+  {
+   "text": "I don’t mind being the centre of attention",
+   "trait": "extraversion",
+   "reverse": false
+  },
+  {
+   "text": "I feel others’ emotions",
+   "trait": "agreeableness",
+   "reverse": false
+  },
+  {
+   "text": "I follow a schedule",
+   "trait": "conscientiousness",
+   "reverse": false
+  },
+  {
+   "text": "I get irritated easily",
+   "trait": "calm",
+   "reverse": true
+  },
+  {
+   "text": "I spend time reflecting on things",
+   "trait": "openness",
+   "reverse": false
+  },
+  {
+   "text": "I am quiet around strangers",
+   "trait": "extraversion",
+   "reverse": true
+  },
+  {
+   "text": "I make people feel at ease",
+   "trait": "agreeableness",
+   "reverse": false
+  },
+  {
+   "text": "I am exacting in my work",
+   "trait": "conscientiousness",
+   "reverse": false
+  },
+  {
+   "text": "I often feel blue",
+   "trait": "calm",
+   "reverse": true
+  },
+  {
+   "text": "I am full of ideas",
+   "trait": "openness",
+   "reverse": false
+  }
+ ],
+ "16-personality-types-test": [
+  {
+   "text": "At a party, I stay until the end.",
+   "trait": "energy",
+   "reverse": false
+  },
+  {
+   "text": "I notice patterns that other people miss.",
+   "trait": "information",
+   "reverse": false
+  },
+  {
+   "text": "Other people’s stories move me easily.",
+   "trait": "decisions",
+   "reverse": false
+  },
+  {
+   "text": "I make lists and tick things off.",
+   "trait": "lifestyle",
+   "reverse": false
+  },
+  {
+   "text": "Long phone calls tire me out.",
+   "trait": "energy",
+   "reverse": true
+  },
+  {
+   "text": "I prefer ideas that work today to ideas that might work one day.",
+   "trait": "information",
+   "reverse": true
+  },
+  {
+   "text": "I give honest feedback, even when it stings.",
+   "trait": "decisions",
+   "reverse": true
+  },
+  {
+   "text": "I start new things before I finish old ones.",
+   "trait": "lifestyle",
+   "reverse": true
+  },
+  {
+   "text": "I enjoy being the centre of attention for a while.",
+   "trait": "energy",
+   "reverse": false
+  },
+  {
+   "text": "I think about the future more than the past.",
+   "trait": "information",
+   "reverse": false
+  },
+  {
+   "text": "I would rather be kind than be right.",
+   "trait": "decisions",
+   "reverse": false
+  },
+  {
+   "text": "I like decisions to be settled.",
+   "trait": "lifestyle",
+   "reverse": false
+  },
+  {
+   "text": "I would rather send a message than call.",
+   "trait": "energy",
+   "reverse": true
+  },
+  {
+   "text": "I describe things exactly as they are.",
+   "trait": "information",
+   "reverse": true
+  },
+  {
+   "text": "I stay cool and objective when others get emotional.",
+   "trait": "decisions",
+   "reverse": true
+  },
+  {
+   "text": "I would rather explore than follow a schedule.",
+   "trait": "lifestyle",
+   "reverse": true
+  }
+ ],
+ "enneagram-test": [
+  {
+   "text": "It annoys me when people ignore the rules.",
+   "trait": "type1",
+   "reverse": false
+  },
+  {
+   "text": "I give more than I take in friendships.",
+   "trait": "type2",
+   "reverse": false
+  },
+  {
+   "text": "I feel restless when I’m not getting things done.",
+   "trait": "type3",
+   "reverse": false
+  },
+  {
+   "text": "I want to show who I really am.",
+   "trait": "type4",
+   "reverse": false
+  },
+  {
+   "text": "I would rather watch than join in.",
+   "trait": "type5",
+   "reverse": false
+  },
+  {
+   "text": "I feel safer when I know the rules and who is in charge.",
+   "trait": "type6",
+   "reverse": false
+  },
+  {
+   "text": "I want to try everything life offers.",
+   "trait": "type7",
+   "reverse": false
+  },
+  {
+   "text": "I don’t like being controlled by others.",
+   "trait": "type8",
+   "reverse": false
+  },
+  {
+   "text": "I feel calm and easygoing most of the time.",
+   "trait": "type9",
+   "reverse": false
+  },
+  {
+   "text": "I hold myself to very high standards.",
+   "trait": "type1",
+   "reverse": false
+  },
+  {
+   "text": "I want people to feel that I care about them.",
+   "trait": "type2",
+   "reverse": false
+  },
+  {
+   "text": "Winning and being the best motivate me.",
+   "trait": "type3",
+   "reverse": false
+  },
+  {
+   "text": "I sometimes long for something that is missing in my life.",
+   "trait": "type4",
+   "reverse": false
+  },
+  {
+   "text": "I collect knowledge about topics that fascinate me.",
+   "trait": "type5",
+   "reverse": false
+  },
+  {
+   "text": "I ask a lot of questions before I commit.",
+   "trait": "type6",
+   "reverse": false
+  },
+  {
+   "text": "I avoid sad or heavy feelings when I can.",
+   "trait": "type7",
+   "reverse": false
+  },
+  {
+   "text": "I enjoy a challenge, even an argument.",
+   "trait": "type8",
+   "reverse": false
+  },
+  {
+   "text": "I sometimes put off what is important to me.",
+   "trait": "type9",
+   "reverse": false
+  }
+ ],
+ "personality-archetype-test": [
+  {
+   "text": "I see the good in people first.",
+   "trait": "innocent",
+   "reverse": false
+  },
+  {
+   "text": "Down-to-earth people are my favourite kind.",
+   "trait": "everyman",
+   "reverse": false
+  },
+  {
+   "text": "I step up when someone needs to be brave.",
+   "trait": "hero",
+   "reverse": false
+  },
+  {
+   "text": "I often put other people’s needs before mine.",
+   "trait": "caregiver",
+   "reverse": false
+  },
+  {
+   "text": "Freedom matters more to me than comfort.",
+   "trait": "explorer",
+   "reverse": false
+  },
+  {
+   "text": "I’m not afraid to go against the crowd.",
+   "trait": "rebel",
+   "reverse": false
+  },
+  {
+   "text": "I want to feel truly connected to people.",
+   "trait": "lover",
+   "reverse": false
+  },
+  {
+   "text": "Making things with my hands or mind makes me feel alive.",
+   "trait": "creator",
+   "reverse": false
+  },
+  {
+   "text": "I can find something funny in almost anything.",
+   "trait": "jester",
+   "reverse": false
+  },
+  {
+   "text": "I love reading, learning and thinking deeply.",
+   "trait": "sage",
+   "reverse": false
+  },
+  {
+   "text": "I’m fascinated by how small changes create big results.",
+   "trait": "magician",
+   "reverse": false
+  },
+  {
+   "text": "People often follow my lead.",
+   "trait": "ruler",
+   "reverse": false
+  }
+ ]
+}

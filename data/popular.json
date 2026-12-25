@@ -1,0 +1,67 @@
+[
+  {
+    "title": "7 deadly sins test",
+    "category": "Fun personality quizzes",
+    "quiz": "7-deadly-sins-test"
+  },
+  {
+    "title": "Free personality test",
+    "category": "Free personality tests",
+    "quiz": "personality-test"
+  },
+  {
+    "title": "What animal am I?",
+    "category": "Animal personality quizzes",
+    "quiz": "what-animal-am-i"
+  },
+  {
+    "title": "Dere personality test",
+    "category": "Anime personality quizzes",
+    "quiz": "dere-personality-test"
+  },
+  {
+    "title": "Free Big Five personality test",
+    "category": "Free personality tests",
+    "quiz": "big-five-personality-test"
+  },
+  {
+    "title": "16 personality types test",
+    "category": "Free personality tests",
+    "quiz": "16-personality-types-test"
+  },
+  {
+    "title": "Enneagram test",
+    "category": "Free personality tests",
+    "quiz": "enneagram-test"
+  },
+  {
+    "title": "Introvert or extrovert test",
+    "category": "Free personality tests",
+    "quiz": "introvert-or-extrovert-test"
+  },
+  {
+    "title": "Career personality test",
+    "category": "Free personality tests",
+    "quiz": "career-personality-test"
+  },
+  {
+    "title": "Type A, B, C, D personality test",
+    "category": "Free personality tests",
+    "quiz": "type-a-b-c-d-personality-test"
+  },
+  {
+    "title": "RPG class quiz",
+    "category": "Fun personality quizzes",
+    "quiz": "rpg-class-quiz"
+  },
+  {
+    "title": "Hero or villain quiz",
+    "category": "Movie and TV personality quizzes",
+    "quiz": "hero-or-villain-quiz"
+  },
+  {
+    "title": "Texting style quiz",
+    "category": "Relationship and friendship quizzes",
+    "quiz": "texting-style-quiz"
+  }
+]
