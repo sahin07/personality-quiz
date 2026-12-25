@@ -105,7 +105,7 @@ Every page has one address that ends with a slash, such as `/7-deadly-sins-test/
 
 ## Analytics and cookies
 
-Google Tag Manager (`GTM-P4DG2TJ3`) loads only after a visitor clicks Accept on the cookie banner. Set `NEXT_PUBLIC_GA_ID` (for example `G-XXXXXXXXXX`) before building if you also want the site to send page views straight to Google Analytics 4. The footer always shows a "Cookie settings" link so the choice can be changed. The choice is kept in local storage as `cookie-consent`.
+Google Tag Manager (`GTM-P4DG2TJ3`) loads only after a visitor clicks Accept on the cookie banner, and never on localhost. Set `NEXT_PUBLIC_GA_ID` (for example `G-XXXXXXXXXX`) before building if you also want the site to send page views straight to Google Analytics 4. The footer always shows a "Cookie settings" link so the choice can be changed. The choice is kept in local storage as `cookie-consent`.
 
 ## Contact messages
 

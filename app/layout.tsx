@@ -7,6 +7,9 @@ import Analytics from "@/components/Analytics";
 import site from "@/data/site.json";
 import { categories, siteUrl } from "@/lib/content";
 
+/** Live site only. Development builds omit the ID so localhost scanners cannot find it. */
+const GTM_ID = process.env.NODE_ENV === "production" ? "GTM-P4DG2TJ3" : undefined;
+
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: { default: `Free Personality Quizzes | ${site.name}`, template: `%s | ${site.name}` },
@@ -25,7 +28,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Header categories={categories} />
         <main id="main">{children}</main>
         <Footer />
-        <Analytics id={process.env.NEXT_PUBLIC_GA_ID || undefined} />
+        <Analytics id={process.env.NEXT_PUBLIC_GA_ID || undefined} gtmId={GTM_ID} />
       </body>
     </html>
   );
