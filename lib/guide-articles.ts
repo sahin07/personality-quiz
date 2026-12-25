@@ -4,6 +4,15 @@ import infp from "@/data/guide-articles/what-does-infp-mean.json";
 import intj from "@/data/guide-articles/what-does-intj-mean.json";
 import esfj from "@/data/guide-articles/what-does-esfj-mean.json";
 import istj from "@/data/guide-articles/what-does-istj-mean.json";
+import esfp from "@/data/guide-articles/what-does-esfp-mean.json";
+import estp from "@/data/guide-articles/what-does-estp-mean.json";
+import isfp from "@/data/guide-articles/what-does-isfp-mean.json";
+import istp from "@/data/guide-articles/what-does-istp-mean.json";
+import estj from "@/data/guide-articles/what-does-estj-mean.json";
+import isfj from "@/data/guide-articles/what-does-isfj-mean.json";
+import entp from "@/data/guide-articles/what-does-entp-mean.json";
+import entj from "@/data/guide-articles/what-does-entj-mean.json";
+import intp from "@/data/guide-articles/what-does-intp-mean.json";
 import enfj from "@/data/guide-articles/what-does-enfj-mean.json";
 import infj from "@/data/guide-articles/what-does-infj-mean.json";
 import personalityTypes from "@/data/guide-articles/personality-types.json";
@@ -24,6 +33,15 @@ export const guideArticles: Record<string, GuideArticle> = {
   "what-does-istj-mean": istj,
   "what-does-enfj-mean": enfj,
   "what-does-infj-mean": infj,
+  "what-does-esfp-mean": esfp,
+  "what-does-estp-mean": estp,
+  "what-does-isfp-mean": isfp,
+  "what-does-istp-mean": istp,
+  "what-does-estj-mean": estj,
+  "what-does-isfj-mean": isfj,
+  "what-does-entp-mean": entp,
+  "what-does-entj-mean": entj,
+  "what-does-intp-mean": intp,
   "personality-types": personalityTypes,
   "big-five-traits": bigFiveTraits,
   "dere-types": dereTypes,

@@ -1,0 +1,2855 @@
+{
+ "about": "Quick checks on the type guides. Each statement tests one letter of the type: \"toward\": true means agreeing points to that letter, false means agreeing points to the opposite letter. \"art\" is the drawing shown for each type (public/art/characters).",
+ "art": {
+  "INTJ": "strategist",
+  "INTP": "mastermind",
+  "ENTJ": "leader",
+  "ENTP": "electric-type",
+  "INFJ": "psychic-type",
+  "INFP": "novelist",
+  "ENFJ": "mentor",
+  "ENFP": "bard",
+  "ISTJ": "organiser",
+  "ISFJ": "healer",
+  "ESTJ": "type-a",
+  "ESFJ": "helper",
+  "ISTP": "maker",
+  "ISFP": "creator",
+  "ESTP": "action-hero",
+  "ESFP": "idol-dancer"
+ },
+ "types": {
+  "INTJ": [
+   {
+    "text": "I usually have a long-term plan, even for things other people leave to chance.",
+    "letter": "J",
+    "toward": true
+   },
+   {
+    "text": "Fairness means the same rules for everyone.",
+    "letter": "T",
+    "toward": true
+   },
+   {
+    "text": "I enjoy being in the middle of a lively group.",
+    "letter": "I",
+    "toward": false
+   },
+   {
+    "text": "I usually wait for others to start a conversation.",
+    "letter": "I",
+    "toward": true
+   },
+   {
+    "text": "I would rather keep my options open than commit to a plan early.",
+    "letter": "J",
+    "toward": false
+   },
+   {
+    "text": "Being late annoys me, whether it is me or someone else.",
+    "letter": "J",
+    "toward": true
+   },
+   {
+    "text": "I enjoy analysing how something could be done more efficiently.",
+    "letter": "T",
+    "toward": true
+   },
+   {
+    "text": "I like work that lets me come up with new ideas.",
+    "letter": "N",
+    "toward": true
+   },
+   {
+    "text": "When I decide, logic matters more to me than keeping everyone happy.",
+    "letter": "T",
+    "toward": true
+   },
+   {
+    "text": "I tend to work out what I think by talking about it.",
+    "letter": "I",
+    "toward": false
+   },
+   {
+    "text": "I would rather spend a free evening at home than at a busy event.",
+    "letter": "I",
+    "toward": true
+   },
+   {
+    "text": "I prefer to travel without a fixed plan.",
+    "letter": "J",
+    "toward": false
+   },
+   {
+    "text": "I often make choices based on how they will make people feel.",
+    "letter": "T",
+    "toward": false
+   },
+   {
+    "text": "I would rather read a practical guide than a book of ideas.",
+    "letter": "N",
+    "toward": false
+   },
+   {
+    "text": "I like to decide quickly and move on.",
+    "letter": "J",
+    "toward": true
+   },
+   {
+    "text": "Films and books often move me to tears.",
+    "letter": "T",
+    "toward": false
+   },
+   {
+    "text": "After a busy social day, I need time alone to recharge.",
+    "letter": "I",
+    "toward": true
+   },
+   {
+    "text": "I prefer to delay decisions until I have to make them.",
+    "letter": "J",
+    "toward": false
+   },
+   {
+    "text": "I like to watch a new situation for a while before joining in.",
+    "letter": "I",
+    "toward": true
+   },
+   {
+    "text": "I am relaxed about time and often run a little late.",
+    "letter": "J",
+    "toward": false
+   },
+   {
+    "text": "I get energy from leading groups and speaking up in front of people.",
+    "letter": "I",
+    "toward": false
+   },
+   {
+    "text": "I often think about the future and what might be possible.",
+    "letter": "N",
+    "toward": true
+   },
+   {
+    "text": "I am often lost in my own thoughts and ideas.",
+    "letter": "N",
+    "toward": true
+   },
+   {
+    "text": "Unfinished jobs bother me until they are done.",
+    "letter": "J",
+    "toward": true
+   },
+   {
+    "text": "I am more interested in where things are heading than in how they are now.",
+    "letter": "N",
+    "toward": true
+   },
+   {
+    "text": "I like jobs with clear, visible results.",
+    "letter": "N",
+    "toward": false
+   },
+   {
+    "text": "I am down to earth and practical.",
+    "letter": "N",
+    "toward": false
+   },
+   {
+    "text": "I describe things in a plain, exact way.",
+    "letter": "N",
+    "toward": false
+   },
+   {
+    "text": "I trust proven facts more than hunches about the future.",
+    "letter": "N",
+    "toward": false
+   },
+   {
+    "text": "I can easily tell when someone is upset, even if they hide it.",
+    "letter": "T",
+    "toward": false
+   },
+   {
+    "text": "At work, results matter more to me than team mood.",
+    "letter": "T",
+    "toward": true
+   },
+   {
+    "text": "I am often the first to say hello in a new group.",
+    "letter": "I",
+    "toward": false
+   },
+   {
+    "text": "It frustrates me when people work without a clear goal or system.",
+    "letter": "J",
+    "toward": true
+   },
+   {
+    "text": "People often describe me as outgoing or talkative.",
+    "letter": "I",
+    "toward": false
+   },
+   {
+    "text": "I like to question an idea until I am sure it really makes sense.",
+    "letter": "T",
+    "toward": true
+   }
+  ],
+  "INFJ": [
+   {
+    "text": "I often sense how people feel before they say anything.",
+    "letter": "F",
+    "toward": true
+   },
+   {
+    "text": "I learn best by doing and practising.",
+    "letter": "N",
+    "toward": false
+   },
+   {
+    "text": "I feel drained after a long day of meetings or socialising.",
+    "letter": "I",
+    "toward": true
+   },
+   {
+    "text": "I prefer to keep feelings out of important decisions.",
+    "letter": "F",
+    "toward": false
+   },
+   {
+    "text": "Being fair and logical matters more to me than keeping the peace.",
+    "letter": "F",
+    "toward": false
+   },
+   {
+    "text": "Being late annoys me, whether it is me or someone else.",
+    "letter": "J",
+    "toward": true
+   },
+   {
+    "text": "My room or desk is often a creative mess.",
+    "letter": "J",
+    "toward": false
+   },
+   {
+    "text": "I describe things in a plain, exact way.",
+    "letter": "N",
+    "toward": false
+   },
+   {
+    "text": "I like plans to be settled rather than decided at the last minute.",
+    "letter": "J",
+    "toward": true
+   },
+   {
+    "text": "I can easily spot weak points in someone’s argument.",
+    "letter": "F",
+    "toward": false
+   },
+   {
+    "text": "At work, a friendly team matters as much to me as results.",
+    "letter": "F",
+    "toward": true
+   },
+   {
+    "text": "I share what I am thinking and feeling quite openly.",
+    "letter": "I",
+    "toward": false
+   },
+   {
+    "text": "I am happiest going with the flow, without a schedule.",
+    "letter": "J",
+    "toward": false
+   },
+   {
+    "text": "I enjoy talking about real events and experiences.",
+    "letter": "N",
+    "toward": false
+   },
+   {
+    "text": "I keep a calendar or planner and use it every day.",
+    "letter": "J",
+    "toward": true
+   },
+   {
+    "text": "I prefer to understand the big idea and work out the steps myself.",
+    "letter": "N",
+    "toward": true
+   },
+   {
+    "text": "I need quiet time alone after being with people, even people I like.",
+    "letter": "I",
+    "toward": true
+   },
+   {
+    "text": "Sudden changes of plan can be fun.",
+    "letter": "J",
+    "toward": false
+   },
+   {
+    "text": "Background noise and crowds tire me out quickly.",
+    "letter": "I",
+    "toward": true
+   },
+   {
+    "text": "My room or desk is usually tidy and organised.",
+    "letter": "J",
+    "toward": true
+   },
+   {
+    "text": "Meeting lots of new people gives me energy.",
+    "letter": "I",
+    "toward": false
+   },
+   {
+    "text": "I go with what feels right when I decide.",
+    "letter": "F",
+    "toward": true
+   },
+   {
+    "text": "Fairness means the same rules for everyone.",
+    "letter": "F",
+    "toward": false
+   },
+   {
+    "text": "I know lots of people from many different groups.",
+    "letter": "I",
+    "toward": false
+   },
+   {
+    "text": "I often think about the deeper meaning behind everyday events.",
+    "letter": "N",
+    "toward": true
+   },
+   {
+    "text": "I like to keep looking for more options before I decide.",
+    "letter": "J",
+    "toward": false
+   },
+   {
+    "text": "I usually wait for others to start a conversation.",
+    "letter": "I",
+    "toward": true
+   },
+   {
+    "text": "Working alone helps me do my best work.",
+    "letter": "I",
+    "toward": true
+   },
+   {
+    "text": "I prefer practical, down-to-earth conversations to big ideas.",
+    "letter": "N",
+    "toward": false
+   },
+   {
+    "text": "I often think about the future and what might be possible.",
+    "letter": "N",
+    "toward": true
+   },
+   {
+    "text": "Unfinished jobs bother me until they are done.",
+    "letter": "J",
+    "toward": true
+   },
+   {
+    "text": "I would rather call or meet someone than send a long message.",
+    "letter": "I",
+    "toward": false
+   },
+   {
+    "text": "I want my life to make the world better in some way.",
+    "letter": "F",
+    "toward": true
+   },
+   {
+    "text": "I find it very hard to make a decision that will hurt someone.",
+    "letter": "F",
+    "toward": true
+   },
+   {
+    "text": "I usually have a quiet sense of where my life is going.",
+    "letter": "N",
+    "toward": true
+   }
+  ],
+  "INFP": [
+   {
+    "text": "My personal values guide almost every big decision I make.",
+    "letter": "F",
+    "toward": true
+   },
+   {
+    "text": "I can easily spot weak points in someone’s argument.",
+    "letter": "F",
+    "toward": false
+   },
+   {
+    "text": "I feel more awake and cheerful after time with friends.",
+    "letter": "I",
+    "toward": false
+   },
+   {
+    "text": "I notice changes in my surroundings quickly.",
+    "letter": "N",
+    "toward": false
+   },
+   {
+    "text": "When choosing, I would rather follow logic than my feelings.",
+    "letter": "F",
+    "toward": false
+   },
+   {
+    "text": "Criticism stays with me for a long time, even when it is fair.",
+    "letter": "F",
+    "toward": true
+   },
+   {
+    "text": "People sometimes describe me as quiet or reserved.",
+    "letter": "I",
+    "toward": true
+   },
+   {
+    "text": "People sometimes say I seem cool or detached.",
+    "letter": "F",
+    "toward": false
+   },
+   {
+    "text": "I like to keep plans loose and see what feels right on the day.",
+    "letter": "P",
+    "toward": true
+   },
+   {
+    "text": "I am more interested in what is true than in what is kind.",
+    "letter": "F",
+    "toward": false
+   },
+   {
+    "text": "I keep a calendar or planner and use it every day.",
+    "letter": "P",
+    "toward": false
+   },
+   {
+    "text": "After a party, I need a quiet day to recover.",
+    "letter": "I",
+    "toward": true
+   },
+   {
+    "text": "I feel uneasy until things are decided and scheduled.",
+    "letter": "P",
+    "toward": false
+   },
+   {
+    "text": "I like work that lets me come up with new ideas.",
+    "letter": "N",
+    "toward": true
+   },
+   {
+    "text": "I talk to strangers easily, for example in a queue or at a party.",
+    "letter": "I",
+    "toward": false
+   },
+   {
+    "text": "I notice small practical details, such as prices, times and places.",
+    "letter": "N",
+    "toward": false
+   },
+   {
+    "text": "I often get lost in daydreams, stories or what-if ideas.",
+    "letter": "N",
+    "toward": true
+   },
+   {
+    "text": "I like finding new and unusual ways of doing things.",
+    "letter": "N",
+    "toward": true
+   },
+   {
+    "text": "I like busy places with music and people around.",
+    "letter": "I",
+    "toward": false
+   },
+   {
+    "text": "My room or desk is usually tidy and organised.",
+    "letter": "P",
+    "toward": false
+   },
+   {
+    "text": "Real, practical things interest me more than imagination.",
+    "letter": "N",
+    "toward": false
+   },
+   {
+    "text": "I prefer to travel without a fixed plan.",
+    "letter": "P",
+    "toward": true
+   },
+   {
+    "text": "I like to finish my work well before the deadline.",
+    "letter": "P",
+    "toward": false
+   },
+   {
+    "text": "Sudden changes of plan can be fun.",
+    "letter": "P",
+    "toward": true
+   },
+   {
+    "text": "I need plenty of time alone to sort out my thoughts and feelings.",
+    "letter": "I",
+    "toward": true
+   },
+   {
+    "text": "I notice patterns and links that others do not see.",
+    "letter": "N",
+    "toward": true
+   },
+   {
+    "text": "I prefer to delay decisions until I have to make them.",
+    "letter": "P",
+    "toward": true
+   },
+   {
+    "text": "I prefer texting to phone calls with most people.",
+    "letter": "I",
+    "toward": true
+   },
+   {
+    "text": "I enjoy being the centre of attention at a party.",
+    "letter": "I",
+    "toward": false
+   },
+   {
+    "text": "I usually wait for others to start a conversation.",
+    "letter": "I",
+    "toward": true
+   },
+   {
+    "text": "I prefer clear, step-by-step instructions.",
+    "letter": "N",
+    "toward": false
+   },
+   {
+    "text": "I remember facts and details well.",
+    "letter": "N",
+    "toward": false
+   },
+   {
+    "text": "Music, books and other people’s stories often move me deeply.",
+    "letter": "F",
+    "toward": true
+   },
+   {
+    "text": "I enjoy helping people feel good about themselves.",
+    "letter": "F",
+    "toward": true
+   },
+   {
+    "text": "I start lots of creative projects, even if I do not finish them all.",
+    "letter": "P",
+    "toward": true
+   }
+  ],
+  "ENFP": [
+   {
+    "text": "I feel energised after spending time with lots of people.",
+    "letter": "E",
+    "toward": true
+   },
+   {
+    "text": "Every day is a little different for me, and I like that.",
+    "letter": "P",
+    "toward": true
+   },
+   {
+    "text": "I often miss small details because I am thinking about something else.",
+    "letter": "N",
+    "toward": true
+   },
+   {
+    "text": "Fairness means the same rules for everyone.",
+    "letter": "F",
+    "toward": false
+   },
+   {
+    "text": "I would usually rather stay in alone than go out with friends.",
+    "letter": "E",
+    "toward": false
+   },
+   {
+    "text": "Criticism does not bother me much if it is fair.",
+    "letter": "F",
+    "toward": false
+   },
+   {
+    "text": "I prefer one-to-one chats to big group conversations.",
+    "letter": "E",
+    "toward": false
+   },
+   {
+    "text": "I prefer clear, step-by-step instructions.",
+    "letter": "N",
+    "toward": false
+   },
+   {
+    "text": "New ideas excite me, and I often have more than I can follow up.",
+    "letter": "N",
+    "toward": true
+   },
+   {
+    "text": "I have a few close friends rather than a very wide circle.",
+    "letter": "E",
+    "toward": false
+   },
+   {
+    "text": "Fairness means thinking about each person’s situation.",
+    "letter": "F",
+    "toward": true
+   },
+   {
+    "text": "I prefer to delay decisions until I have to make them.",
+    "letter": "P",
+    "toward": true
+   },
+   {
+    "text": "I prefer to stick to what is practical and proven.",
+    "letter": "N",
+    "toward": false
+   },
+   {
+    "text": "After a party, I am ready to go out again the next day.",
+    "letter": "E",
+    "toward": true
+   },
+   {
+    "text": "I like jobs with clear, visible results.",
+    "letter": "N",
+    "toward": false
+   },
+   {
+    "text": "I love imagining how the world could be completely different.",
+    "letter": "N",
+    "toward": true
+   },
+   {
+    "text": "I make choices based on what feels right for me and the people involved.",
+    "letter": "F",
+    "toward": true
+   },
+   {
+    "text": "If something is not broken, I see no need to change it.",
+    "letter": "N",
+    "toward": false
+   },
+   {
+    "text": "Background noise and crowds tire me out quickly.",
+    "letter": "E",
+    "toward": false
+   },
+   {
+    "text": "I like to know what I will be doing next week.",
+    "letter": "P",
+    "toward": false
+   },
+   {
+    "text": "In a debate, winning the argument matters more to me than people’s feelings.",
+    "letter": "F",
+    "toward": false
+   },
+   {
+    "text": "I enjoy helping people feel good about themselves.",
+    "letter": "F",
+    "toward": true
+   },
+   {
+    "text": "I like finding new and unusual ways of doing things.",
+    "letter": "N",
+    "toward": true
+   },
+   {
+    "text": "I like busy places with music and people around.",
+    "letter": "E",
+    "toward": true
+   },
+   {
+    "text": "I happily change plans when something more exciting comes up.",
+    "letter": "P",
+    "toward": true
+   },
+   {
+    "text": "Sudden changes of plan can be fun.",
+    "letter": "P",
+    "toward": true
+   },
+   {
+    "text": "I try to avoid arguments whenever I can.",
+    "letter": "F",
+    "toward": true
+   },
+   {
+    "text": "I prefer to keep feelings out of important decisions.",
+    "letter": "F",
+    "toward": false
+   },
+   {
+    "text": "I like my week planned out in advance.",
+    "letter": "P",
+    "toward": false
+   },
+   {
+    "text": "I am often lost in my own thoughts and ideas.",
+    "letter": "N",
+    "toward": true
+   },
+   {
+    "text": "I like to decide quickly and move on.",
+    "letter": "P",
+    "toward": false
+   },
+   {
+    "text": "I prepare for exams or tasks step by step.",
+    "letter": "P",
+    "toward": false
+   },
+   {
+    "text": "I find it easy to get excited about other people’s dreams.",
+    "letter": "F",
+    "toward": true
+   },
+   {
+    "text": "I see rules more as guidelines.",
+    "letter": "P",
+    "toward": true
+   },
+   {
+    "text": "I love meeting new people and hearing their stories.",
+    "letter": "E",
+    "toward": true
+   }
+  ],
+  "INTP": [
+   {
+    "text": "I love figuring out how and why things work.",
+    "letter": "T",
+    "toward": true
+   },
+   {
+    "text": "I enjoy long stretches of time on my own.",
+    "letter": "I",
+    "toward": true
+   },
+   {
+    "text": "I tend to work out what I think by talking about it.",
+    "letter": "I",
+    "toward": false
+   },
+   {
+    "text": "I can easily tell when someone is upset, even if they hide it.",
+    "letter": "T",
+    "toward": false
+   },
+   {
+    "text": "I often decide based on how other people will feel.",
+    "letter": "T",
+    "toward": false
+   },
+   {
+    "text": "I tend to work in bursts when I feel inspired.",
+    "letter": "P",
+    "toward": true
+   },
+   {
+    "text": "I jump straight into new situations and meet people quickly.",
+    "letter": "I",
+    "toward": false
+   },
+   {
+    "text": "I keep a calendar or planner and use it every day.",
+    "letter": "P",
+    "toward": false
+   },
+   {
+    "text": "I would rather keep exploring options than settle on a plan.",
+    "letter": "P",
+    "toward": true
+   },
+   {
+    "text": "I often think things through fully before I say them out loud.",
+    "letter": "I",
+    "toward": true
+   },
+   {
+    "text": "I remember facts and details well.",
+    "letter": "N",
+    "toward": false
+   },
+   {
+    "text": "I notice changes in my surroundings quickly.",
+    "letter": "N",
+    "toward": false
+   },
+   {
+    "text": "I feel best when everything is scheduled and decided.",
+    "letter": "P",
+    "toward": false
+   },
+   {
+    "text": "I keep my feelings and thoughts mostly to myself.",
+    "letter": "I",
+    "toward": true
+   },
+   {
+    "text": "I compare pros and cons before I decide.",
+    "letter": "T",
+    "toward": true
+   },
+   {
+    "text": "I often do my best work close to the deadline.",
+    "letter": "P",
+    "toward": true
+   },
+   {
+    "text": "I enjoy thinking about theories and abstract ideas.",
+    "letter": "N",
+    "toward": true
+   },
+   {
+    "text": "I rarely make lists, or I lose them.",
+    "letter": "P",
+    "toward": true
+   },
+   {
+    "text": "I would rather be tactful than bluntly honest.",
+    "letter": "T",
+    "toward": false
+   },
+   {
+    "text": "I plan my trips in detail before I go.",
+    "letter": "P",
+    "toward": false
+   },
+   {
+    "text": "I prefer hands-on, practical tasks to theories.",
+    "letter": "N",
+    "toward": false
+   },
+   {
+    "text": "I think feelings are an important part of every decision.",
+    "letter": "T",
+    "toward": false
+   },
+   {
+    "text": "People often describe me as outgoing or talkative.",
+    "letter": "I",
+    "toward": false
+   },
+   {
+    "text": "I feel relieved once a decision is made.",
+    "letter": "P",
+    "toward": false
+   },
+   {
+    "text": "I am happy spending long stretches alone with my thoughts.",
+    "letter": "I",
+    "toward": true
+   },
+   {
+    "text": "I would rather read a practical guide than a book of ideas.",
+    "letter": "N",
+    "toward": false
+   },
+   {
+    "text": "I can make a tough decision even if it upsets someone.",
+    "letter": "T",
+    "toward": true
+   },
+   {
+    "text": "I notice patterns and links that others do not see.",
+    "letter": "N",
+    "toward": true
+   },
+   {
+    "text": "I would rather talk ideas through in a big group than think them through alone.",
+    "letter": "I",
+    "toward": false
+   },
+   {
+    "text": "I finish one task before starting the next.",
+    "letter": "P",
+    "toward": false
+   },
+   {
+    "text": "I often trust a hunch even before I have the facts.",
+    "letter": "N",
+    "toward": true
+   },
+   {
+    "text": "I enjoy analysing how something could be done more efficiently.",
+    "letter": "T",
+    "toward": true
+   },
+   {
+    "text": "I notice flaws and contradictions in arguments quickly.",
+    "letter": "T",
+    "toward": true
+   },
+   {
+    "text": "I enjoy being in the middle of a lively group.",
+    "letter": "I",
+    "toward": false
+   },
+   {
+    "text": "I often start reading about one thing and end up somewhere completely different.",
+    "letter": "N",
+    "toward": true
+   }
+  ],
+  "ENTP": [
+   {
+    "text": "I enjoy debating ideas, even ones I do not agree with.",
+    "letter": "T",
+    "toward": true
+   },
+   {
+    "text": "Films and books often move me to tears.",
+    "letter": "T",
+    "toward": false
+   },
+   {
+    "text": "I notice patterns and links that others do not see.",
+    "letter": "N",
+    "toward": true
+   },
+   {
+    "text": "I keep most of my plans in my head, loosely.",
+    "letter": "P",
+    "toward": true
+   },
+   {
+    "text": "I avoid arguments because I do not want to upset anyone.",
+    "letter": "T",
+    "toward": false
+   },
+   {
+    "text": "I tend to work in bursts when I feel inspired.",
+    "letter": "P",
+    "toward": true
+   },
+   {
+    "text": "I plan my trips in detail before I go.",
+    "letter": "P",
+    "toward": false
+   },
+   {
+    "text": "I share what I am thinking and feeling quite openly.",
+    "letter": "E",
+    "toward": true
+   },
+   {
+    "text": "I think best by talking ideas through with other people.",
+    "letter": "E",
+    "toward": true
+   },
+   {
+    "text": "I feel drained after a long day of meetings or socialising.",
+    "letter": "E",
+    "toward": false
+   },
+   {
+    "text": "I like to finish my work well before the deadline.",
+    "letter": "P",
+    "toward": false
+   },
+   {
+    "text": "I feel more awake and cheerful after time with friends.",
+    "letter": "E",
+    "toward": true
+   },
+   {
+    "text": "I prefer to work out my ideas quietly on my own first.",
+    "letter": "E",
+    "toward": false
+   },
+   {
+    "text": "I have a few close friends rather than a very wide circle.",
+    "letter": "E",
+    "toward": false
+   },
+   {
+    "text": "A weekend with no plans with other people sounds boring to me.",
+    "letter": "E",
+    "toward": true
+   },
+   {
+    "text": "I think feelings are an important part of every decision.",
+    "letter": "T",
+    "toward": false
+   },
+   {
+    "text": "I constantly see new possibilities and what-if ideas.",
+    "letter": "N",
+    "toward": true
+   },
+   {
+    "text": "I often use comparisons and images to explain things.",
+    "letter": "N",
+    "toward": true
+   },
+   {
+    "text": "I like jobs with clear, visible results.",
+    "letter": "N",
+    "toward": false
+   },
+   {
+    "text": "I keep a calendar or planner and use it every day.",
+    "letter": "P",
+    "toward": false
+   },
+   {
+    "text": "Improving how things work now interests me more than imagining something new.",
+    "letter": "N",
+    "toward": false
+   },
+   {
+    "text": "I enjoy long stretches of time on my own.",
+    "letter": "E",
+    "toward": false
+   },
+   {
+    "text": "I like work that lets me come up with new ideas.",
+    "letter": "N",
+    "toward": true
+   },
+   {
+    "text": "I enjoy being in the middle of a lively group.",
+    "letter": "E",
+    "toward": true
+   },
+   {
+    "text": "I like to improvise instead of following a fixed plan.",
+    "letter": "P",
+    "toward": true
+   },
+   {
+    "text": "I rarely cry at films or books.",
+    "letter": "T",
+    "toward": true
+   },
+   {
+    "text": "When a friend has a problem, I usually suggest a solution.",
+    "letter": "T",
+    "toward": true
+   },
+   {
+    "text": "I learn best by doing and practising.",
+    "letter": "N",
+    "toward": false
+   },
+   {
+    "text": "I feel stressed when plans are left open.",
+    "letter": "P",
+    "toward": false
+   },
+   {
+    "text": "I notice changes in my surroundings quickly.",
+    "letter": "N",
+    "toward": false
+   },
+   {
+    "text": "At work, results matter more to me than team mood.",
+    "letter": "T",
+    "toward": true
+   },
+   {
+    "text": "I rarely make lists, or I lose them.",
+    "letter": "P",
+    "toward": true
+   },
+   {
+    "text": "I enjoy challenging rules that do not seem to make sense.",
+    "letter": "T",
+    "toward": true
+   },
+   {
+    "text": "I describe things in a plain, exact way.",
+    "letter": "N",
+    "toward": false
+   },
+   {
+    "text": "Starting new projects excites me more than finishing old ones.",
+    "letter": "P",
+    "toward": true
+   }
+  ],
+  "ISFJ": [
+   {
+    "text": "I remember small details about the people I care about.",
+    "letter": "S",
+    "toward": true
+   },
+   {
+    "text": "I prefer clear, step-by-step instructions.",
+    "letter": "S",
+    "toward": true
+   },
+   {
+    "text": "I remember facts and details well.",
+    "letter": "S",
+    "toward": true
+   },
+   {
+    "text": "I tend to work out what I think by talking about it.",
+    "letter": "I",
+    "toward": false
+   },
+   {
+    "text": "Big ideas interest me more than practical details.",
+    "letter": "S",
+    "toward": false
+   },
+   {
+    "text": "I remember the general meaning more than the exact details.",
+    "letter": "S",
+    "toward": false
+   },
+   {
+    "text": "I enjoy helping people feel good about themselves.",
+    "letter": "F",
+    "toward": true
+   },
+   {
+    "text": "I am often the first to say hello in a new group.",
+    "letter": "I",
+    "toward": false
+   },
+   {
+    "text": "I often put other people’s needs before my own.",
+    "letter": "F",
+    "toward": true
+   },
+   {
+    "text": "I like to know what I will be doing next week.",
+    "letter": "J",
+    "toward": true
+   },
+   {
+    "text": "I compare pros and cons before I decide.",
+    "letter": "F",
+    "toward": false
+   },
+   {
+    "text": "When a friend has a problem, I usually suggest a solution.",
+    "letter": "F",
+    "toward": false
+   },
+   {
+    "text": "I make decisions mostly with logic, even if people get upset.",
+    "letter": "F",
+    "toward": false
+   },
+   {
+    "text": "Criticism does not bother me much if it is fair.",
+    "letter": "F",
+    "toward": false
+   },
+   {
+    "text": "I keep most of my plans in my head, loosely.",
+    "letter": "J",
+    "toward": false
+   },
+   {
+    "text": "Criticism stays with me for a long time, even when it is fair.",
+    "letter": "F",
+    "toward": true
+   },
+   {
+    "text": "I like routines and knowing what to expect.",
+    "letter": "J",
+    "toward": true
+   },
+   {
+    "text": "I prefer texting to phone calls with most people.",
+    "letter": "I",
+    "toward": true
+   },
+   {
+    "text": "I rarely make lists, or I lose them.",
+    "letter": "J",
+    "toward": false
+   },
+   {
+    "text": "I think feelings are an important part of every decision.",
+    "letter": "F",
+    "toward": true
+   },
+   {
+    "text": "I enjoy surprises and last-minute changes of plan.",
+    "letter": "J",
+    "toward": false
+   },
+   {
+    "text": "I like using methods that already work well.",
+    "letter": "S",
+    "toward": true
+   },
+   {
+    "text": "Sudden changes of plan can be fun.",
+    "letter": "J",
+    "toward": false
+   },
+   {
+    "text": "I prefer one-to-one chats to big group conversations.",
+    "letter": "I",
+    "toward": true
+   },
+   {
+    "text": "I prefer a quiet evening with close friends to a big party.",
+    "letter": "I",
+    "toward": true
+   },
+   {
+    "text": "I like rules that make clear what is expected.",
+    "letter": "J",
+    "toward": true
+   },
+   {
+    "text": "I often trust a hunch even before I have the facts.",
+    "letter": "S",
+    "toward": false
+   },
+   {
+    "text": "I like busy places with music and people around.",
+    "letter": "I",
+    "toward": false
+   },
+   {
+    "text": "I feel energised after meeting lots of new people.",
+    "letter": "I",
+    "toward": false
+   },
+   {
+    "text": "I know lots of people from many different groups.",
+    "letter": "I",
+    "toward": false
+   },
+   {
+    "text": "I often do my best work close to the deadline.",
+    "letter": "J",
+    "toward": false
+   },
+   {
+    "text": "Unfinished jobs bother me until they are done.",
+    "letter": "J",
+    "toward": true
+   },
+   {
+    "text": "I feel responsible for making sure everyone is looked after.",
+    "letter": "F",
+    "toward": true
+   },
+   {
+    "text": "I usually wait for others to start a conversation.",
+    "letter": "I",
+    "toward": true
+   },
+   {
+    "text": "I trust methods that have worked well in the past.",
+    "letter": "S",
+    "toward": true
+   }
+  ],
+  "ENTJ": [
+   {
+    "text": "I naturally take charge when a group needs direction.",
+    "letter": "E",
+    "toward": true
+   },
+   {
+    "text": "I prefer clear, step-by-step instructions.",
+    "letter": "N",
+    "toward": false
+   },
+   {
+    "text": "I often use comparisons and images to explain things.",
+    "letter": "N",
+    "toward": true
+   },
+   {
+    "text": "I tend to work out what I think by talking about it.",
+    "letter": "E",
+    "toward": true
+   },
+   {
+    "text": "I would rather work behind the scenes than lead from the front.",
+    "letter": "E",
+    "toward": false
+   },
+   {
+    "text": "I like finding new and unusual ways of doing things.",
+    "letter": "N",
+    "toward": true
+   },
+   {
+    "text": "I keep my feelings and thoughts mostly to myself.",
+    "letter": "E",
+    "toward": false
+   },
+   {
+    "text": "After a party, I need a quiet day to recover.",
+    "letter": "E",
+    "toward": false
+   },
+   {
+    "text": "I make decisions based on logic and results, even when they are unpopular.",
+    "letter": "T",
+    "toward": true
+   },
+   {
+    "text": "I often miss small details because I am thinking about something else.",
+    "letter": "N",
+    "toward": true
+   },
+   {
+    "text": "Films and books often move me to tears.",
+    "letter": "T",
+    "toward": false
+   },
+   {
+    "text": "I prepare for exams or tasks step by step.",
+    "letter": "J",
+    "toward": true
+   },
+   {
+    "text": "Keeping everyone happy matters more to me than reaching the goal fast.",
+    "letter": "T",
+    "toward": false
+   },
+   {
+    "text": "I have a few close friends rather than a very wide circle.",
+    "letter": "E",
+    "toward": false
+   },
+   {
+    "text": "I can make a tough decision even if it upsets someone.",
+    "letter": "T",
+    "toward": true
+   },
+   {
+    "text": "I like a routine for my mornings and evenings.",
+    "letter": "J",
+    "toward": true
+   },
+   {
+    "text": "I like to set clear goals and deadlines, and stick to them.",
+    "letter": "J",
+    "toward": true
+   },
+   {
+    "text": "Criticism stays with me for a long time, even when it is fair.",
+    "letter": "T",
+    "toward": false
+   },
+   {
+    "text": "I rarely make lists, or I lose them.",
+    "letter": "J",
+    "toward": false
+   },
+   {
+    "text": "I am relaxed about time and often run a little late.",
+    "letter": "J",
+    "toward": false
+   },
+   {
+    "text": "I prefer to keep things flexible and decide as I go.",
+    "letter": "J",
+    "toward": false
+   },
+   {
+    "text": "I would rather read a practical guide than a book of ideas.",
+    "letter": "N",
+    "toward": false
+   },
+   {
+    "text": "I can easily spot weak points in someone’s argument.",
+    "letter": "T",
+    "toward": true
+   },
+   {
+    "text": "I finish one task before starting the next.",
+    "letter": "J",
+    "toward": true
+   },
+   {
+    "text": "I enjoy thinking about long-term strategy and where things should be in five years.",
+    "letter": "N",
+    "toward": true
+   },
+   {
+    "text": "People often say I am warm and caring.",
+    "letter": "T",
+    "toward": false
+   },
+   {
+    "text": "I enjoy a good debate, even a heated one.",
+    "letter": "T",
+    "toward": true
+   },
+   {
+    "text": "I tend to work in bursts when I feel inspired.",
+    "letter": "J",
+    "toward": false
+   },
+   {
+    "text": "I focus on what is happening today more than on future plans.",
+    "letter": "N",
+    "toward": false
+   },
+   {
+    "text": "I am down to earth and practical.",
+    "letter": "N",
+    "toward": false
+   },
+   {
+    "text": "I learn best by doing and practising.",
+    "letter": "N",
+    "toward": false
+   },
+   {
+    "text": "I share what I am thinking and feeling quite openly.",
+    "letter": "E",
+    "toward": true
+   },
+   {
+    "text": "I get energy from debating ideas with ambitious people.",
+    "letter": "E",
+    "toward": true
+   },
+   {
+    "text": "I rarely cry at films or books.",
+    "letter": "T",
+    "toward": true
+   },
+   {
+    "text": "Inefficiency frustrates me, and I usually see how to fix it.",
+    "letter": "J",
+    "toward": true
+   }
+  ],
+  "ESTJ": [
+   {
+    "text": "I like to organise people and make sure the job gets done.",
+    "letter": "E",
+    "toward": true
+   },
+   {
+    "text": "I would rather read a practical guide than a book of ideas.",
+    "letter": "S",
+    "toward": true
+   },
+   {
+    "text": "I like to know what I will be doing next week.",
+    "letter": "J",
+    "toward": true
+   },
+   {
+    "text": "I talk to strangers easily, for example in a queue or at a party.",
+    "letter": "E",
+    "toward": true
+   },
+   {
+    "text": "I prefer to work quietly on my own rather than coordinate others.",
+    "letter": "E",
+    "toward": false
+   },
+   {
+    "text": "I usually wait for others to start a conversation.",
+    "letter": "E",
+    "toward": false
+   },
+   {
+    "text": "I notice patterns and links that others do not see.",
+    "letter": "S",
+    "toward": false
+   },
+   {
+    "text": "I can happily leave a job unfinished for a while.",
+    "letter": "J",
+    "toward": false
+   },
+   {
+    "text": "I trust proven methods more than new, untested ideas.",
+    "letter": "S",
+    "toward": true
+   },
+   {
+    "text": "After a party, I need a quiet day to recover.",
+    "letter": "E",
+    "toward": false
+   },
+   {
+    "text": "I jump straight into new situations and meet people quickly.",
+    "letter": "E",
+    "toward": true
+   },
+   {
+    "text": "Sudden changes of plan can be fun.",
+    "letter": "J",
+    "toward": false
+   },
+   {
+    "text": "I am more interested in future possibilities than in how things are done now.",
+    "letter": "S",
+    "toward": false
+   },
+   {
+    "text": "I share what I am thinking and feeling quite openly.",
+    "letter": "E",
+    "toward": true
+   },
+   {
+    "text": "I love imagining how the world could be completely different.",
+    "letter": "S",
+    "toward": false
+   },
+   {
+    "text": "I tend to work in bursts when I feel inspired.",
+    "letter": "J",
+    "toward": false
+   },
+   {
+    "text": "I make decisions with facts and logic, not feelings.",
+    "letter": "T",
+    "toward": true
+   },
+   {
+    "text": "At work, results matter more to me than team mood.",
+    "letter": "T",
+    "toward": true
+   },
+   {
+    "text": "Fairness means thinking about each person’s situation.",
+    "letter": "T",
+    "toward": false
+   },
+   {
+    "text": "Fairness means the same rules for everyone.",
+    "letter": "T",
+    "toward": true
+   },
+   {
+    "text": "I would bend a rule if it kept the peace in a group.",
+    "letter": "T",
+    "toward": false
+   },
+   {
+    "text": "I judge an idea by how it fits my values.",
+    "letter": "T",
+    "toward": false
+   },
+   {
+    "text": "When a friend has a problem, I usually listen and comfort them first.",
+    "letter": "T",
+    "toward": false
+   },
+   {
+    "text": "My room or desk is usually tidy and organised.",
+    "letter": "J",
+    "toward": true
+   },
+   {
+    "text": "I like clear rules, schedules and finished tasks.",
+    "letter": "J",
+    "toward": true
+   },
+   {
+    "text": "I make lists and follow them.",
+    "letter": "J",
+    "toward": true
+   },
+   {
+    "text": "People sometimes describe me as quiet or reserved.",
+    "letter": "E",
+    "toward": false
+   },
+   {
+    "text": "I enjoy talking about ideas, theories and what could happen.",
+    "letter": "S",
+    "toward": false
+   },
+   {
+    "text": "Last-minute changes of plan rarely bother me.",
+    "letter": "J",
+    "toward": false
+   },
+   {
+    "text": "I prefer clear, step-by-step instructions.",
+    "letter": "S",
+    "toward": true
+   },
+   {
+    "text": "Unfinished jobs bother me until they are done.",
+    "letter": "J",
+    "toward": true
+   },
+   {
+    "text": "I tend to work out what I think by talking about it.",
+    "letter": "E",
+    "toward": true
+   },
+   {
+    "text": "I say exactly what I think, even if it is blunt.",
+    "letter": "T",
+    "toward": true
+   },
+   {
+    "text": "People sometimes say I seem cool or detached.",
+    "letter": "T",
+    "toward": true
+   },
+   {
+    "text": "I keep track of practical details that others forget.",
+    "letter": "S",
+    "toward": true
+   }
+  ],
+  "ISTJ": [
+   {
+    "text": "I prefer to work on my own, at my own steady pace.",
+    "letter": "I",
+    "toward": true
+   },
+   {
+    "text": "I keep my feelings and thoughts mostly to myself.",
+    "letter": "I",
+    "toward": true
+   },
+   {
+    "text": "I have a few close friends rather than a very wide circle.",
+    "letter": "I",
+    "toward": true
+   },
+   {
+    "text": "Criticism stays with me for a long time, even when it is fair.",
+    "letter": "T",
+    "toward": false
+   },
+   {
+    "text": "I feel energised after a day full of people and conversation.",
+    "letter": "I",
+    "toward": false
+   },
+   {
+    "text": "Criticism does not bother me much if it is fair.",
+    "letter": "T",
+    "toward": true
+   },
+   {
+    "text": "I learn best by doing and practising.",
+    "letter": "S",
+    "toward": true
+   },
+   {
+    "text": "I jump straight into new situations and meet people quickly.",
+    "letter": "I",
+    "toward": false
+   },
+   {
+    "text": "I rely on facts and past experience more than hunches.",
+    "letter": "S",
+    "toward": true
+   },
+   {
+    "text": "I like to decide quickly and move on.",
+    "letter": "J",
+    "toward": true
+   },
+   {
+    "text": "I can easily tell when someone is upset, even if they hide it.",
+    "letter": "T",
+    "toward": false
+   },
+   {
+    "text": "I like rules that make clear what is expected.",
+    "letter": "J",
+    "toward": true
+   },
+   {
+    "text": "I enjoy imagining new ways of doing things more than following proven ones.",
+    "letter": "S",
+    "toward": false
+   },
+   {
+    "text": "I enjoy talking about real events and experiences.",
+    "letter": "S",
+    "toward": true
+   },
+   {
+    "text": "I share what I am thinking and feeling quite openly.",
+    "letter": "I",
+    "toward": false
+   },
+   {
+    "text": "After a party, I need a quiet day to recover.",
+    "letter": "I",
+    "toward": true
+   },
+   {
+    "text": "I make decisions with logic, even when they feel hard.",
+    "letter": "T",
+    "toward": true
+   },
+   {
+    "text": "I often do my best work close to the deadline.",
+    "letter": "J",
+    "toward": false
+   },
+   {
+    "text": "I can happily leave a job unfinished for a while.",
+    "letter": "J",
+    "toward": false
+   },
+   {
+    "text": "I judge an idea by whether it is logical.",
+    "letter": "T",
+    "toward": true
+   },
+   {
+    "text": "I often decide based on how others will feel.",
+    "letter": "T",
+    "toward": false
+   },
+   {
+    "text": "I enjoy long stretches of time on my own.",
+    "letter": "I",
+    "toward": true
+   },
+   {
+    "text": "I notice patterns and links that others do not see.",
+    "letter": "S",
+    "toward": false
+   },
+   {
+    "text": "I care a lot about keeping a good atmosphere.",
+    "letter": "T",
+    "toward": false
+   },
+   {
+    "text": "When I make a promise, I keep it, on time and properly.",
+    "letter": "J",
+    "toward": true
+   },
+   {
+    "text": "I compare pros and cons before I decide.",
+    "letter": "T",
+    "toward": true
+   },
+   {
+    "text": "I enjoy a good debate, even a heated one.",
+    "letter": "T",
+    "toward": true
+   },
+   {
+    "text": "I focus on what is happening now rather than on the future.",
+    "letter": "S",
+    "toward": true
+   },
+   {
+    "text": "I like to leave plans open in case something better turns up.",
+    "letter": "J",
+    "toward": false
+   },
+   {
+    "text": "I prefer to travel without a fixed plan.",
+    "letter": "J",
+    "toward": false
+   },
+   {
+    "text": "I often miss small details because I am thinking about something else.",
+    "letter": "S",
+    "toward": false
+   },
+   {
+    "text": "Sudden changes of plan make me uncomfortable.",
+    "letter": "J",
+    "toward": true
+   },
+   {
+    "text": "I notice small mistakes that other people miss.",
+    "letter": "S",
+    "toward": true
+   },
+   {
+    "text": "I know lots of people from many different groups.",
+    "letter": "I",
+    "toward": false
+   },
+   {
+    "text": "I feel uneasy when things are disorganised.",
+    "letter": "J",
+    "toward": true
+   }
+  ],
+  "ESFJ": [
+   {
+    "text": "I love bringing people together and making them feel welcome.",
+    "letter": "E",
+    "toward": true
+   },
+   {
+    "text": "I like to watch a new situation for a while before joining in.",
+    "letter": "E",
+    "toward": false
+   },
+   {
+    "text": "Fairness means thinking about each person’s situation.",
+    "letter": "F",
+    "toward": true
+   },
+   {
+    "text": "People often describe me as outgoing or talkative.",
+    "letter": "E",
+    "toward": true
+   },
+   {
+    "text": "I would rather spend a free evening alone than with friends.",
+    "letter": "E",
+    "toward": false
+   },
+   {
+    "text": "I prefer to keep feelings out of important decisions.",
+    "letter": "F",
+    "toward": false
+   },
+   {
+    "text": "I like busy places with music and people around.",
+    "letter": "E",
+    "toward": true
+   },
+   {
+    "text": "Sudden changes of plan make me uncomfortable.",
+    "letter": "J",
+    "toward": true
+   },
+   {
+    "text": "I notice how people feel and try to help.",
+    "letter": "F",
+    "toward": true
+   },
+   {
+    "text": "Fairness means the same rules for everyone.",
+    "letter": "F",
+    "toward": false
+   },
+   {
+    "text": "A weekend with no plans with other people sounds relaxing to me.",
+    "letter": "E",
+    "toward": false
+   },
+   {
+    "text": "I often think about the future and what might be possible.",
+    "letter": "S",
+    "toward": false
+   },
+   {
+    "text": "I care more about being right than about keeping people happy.",
+    "letter": "F",
+    "toward": false
+   },
+   {
+    "text": "I like to know what I will be doing next week.",
+    "letter": "J",
+    "toward": true
+   },
+   {
+    "text": "I prefer one-to-one chats to big group conversations.",
+    "letter": "E",
+    "toward": false
+   },
+   {
+    "text": "I notice patterns and links that others do not see.",
+    "letter": "S",
+    "toward": false
+   },
+   {
+    "text": "I remember birthdays, favourite foods and other little details about people.",
+    "letter": "S",
+    "toward": true
+   },
+   {
+    "text": "I am down to earth and practical.",
+    "letter": "S",
+    "toward": true
+   },
+   {
+    "text": "I keep my feelings and thoughts mostly to myself.",
+    "letter": "E",
+    "toward": false
+   },
+   {
+    "text": "I often use comparisons and images to explain things.",
+    "letter": "S",
+    "toward": false
+   },
+   {
+    "text": "I am more interested in abstract ideas than in practical, everyday things.",
+    "letter": "S",
+    "toward": false
+   },
+   {
+    "text": "I enjoy talking about ideas, theories and what could happen.",
+    "letter": "S",
+    "toward": false
+   },
+   {
+    "text": "I tend to work in bursts when I feel inspired.",
+    "letter": "J",
+    "toward": false
+   },
+   {
+    "text": "I focus on what is happening now rather than on the future.",
+    "letter": "S",
+    "toward": true
+   },
+   {
+    "text": "I like plans to be made early and kept.",
+    "letter": "J",
+    "toward": true
+   },
+   {
+    "text": "I learn best by doing and practising.",
+    "letter": "S",
+    "toward": true
+   },
+   {
+    "text": "I often do my best work close to the deadline.",
+    "letter": "J",
+    "toward": false
+   },
+   {
+    "text": "I prefer to delay decisions until I have to make them.",
+    "letter": "J",
+    "toward": false
+   },
+   {
+    "text": "I enjoy leaving the weekend completely unplanned.",
+    "letter": "J",
+    "toward": false
+   },
+   {
+    "text": "I would rather be tactful than bluntly honest.",
+    "letter": "F",
+    "toward": true
+   },
+   {
+    "text": "I like to keep next week open and see what comes up.",
+    "letter": "J",
+    "toward": false
+   },
+   {
+    "text": "I feel relieved once a decision is made.",
+    "letter": "J",
+    "toward": true
+   },
+   {
+    "text": "Conflict in a group upsets me, and I try to smooth it over.",
+    "letter": "F",
+    "toward": true
+   },
+   {
+    "text": "I would rather call or meet someone than send a long message.",
+    "letter": "E",
+    "toward": true
+   },
+   {
+    "text": "I feel happiest when everyone around me is looked after.",
+    "letter": "F",
+    "toward": true
+   }
+  ],
+  "ENFJ": [
+   {
+    "text": "I enjoy encouraging people and helping them grow.",
+    "letter": "F",
+    "toward": true
+   },
+   {
+    "text": "I care a lot about keeping a good atmosphere.",
+    "letter": "F",
+    "toward": true
+   },
+   {
+    "text": "I like to keep next week open and see what comes up.",
+    "letter": "J",
+    "toward": false
+   },
+   {
+    "text": "I trust what I can see and test for myself.",
+    "letter": "N",
+    "toward": false
+   },
+   {
+    "text": "I make choices based on logic, even if people get hurt.",
+    "letter": "F",
+    "toward": false
+   },
+   {
+    "text": "A weekend with no plans with other people sounds boring to me.",
+    "letter": "E",
+    "toward": true
+   },
+   {
+    "text": "I prefer clear, step-by-step instructions.",
+    "letter": "N",
+    "toward": false
+   },
+   {
+    "text": "I learn best by doing and practising.",
+    "letter": "N",
+    "toward": false
+   },
+   {
+    "text": "I feel energised by leading or speaking to a group.",
+    "letter": "E",
+    "toward": true
+   },
+   {
+    "text": "Films and books often move me to tears.",
+    "letter": "F",
+    "toward": true
+   },
+   {
+    "text": "I focus on what is happening now rather than on the future.",
+    "letter": "N",
+    "toward": false
+   },
+   {
+    "text": "My room or desk is often a creative mess.",
+    "letter": "J",
+    "toward": false
+   },
+   {
+    "text": "I prefer to stay in the background in group situations.",
+    "letter": "E",
+    "toward": false
+   },
+   {
+    "text": "I like to watch a new situation for a while before joining in.",
+    "letter": "E",
+    "toward": false
+   },
+   {
+    "text": "Fairness means the same rules for everyone.",
+    "letter": "F",
+    "toward": false
+   },
+   {
+    "text": "I am often lost in my own thoughts and ideas.",
+    "letter": "N",
+    "toward": true
+   },
+   {
+    "text": "I often think about people’s potential and who they could become.",
+    "letter": "N",
+    "toward": true
+   },
+   {
+    "text": "I often miss small details because I am thinking about something else.",
+    "letter": "N",
+    "toward": true
+   },
+   {
+    "text": "I usually wait for others to start a conversation.",
+    "letter": "E",
+    "toward": false
+   },
+   {
+    "text": "I keep most of my plans in my head, loosely.",
+    "letter": "J",
+    "toward": false
+   },
+   {
+    "text": "I focus on practical facts more than on possibilities.",
+    "letter": "N",
+    "toward": false
+   },
+   {
+    "text": "I rarely cry at films or books.",
+    "letter": "F",
+    "toward": false
+   },
+   {
+    "text": "Sudden changes of plan make me uncomfortable.",
+    "letter": "J",
+    "toward": true
+   },
+   {
+    "text": "I like work that lets me come up with new ideas.",
+    "letter": "N",
+    "toward": true
+   },
+   {
+    "text": "I like to have a clear plan and help everyone follow it.",
+    "letter": "J",
+    "toward": true
+   },
+   {
+    "text": "I find it very hard to make a decision that will hurt someone.",
+    "letter": "F",
+    "toward": true
+   },
+   {
+    "text": "I like a routine for my mornings and evenings.",
+    "letter": "J",
+    "toward": true
+   },
+   {
+    "text": "I work best when I can bounce ideas off other people.",
+    "letter": "E",
+    "toward": true
+   },
+   {
+    "text": "I prefer to go with the flow rather than organise things.",
+    "letter": "J",
+    "toward": false
+   },
+   {
+    "text": "I can make a tough decision even if it upsets someone.",
+    "letter": "F",
+    "toward": false
+   },
+   {
+    "text": "I prefer one-to-one chats to big group conversations.",
+    "letter": "E",
+    "toward": false
+   },
+   {
+    "text": "I keep a calendar or planner and use it every day.",
+    "letter": "J",
+    "toward": true
+   },
+   {
+    "text": "I can usually sense the mood in a room straight away.",
+    "letter": "F",
+    "toward": true
+   },
+   {
+    "text": "Sudden changes of plan can be fun.",
+    "letter": "J",
+    "toward": false
+   },
+   {
+    "text": "I am often the one who organises group plans.",
+    "letter": "E",
+    "toward": true
+   }
+  ],
+  "ISTP": [
+   {
+    "text": "I like to figure things out by taking them apart or trying them myself.",
+    "letter": "S",
+    "toward": true
+   },
+   {
+    "text": "I often miss small details because I am thinking about something else.",
+    "letter": "S",
+    "toward": false
+   },
+   {
+    "text": "If something is not broken, I see no need to change it.",
+    "letter": "S",
+    "toward": true
+   },
+   {
+    "text": "I would rather spend a free evening at home than at a busy event.",
+    "letter": "I",
+    "toward": true
+   },
+   {
+    "text": "I prefer thinking about theories to working with my hands.",
+    "letter": "S",
+    "toward": false
+   },
+   {
+    "text": "I prefer to understand the big idea and work out the steps myself.",
+    "letter": "S",
+    "toward": false
+   },
+   {
+    "text": "I feel drained after a long day of meetings or socialising.",
+    "letter": "I",
+    "toward": true
+   },
+   {
+    "text": "Fairness means the same rules for everyone.",
+    "letter": "T",
+    "toward": true
+   },
+   {
+    "text": "I stay calm and logical when something goes wrong.",
+    "letter": "T",
+    "toward": true
+   },
+   {
+    "text": "I often think things through fully before I say them out loud.",
+    "letter": "I",
+    "toward": true
+   },
+   {
+    "text": "I like jobs with clear, visible results.",
+    "letter": "S",
+    "toward": true
+   },
+   {
+    "text": "Criticism stays with me for a long time, even when it is fair.",
+    "letter": "T",
+    "toward": false
+   },
+   {
+    "text": "I make decisions mostly based on how people will feel.",
+    "letter": "T",
+    "toward": false
+   },
+   {
+    "text": "I share what I am thinking and feeling quite openly.",
+    "letter": "I",
+    "toward": false
+   },
+   {
+    "text": "Fairness means thinking about each person’s situation.",
+    "letter": "T",
+    "toward": false
+   },
+   {
+    "text": "I keep a calendar or planner and use it every day.",
+    "letter": "P",
+    "toward": false
+   },
+   {
+    "text": "I like to keep my options open and decide in the moment.",
+    "letter": "P",
+    "toward": true
+   },
+   {
+    "text": "At work, results matter more to me than team mood.",
+    "letter": "T",
+    "toward": true
+   },
+   {
+    "text": "I often think about the future and what might be possible.",
+    "letter": "S",
+    "toward": false
+   },
+   {
+    "text": "I prefer to travel without a fixed plan.",
+    "letter": "P",
+    "toward": true
+   },
+   {
+    "text": "I feel best when every day is planned in advance.",
+    "letter": "P",
+    "toward": false
+   },
+   {
+    "text": "Films and books often move me to tears.",
+    "letter": "T",
+    "toward": false
+   },
+   {
+    "text": "People often describe me as outgoing or talkative.",
+    "letter": "I",
+    "toward": false
+   },
+   {
+    "text": "I enjoy being in the middle of a lively group.",
+    "letter": "I",
+    "toward": false
+   },
+   {
+    "text": "I enjoy time alone to work on my own projects.",
+    "letter": "I",
+    "toward": true
+   },
+   {
+    "text": "I can easily spot weak points in someone’s argument.",
+    "letter": "T",
+    "toward": true
+   },
+   {
+    "text": "I prepare for exams or tasks step by step.",
+    "letter": "P",
+    "toward": false
+   },
+   {
+    "text": "I can make a tough decision even if it upsets someone.",
+    "letter": "T",
+    "toward": true
+   },
+   {
+    "text": "I get energy from big social events.",
+    "letter": "I",
+    "toward": false
+   },
+   {
+    "text": "I rarely make lists, or I lose them.",
+    "letter": "P",
+    "toward": true
+   },
+   {
+    "text": "I like to finish my work well before the deadline.",
+    "letter": "P",
+    "toward": false
+   },
+   {
+    "text": "A weekend with no plans with other people sounds boring to me.",
+    "letter": "I",
+    "toward": false
+   },
+   {
+    "text": "I would rather act than talk about a problem for too long.",
+    "letter": "S",
+    "toward": true
+   },
+   {
+    "text": "Sudden changes of plan can be fun.",
+    "letter": "P",
+    "toward": true
+   },
+   {
+    "text": "Rules that do not make practical sense annoy me.",
+    "letter": "P",
+    "toward": true
+   }
+  ],
+  "ISFP": [
+   {
+    "text": "I follow my own values, even if others disagree.",
+    "letter": "F",
+    "toward": true
+   },
+   {
+    "text": "I remember the general meaning more than the exact details.",
+    "letter": "S",
+    "toward": false
+   },
+   {
+    "text": "I know lots of people from many different groups.",
+    "letter": "I",
+    "toward": false
+   },
+   {
+    "text": "I like finding new and unusual ways of doing things.",
+    "letter": "S",
+    "toward": false
+   },
+   {
+    "text": "I choose the logical option even when it does not feel right.",
+    "letter": "F",
+    "toward": false
+   },
+   {
+    "text": "I enjoy a good debate, even a heated one.",
+    "letter": "F",
+    "toward": false
+   },
+   {
+    "text": "I often use comparisons and images to explain things.",
+    "letter": "S",
+    "toward": false
+   },
+   {
+    "text": "I enjoy being in the middle of a lively group.",
+    "letter": "I",
+    "toward": false
+   },
+   {
+    "text": "I enjoy colours, music, nature and other things I can see, hear or touch.",
+    "letter": "S",
+    "toward": true
+   },
+   {
+    "text": "I like to finish my work well before the deadline.",
+    "letter": "P",
+    "toward": false
+   },
+   {
+    "text": "I rarely make lists, or I lose them.",
+    "letter": "P",
+    "toward": true
+   },
+   {
+    "text": "I like to keep next week open and see what comes up.",
+    "letter": "P",
+    "toward": true
+   },
+   {
+    "text": "I prefer abstract ideas to real, hands-on experiences.",
+    "letter": "S",
+    "toward": false
+   },
+   {
+    "text": "I like to decide quickly and move on.",
+    "letter": "P",
+    "toward": false
+   },
+   {
+    "text": "People often describe me as outgoing or talkative.",
+    "letter": "I",
+    "toward": false
+   },
+   {
+    "text": "I often think things through fully before I say them out loud.",
+    "letter": "I",
+    "toward": true
+   },
+   {
+    "text": "I like to keep plans loose and follow my mood.",
+    "letter": "P",
+    "toward": true
+   },
+   {
+    "text": "I go with what feels right when I decide.",
+    "letter": "F",
+    "toward": true
+   },
+   {
+    "text": "I keep my feelings and thoughts mostly to myself.",
+    "letter": "I",
+    "toward": true
+   },
+   {
+    "text": "Sudden changes of plan can be fun.",
+    "letter": "P",
+    "toward": true
+   },
+   {
+    "text": "I feel uneasy without a clear schedule.",
+    "letter": "P",
+    "toward": false
+   },
+   {
+    "text": "I often think about the future and what might be possible.",
+    "letter": "S",
+    "toward": false
+   },
+   {
+    "text": "I tend to work out what I think by talking about it.",
+    "letter": "I",
+    "toward": false
+   },
+   {
+    "text": "Criticism stays with me for a long time, even when it is fair.",
+    "letter": "F",
+    "toward": true
+   },
+   {
+    "text": "I need quiet time alone to recharge.",
+    "letter": "I",
+    "toward": true
+   },
+   {
+    "text": "Sudden changes of plan make me uncomfortable.",
+    "letter": "P",
+    "toward": false
+   },
+   {
+    "text": "People sometimes say I seem cool or detached.",
+    "letter": "F",
+    "toward": false
+   },
+   {
+    "text": "I remember facts and details well.",
+    "letter": "S",
+    "toward": true
+   },
+   {
+    "text": "I love being the centre of attention.",
+    "letter": "I",
+    "toward": false
+   },
+   {
+    "text": "I prefer clear, step-by-step instructions.",
+    "letter": "S",
+    "toward": true
+   },
+   {
+    "text": "I rarely cry at films or books.",
+    "letter": "F",
+    "toward": false
+   },
+   {
+    "text": "I like to watch a new situation for a while before joining in.",
+    "letter": "I",
+    "toward": true
+   },
+   {
+    "text": "I express my feelings better through what I make or do than through words.",
+    "letter": "F",
+    "toward": true
+   },
+   {
+    "text": "I trust what I can see and test for myself.",
+    "letter": "S",
+    "toward": true
+   },
+   {
+    "text": "I enjoy trying new experiences on the spot.",
+    "letter": "P",
+    "toward": true
+   }
+  ],
+  "ESTP": [
+   {
+    "text": "I love action and would rather try something than talk about it.",
+    "letter": "S",
+    "toward": true
+   },
+   {
+    "text": "I would rather read a practical guide than a book of ideas.",
+    "letter": "S",
+    "toward": true
+   },
+   {
+    "text": "I like to keep looking for more options before I decide.",
+    "letter": "P",
+    "toward": true
+   },
+   {
+    "text": "I make lists and follow them.",
+    "letter": "P",
+    "toward": false
+   },
+   {
+    "text": "I prefer planning for the future to enjoying the present moment.",
+    "letter": "S",
+    "toward": false
+   },
+   {
+    "text": "I often trust a hunch even before I have the facts.",
+    "letter": "S",
+    "toward": false
+   },
+   {
+    "text": "I like to watch a new situation for a while before joining in.",
+    "letter": "E",
+    "toward": false
+   },
+   {
+    "text": "I like rules that make clear what is expected.",
+    "letter": "P",
+    "toward": false
+   },
+   {
+    "text": "I feel energised in busy, lively places full of people.",
+    "letter": "E",
+    "toward": true
+   },
+   {
+    "text": "I tend to work out what I think by talking about it.",
+    "letter": "E",
+    "toward": true
+   },
+   {
+    "text": "I like to know what I will be doing next week.",
+    "letter": "P",
+    "toward": false
+   },
+   {
+    "text": "People often describe me as outgoing or talkative.",
+    "letter": "E",
+    "toward": true
+   },
+   {
+    "text": "I would rather spend the evening quietly alone.",
+    "letter": "E",
+    "toward": false
+   },
+   {
+    "text": "I try to avoid arguments whenever I can.",
+    "letter": "T",
+    "toward": false
+   },
+   {
+    "text": "I enjoy talking about ideas, theories and what could happen.",
+    "letter": "S",
+    "toward": false
+   },
+   {
+    "text": "Criticism does not bother me much if it is fair.",
+    "letter": "T",
+    "toward": true
+   },
+   {
+    "text": "I make quick decisions based on facts and logic.",
+    "letter": "T",
+    "toward": true
+   },
+   {
+    "text": "I work best when I can bounce ideas off other people.",
+    "letter": "E",
+    "toward": true
+   },
+   {
+    "text": "When a friend has a problem, I usually suggest a solution.",
+    "letter": "T",
+    "toward": true
+   },
+   {
+    "text": "I share what I am thinking and feeling quite openly.",
+    "letter": "E",
+    "toward": true
+   },
+   {
+    "text": "I usually decide based on how everyone will feel.",
+    "letter": "T",
+    "toward": false
+   },
+   {
+    "text": "I think dreams about the far future are a bit unrealistic.",
+    "letter": "S",
+    "toward": true
+   },
+   {
+    "text": "I enjoy long stretches of time on my own.",
+    "letter": "E",
+    "toward": false
+   },
+   {
+    "text": "I remember the general meaning more than the exact details.",
+    "letter": "S",
+    "toward": false
+   },
+   {
+    "text": "I like to improvise and change plans as things happen.",
+    "letter": "P",
+    "toward": true
+   },
+   {
+    "text": "I would rather be honest than tactful.",
+    "letter": "T",
+    "toward": true
+   },
+   {
+    "text": "Fairness means thinking about each person’s situation.",
+    "letter": "T",
+    "toward": false
+   },
+   {
+    "text": "I can happily leave a job unfinished for a while.",
+    "letter": "P",
+    "toward": true
+   },
+   {
+    "text": "I prefer to know exactly what will happen and when.",
+    "letter": "P",
+    "toward": false
+   },
+   {
+    "text": "I prefer to keep feelings out of important decisions.",
+    "letter": "T",
+    "toward": true
+   },
+   {
+    "text": "I would rather spend a free evening at home than at a busy event.",
+    "letter": "E",
+    "toward": false
+   },
+   {
+    "text": "At work, a friendly team matters as much to me as results.",
+    "letter": "T",
+    "toward": false
+   },
+   {
+    "text": "I enjoy taking risks if the reward is exciting.",
+    "letter": "P",
+    "toward": true
+   },
+   {
+    "text": "My room or desk is often a creative mess.",
+    "letter": "P",
+    "toward": true
+   },
+   {
+    "text": "I notice small details around me that other people miss.",
+    "letter": "S",
+    "toward": true
+   }
+  ],
+  "ESFP": [
+   {
+    "text": "I love being around people and making them laugh.",
+    "letter": "E",
+    "toward": true
+   },
+   {
+    "text": "I like finding new and unusual ways of doing things.",
+    "letter": "S",
+    "toward": false
+   },
+   {
+    "text": "I like a routine for my mornings and evenings.",
+    "letter": "P",
+    "toward": false
+   },
+   {
+    "text": "I find it very hard to make a decision that will hurt someone.",
+    "letter": "F",
+    "toward": true
+   },
+   {
+    "text": "I usually prefer a quiet night in to going out.",
+    "letter": "E",
+    "toward": false
+   },
+   {
+    "text": "Criticism does not bother me much if it is fair.",
+    "letter": "F",
+    "toward": false
+   },
+   {
+    "text": "My room or desk is usually tidy and organised.",
+    "letter": "P",
+    "toward": false
+   },
+   {
+    "text": "I often miss small details because I am thinking about something else.",
+    "letter": "S",
+    "toward": false
+   },
+   {
+    "text": "I enjoy good food, music, fashion and fun experiences.",
+    "letter": "S",
+    "toward": true
+   },
+   {
+    "text": "I notice changes in my surroundings quickly.",
+    "letter": "S",
+    "toward": true
+   },
+   {
+    "text": "I am down to earth and practical.",
+    "letter": "S",
+    "toward": true
+   },
+   {
+    "text": "Fairness means thinking about each person’s situation.",
+    "letter": "F",
+    "toward": true
+   },
+   {
+    "text": "I am more interested in big theories than in real, everyday life.",
+    "letter": "S",
+    "toward": false
+   },
+   {
+    "text": "I like to keep next week open and see what comes up.",
+    "letter": "P",
+    "toward": true
+   },
+   {
+    "text": "I would rather spend a free evening at home than at a busy event.",
+    "letter": "E",
+    "toward": false
+   },
+   {
+    "text": "I notice patterns and links that others do not see.",
+    "letter": "S",
+    "toward": false
+   },
+   {
+    "text": "I care a lot about how the people around me feel.",
+    "letter": "F",
+    "toward": true
+   },
+   {
+    "text": "At work, a friendly team matters as much to me as results.",
+    "letter": "F",
+    "toward": true
+   },
+   {
+    "text": "I am often the first to say hello in a new group.",
+    "letter": "E",
+    "toward": true
+   },
+   {
+    "text": "I feel drained after a long day of meetings or socialising.",
+    "letter": "E",
+    "toward": false
+   },
+   {
+    "text": "Being logical matters more to me than being kind.",
+    "letter": "F",
+    "toward": false
+   },
+   {
+    "text": "At work, results matter more to me than team mood.",
+    "letter": "F",
+    "toward": false
+   },
+   {
+    "text": "Sudden changes of plan make me uncomfortable.",
+    "letter": "P",
+    "toward": false
+   },
+   {
+    "text": "I prefer clear, step-by-step instructions.",
+    "letter": "S",
+    "toward": true
+   },
+   {
+    "text": "I like to keep things spontaneous and see what happens.",
+    "letter": "P",
+    "toward": true
+   },
+   {
+    "text": "I usually wait for others to start a conversation.",
+    "letter": "E",
+    "toward": false
+   },
+   {
+    "text": "I can make a tough decision even if it upsets someone.",
+    "letter": "F",
+    "toward": false
+   },
+   {
+    "text": "When a friend has a problem, I usually listen and comfort them first.",
+    "letter": "F",
+    "toward": true
+   },
+   {
+    "text": "I feel stressed without a clear plan.",
+    "letter": "P",
+    "toward": false
+   },
+   {
+    "text": "I jump straight into new situations and meet people quickly.",
+    "letter": "E",
+    "toward": true
+   },
+   {
+    "text": "Sudden changes of plan can be fun.",
+    "letter": "P",
+    "toward": true
+   },
+   {
+    "text": "I like to finish my work well before the deadline.",
+    "letter": "P",
+    "toward": false
+   },
+   {
+    "text": "I am often the one who gets everyone dancing or joining in.",
+    "letter": "E",
+    "toward": true
+   },
+   {
+    "text": "I prefer to delay decisions until I have to make them.",
+    "letter": "P",
+    "toward": true
+   },
+   {
+    "text": "I live in the moment more than I worry about the future.",
+    "letter": "S",
+    "toward": true
+   }
+  ]
+ }
+}

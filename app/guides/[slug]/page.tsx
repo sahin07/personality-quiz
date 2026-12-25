@@ -7,6 +7,9 @@ import site from "@/data/site.json";
 import { pageMeta } from "@/lib/meta";
 import { guides, playable, siteUrl } from "@/lib/content";
 import { guideArticles } from "@/lib/guide-articles";
+import TypeCheck, { type CheckItem } from "@/components/TypeCheck";
+import typeChecks from "@/data/type-checks.json";
+import { typesTest } from "@/lib/scale";
 import { Part, Text } from "@/components/Article";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -32,6 +35,9 @@ export default async function GuidePage({ params }: Props) {
 
   const path = `/guides/${guide.slug}/`;
   const long = guideArticles[guide.slug];
+  // Type guides with a quick check: /guides/what-does-intj-mean/ -> INTJ
+  const checkCode = guide.slug.match(/^what-does-([a-z]{4})-mean$/)?.[1].toUpperCase();
+  const checkItems = checkCode ? (typeChecks.types as Record<string, CheckItem[]>)[checkCode] : undefined;
   const date = (d: string) => new Date(d + "T00:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
 
   return (
@@ -56,10 +62,12 @@ export default async function GuidePage({ params }: Props) {
           <div className="long-read">
             <p className="note">By the {site.name} editorial team. Updated <time dateTime={long.updated}>{date(long.updated)}</time>.</p>
             <p className="lead"><Text text={long.lead} /></p>
-            {quiz && <Link className="button" href={`/${quiz.quiz}`}>Take the free {quiz.title}</Link>}
+            {quiz && !checkItems && <Link className="button" href={`/${quiz.quiz}`}>Take the free {quiz.title}</Link>}
+            {checkItems && checkCode && <TypeCheck code={checkCode} name={typesTest.types.find((t) => t.code === checkCode)?.name ?? checkCode} art={(typeChecks.art as Record<string, string>)[checkCode]} items={checkItems} guides={guides.map((g) => g.slug)} url={siteUrl + path} />}
+            {quiz && checkItems && <Link className="button" href={`/${quiz.quiz}`}>Take the free {quiz.title}</Link>}
             <nav className="frame toc" aria-label="In this guide">
               <h2>In this guide</h2>
-              <ol>{long.sections.map((s) => <li key={s.id}><a href={`#${s.id}`}>{s.heading}</a></li>)}</ol>
+              <ol>{checkItems && <li><a href="#quick-check">Am I an {checkCode}? Quick check</a></li>}{long.sections.map((s) => <li key={s.id}><a href={`#${s.id}`}>{s.heading}</a></li>)}</ol>
             </nav>
             {long.sections.map((s) => (
               <section key={s.id} id={s.id} aria-labelledby={`${s.id}-h`}>

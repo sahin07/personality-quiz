@@ -38,7 +38,7 @@ Follow **DEPLOY.md**. It sets up Docker on your VPS and puts the site live over 
 
 ## 4. Right after launch
 
-- [ ] Open the home page, one picture quiz, one scale test, one guide, one result page and `/sitemap.xml` on the live address. The sitemap must show `https://whatmypersonality.com/...`, not `localhost`, and list 73 addresses.
+- [ ] Open the home page, one picture quiz, one scale test, one guide, one result page and `/sitemap.xml` on the live address. The sitemap must show `https://whatmypersonality.com/...`, not `localhost`, and list 82 addresses.
 - [ ] Share one result link in a chat app and check that the picture card appears.
 - [ ] Add the site to Google Search Console and submit `https://whatmypersonality.com/sitemap.xml`.
 - [ ] Do the same in Bing Webmaster Tools.
@@ -55,10 +55,10 @@ Follow **DEPLOY.md**. It sets up Docker on your VPS and puts the site live over 
 
 ## What was checked before delivery (24 December 2026)
 
-- **Content:** 42 quizzes and tests (27 picture quizzes and 15 scale tests) plus Personality Quest. Every one has a Quick and a Full version and a long article of about 1,000 words or more. 12 long guides.
+- **Content:** 42 quizzes and tests (27 picture quizzes and 15 scale tests) plus Personality Quest. Every one has a Quick and a Full version and a long article of about 1,000 words or more. 21 long guides, including all 16 personality types, each with its own 35-statement "Am I an …?" quick check.
 - **Play-throughs:** every quiz and test added or changed since 23 December was played through in its quick and full version on phone and computer screens, including stopping halfway and continuing. All earlier quizzes were played through on 23 December.
 - **Fair results:** in every picture quiz, each result appears in exactly the same number of answers, in both versions, so every result can be reached.
-- **SEO:** all 73 pages in the sitemap have one title, description and main heading, a correct canonical address, social preview tags, structured data and a share picture. No broken links and no orphan pages. Every page is at most 2 clicks from the home page, and every quiz is linked from at least 10 other pages.
+- **SEO:** all 82 pages in the sitemap have one title, description and main heading, a correct canonical address, social preview tags, structured data and a share picture. No broken links and no orphan pages. Every page is at most 2 clicks from the home page, and every quiz is linked from at least 10 other pages.
 - **Keywords:** every keyword from the two Google Trends lists in the keyword doc is covered or was skipped on purpose (with the reason recorded in the doc).
 - **Accessibility:** automatic scan (axe) of all main page types on phone and computer screens: no problems found.
 - **Privacy and security:** no cookies until a visitor accepts Analytics, results hidden from search engines, and security headers on every page.

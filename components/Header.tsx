@@ -6,8 +6,9 @@ import { useEffect, useState } from "react";
 import type { Category } from "@/lib/content";
 import Logo from "./Logo";
 import QuizList from "./QuizList";
+import { typeMenu } from "@/lib/type-menu";
 
-const IN_ROW = 4;
+const IN_ROW = 3;
 
 export default function Header({ categories }: { categories: Category[] }) {
   // "" = closed, "more", "search", or a category id
@@ -43,6 +44,8 @@ export default function Header({ categories }: { categories: Category[] }) {
       )
     : [];
 
+  const typesHome = "/16-personality-types-test/";
+
   const tab = (id: string, name: string, active = open === id) => (
     <button key={id} type="button" aria-expanded={active} onClick={() => toggle(id)}>
       {name}
@@ -55,6 +58,7 @@ export default function Header({ categories }: { categories: Category[] }) {
       <div className="wrap header-row">
         <Logo />
         <nav aria-label="Main" className={menu ? "nav nav-open" : "nav"}>
+          {tab("types", "16 personality test")}
           {main.map((c) => tab(c.id, c.name))}
           {tab("more", "More", open === "more" || rest.some((c) => c.id === open))}
           <Link href="/quest" className="red" onClick={close}>Quest game</Link>
@@ -78,6 +82,31 @@ export default function Header({ categories }: { categories: Category[] }) {
                 <QuizList quizzes={category.quizzes} onPick={close} />
                 <Link className="text-button see-all" href={`/${category.slug}`} onClick={close}>See all {category.name === "Movies & TV" ? "movie and TV quizzes" : category.heading.toLowerCase()}</Link>
               </>
+            )}
+            {open === "types" && (
+              <div className="type-menu">
+                <div className="type-menu-head">
+                  <p className="panel-title">The 16 personality types</p>
+                  <Link className="button slant" href={typesHome} onClick={close}>Find your type</Link>
+                </div>
+                {typeMenu.map((g) => (
+                  <section key={g.id} className={`type-group type-${g.id}`} aria-labelledby={`menu-${g.id}`}>
+                    <h2 id={`menu-${g.id}`}>{g.name} <span>({g.letters})</span></h2>
+                    <p>{g.line}</p>
+                    <ul>
+                      {g.types.map((t) => (
+                        <li key={t.code}>
+                          <Link href={t.href} onClick={close}>
+                            <strong>{t.name}</strong>
+                            <span className="type-code">{t.code}</span>
+                            <span className="type-line">{t.tagline}</span>
+                          </Link>
+                        </li>
+                      ))}
+                    </ul>
+                  </section>
+                ))}
+              </div>
             )}
             {open === "more" && (
               <ul className="quiz-list">

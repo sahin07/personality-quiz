@@ -64,7 +64,7 @@ export default function ScalePage({ slug }: { slug: string }) {
               )}
               <div className="results-grid">
                 {results.map((r) => (
-                  <article key={r.key} className="frame result-info">
+                  <article key={r.key} id={slug === typesTest.slug ? `type-${r.key.toLowerCase()}` : undefined} className="frame result-info">
                     <div className="result-face"><Character scores={exampleScores(slug, r.key)} label={false} /></div>
                     <div>
                       <h3>{r.label ? `${r.label}: ${r.name}` : r.name}</h3>
