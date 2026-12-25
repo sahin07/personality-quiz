@@ -81,7 +81,7 @@ export default function Footer() {
           <nav aria-label="Legal">
             <ul>
               {LEGAL.map((link) => <li key={link.href}><Link href={link.href}>{link.title}</Link></li>)}
-              {process.env.NEXT_PUBLIC_GA_ID && <li><CookieSettingsButton /></li>}
+              <li><CookieSettingsButton /></li>
             </ul>
           </nav>
         </div>

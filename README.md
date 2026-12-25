@@ -105,7 +105,7 @@ Every page has one address that ends with a slash, such as `/7-deadly-sins-test/
 
 ## Analytics and cookies
 
-Set `NEXT_PUBLIC_GA_ID` (for example `G-XXXXXXXXXX`) before building to turn on Google Analytics 4. A cookie banner then asks each visitor first, GA loads only after Accept, and the footer shows a "Cookie settings" link to change the choice. Without the variable there is no analytics and no banner. The choice is kept in local storage as `cookie-consent`.
+Google Tag Manager (`GTM-P4DG2TJ3`) loads only after a visitor clicks Accept on the cookie banner. Set `NEXT_PUBLIC_GA_ID` (for example `G-XXXXXXXXXX`) before building if you also want the site to send page views straight to Google Analytics 4. The footer always shows a "Cookie settings" link so the choice can be changed. The choice is kept in local storage as `cookie-consent`.
 
 ## Contact messages
 
