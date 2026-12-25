@@ -91,7 +91,7 @@ const sections: LegalSection[] = [
   {
     id: "third-parties",
     heading: "Third-party services and links",
-    body: <p>The website uses Google Tag Manager and Google Analytics if you accept analytics cookies, and some pages link to other websites, such as research sources. We don’t control those services or websites and aren’t responsible for their content or practices. Their own terms and privacy policies apply.</p>,
+    body: <p>The website uses Google Tag Manager, and Google Analytics if you accept analytics cookies, and some pages link to other websites, such as research sources. We don’t control those services or websites and aren’t responsible for their content or practices. Their own terms and privacy policies apply.</p>,
   },
   {
     id: "changes-to-service",

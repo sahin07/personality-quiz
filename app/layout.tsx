@@ -7,8 +7,8 @@ import Analytics from "@/components/Analytics";
 import site from "@/data/site.json";
 import { categories, siteUrl } from "@/lib/content";
 
-/** Live site only. Development builds omit the ID so localhost scanners cannot find it. */
-const GTM_ID = process.env.NODE_ENV === "production" ? "GTM-P4DG2TJ3" : undefined;
+/** Live site only. Development builds omit the tag so localhost scanners cannot find it. */
+const GTM_ID = process.env.NODE_ENV === "production" ? "GTM-P4DG2TJ3" : "";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -23,12 +23,26 @@ export const viewport: Viewport = { themeColor: "#ffffff" };
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
+      <head>
+        {GTM_ID ? (
+          <>
+            <script async src={`https://www.googletagmanager.com/gtm.js?id=${GTM_ID}`} />
+            <script
+              dangerouslySetInnerHTML={{
+                __html: `window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());`,
+              }}
+            />
+          </>
+        ) : null}
+      </head>
       <body>
         <a className="skip" href="#main">Skip to content</a>
         <Header categories={categories} />
         <main id="main">{children}</main>
         <Footer />
-        <Analytics id={process.env.NEXT_PUBLIC_GA_ID || undefined} gtmId={GTM_ID} />
+        <Analytics id={process.env.NEXT_PUBLIC_GA_ID || undefined} />
       </body>
     </html>
   );

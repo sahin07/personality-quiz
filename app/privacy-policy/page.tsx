@@ -32,7 +32,7 @@ const sections: LegalSection[] = [
       <ul>
         <li>You can use every quiz, test and game without an account, and we never ask for your name to show you a result.</li>
         <li>When you finish a quiz, we save your result under a random link. We don’t save your separate answers, your name or your email with it.</li>
-        <li>We use Google Tag Manager and Google Analytics only if you accept analytics cookies. If you reject them, no analytics cookies are set.</li>
+        <li>We use Google Tag Manager on the live website. Google Analytics cookies load only if you accept them. If you reject analytics cookies, those cookies are not set.</li>
         <li>We don’t show ads, and we don’t sell your personal information.</li>
         <li>You can ask us to delete a result or a message at any time.</li>
       </ul>
@@ -51,7 +51,7 @@ const sections: LegalSection[] = [
               <tr><th scope="row">Daily question answers</th><td>Your choice is added to a running count. We don’t keep it with anything that identifies you.</td><td>To show how other players answered.</td></tr>
               <tr><th scope="row">Messages you send us</th><td>Your name, email address, message and the time you sent it.</td><td>To answer you and handle your request, such as deleting a result.</td></tr>
               <tr><th scope="row">Technical data</th><td>Your IP address, which our server receives on every visit, as every website does.</td><td>To stop spam and abuse. Our app keeps it in memory for about a minute and doesn’t save it.</td></tr>
-              <tr><th scope="row">Analytics data (only with your consent)</th><td>Pages you view, approximate location, device and browser type, how you arrived and how long you stay, collected by Google Tag Manager and Google Analytics.</td><td>To understand which quizzes people enjoy and improve the website.</td></tr>
+              <tr><th scope="row">Tag and analytics data</th><td>Pages you view, approximate location, device and browser type, how you arrived and how long you stay, collected by Google Tag Manager and, with your consent, Google Analytics.</td><td>To understand which quizzes people enjoy and improve the website.</td></tr>
             </tbody>
           </table>
         </div>
@@ -81,7 +81,7 @@ const sections: LegalSection[] = [
     heading: "Cookies and Google Analytics",
     body: (
       <>
-        <p>We use Google Tag Manager and Google Analytics 4, services from Google, to count visits and see which pages are popular. They load only after you click Accept on our cookie banner. Until then, and if you click Reject, no analytics cookies are set and no data is sent to Google Tag Manager or Google Analytics.</p>
+        <p>We use Google Tag Manager, a service from Google, on the live website to manage tags. Google Analytics 4 loads only after you click Accept on our cookie banner. Until then, and if you click Reject, no Google Analytics cookies are set.</p>
         <div className="table-wrap" tabIndex={0} role="region" aria-label="Table: cookies">
           <table className="table">
             <thead><tr><th scope="col">Cookie</th><th scope="col">Set by</th><th scope="col">Purpose</th><th scope="col">How long it lasts</th></tr></thead>
@@ -114,6 +114,7 @@ const sections: LegalSection[] = [
         <p>If you are in the European Economic Area, the United Kingdom or another place with similar laws, we rely on these legal bases:</p>
         <ul>
           <li><strong>Consent</strong> for Google Analytics cookies. You can withdraw it at any time.</li>
+          <li><strong>Legitimate interests</strong> for Google Tag Manager, which helps us run measurement tags on the live website.</li>
           <li><strong>Legitimate interests</strong> for saving results so the website works, preventing spam and keeping the service secure.</li>
           <li><strong>Taking steps at your request</strong> when you write to us and we answer.</li>
         </ul>
@@ -128,7 +129,7 @@ const sections: LegalSection[] = [
         <p>We don’t sell, rent or trade your personal information. We share data only with service providers that help us run the website:</p>
         <ul>
           <li><strong>Our hosting provider</strong>, which stores the website and its data on our behalf and may keep standard technical logs, such as IP addresses, for security.</li>
-          <li><strong>Google</strong>, for Google Tag Manager and Google Analytics, and only if you accept analytics cookies.</li>
+          <li><strong>Google</strong>, for Google Tag Manager on the live website, and for Google Analytics only if you accept analytics cookies.</li>
         </ul>
         <p>We may also share information if the law requires it, or to protect the website, our visitors or others from fraud or abuse.</p>
         <p>Google may process analytics data in other countries, including the United States. Google states that it uses legal safeguards for these transfers, such as standard contractual clauses.</p>

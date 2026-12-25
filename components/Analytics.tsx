@@ -7,15 +7,15 @@ import { clearAnalyticsCookies, OPEN_SETTINGS, readConsent, saveConsent, type Co
 import { isLocalHost } from "@/lib/host";
 
 /**
- * The cookie banner, Google Tag Manager and Google Analytics. Nothing loads until the visitor accepts.
- * On localhost the IDs are omitted, so tag scanners cannot detect them.
+ * The cookie banner and Google Analytics. Nothing loads until the visitor accepts.
+ * Google Tag Manager is installed in the root layout on the live site, and omitted on localhost.
  */
-export default function Analytics({ id, gtmId }: { id?: string; gtmId?: string }) {
+export default function Analytics({ id }: { id?: string }) {
   const pathname = usePathname();
   const [consent, setConsent] = useState<Consent | null>(null);
   const [open, setOpen] = useState(false);
   const [local, setLocal] = useState(true);
-  const enabled = Boolean(id || gtmId) && !local;
+  const enabled = Boolean(id) && !local;
 
   useEffect(() => {
     setLocal(isLocalHost());
@@ -37,12 +37,11 @@ export default function Analytics({ id, gtmId }: { id?: string; gtmId?: string }
     void import("@/lib/load-tags").then((tags) => {
       if (cancelled || isLocalHost()) return;
       if (id) tags.loadAnalytics(id);
-      if (gtmId) tags.loadTagManager(gtmId);
     });
     return () => {
       cancelled = true;
     };
-  }, [enabled, id, gtmId, consent]);
+  }, [enabled, id, consent]);
 
   // Count each page, including pages opened without a full reload.
   useEffect(() => {
@@ -65,7 +64,7 @@ export default function Analytics({ id, gtmId }: { id?: string; gtmId?: string }
     <section className="cookie-banner" role="region" aria-label="Cookie choice">
       <div className="wrap cookie-row">
         <p>
-          We’d like to use Google Tag Manager and Google Analytics cookies to count visits and see which quizzes people enjoy. They are off unless you accept.{" "}
+          We’d like to use Google Analytics cookies to count visits and see which quizzes people enjoy. They are off unless you accept.{" "}
           <Link href="/privacy-policy#cookies">Read more</Link>
         </p>
         <div className="cookie-buttons">
